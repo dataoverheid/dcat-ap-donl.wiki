@@ -108,7 +108,7 @@ Bereik | Waardelijst donl:Specification
 Cardinaliteit | 0..*, optineel
 Opmerking | Deze waardelijst moet nog worden opgesteld.
 
-Property: contact point
+### Property: contact point
 
 Deze eigenschap beschrijft de contact-informatie van de beschreven resource.
 
