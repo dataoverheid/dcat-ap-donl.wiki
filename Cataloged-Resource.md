@@ -70,7 +70,7 @@ Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceer
 
 RDF Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
 :--- | :---
-Bereik | Waardelijst xsd:dateTime
+Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
 
 ### Property: update/modification date
@@ -79,10 +79,21 @@ Deze eigenschap beschrijft de datum waarop de beschreven resource is gewijzigd.
 
 RDF Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_update_date)
 :--- | :---
-Bereik | Waardelijst xsd:dateTime
+Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
 Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeven, omdat maximaal een waarde is toegestaan.
 
 ### Property: language
 
-Deze eigenschap beschrijft de taal van de data. Deze eigenschap moet niet worden verward met eigenschap `donl:metadataLanguage` die de taal beschrijft van de metadata.
+Deze eigenschap verwijst naar de natuurlijk taal van de tekstuele metadata die de resource beschrijft.
+
+> **Let op**: W3C DCAT2 en DCAT-AP-EU definiëren deze eigenschap op verschillende manieren. Volgens DCAT2 gaat het om de natuurlijke taal van de metadata, terwijl DCAT-AP-EU de eigenschap definieert als de natuurlijke taal van de dataset zelf. Data.overheid.nl wil deze eigenschap graag gebruiken volgens de definitie van W3C.
+
+RDF Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_language)
+:--- | :---
+Bereik | Waardelijst donl:Language, zie https://waardelijsten.dcat-ap-donl.nl/donl_language.json
+Cardinaliteit | 1..1, verplicht
+Opmerking | Er kan altijd maar een taal worden vastgelegd. 
+Opmerking | De waarde voor natuurlijke taal in de resources in een catalogus overrulen de waarde die is vastgelegd in de catalogus.
+
+### Property: publisher
