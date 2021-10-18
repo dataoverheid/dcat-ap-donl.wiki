@@ -146,43 +146,53 @@ Opmerking |
 
 ### Property: keyword/tag
 
+Deze eigenschap bevat vrije keywords of termen die de resource beschrijven.
+
 RDF Property: | [dcat:keyword](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_keyword)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking |
+Bereik | xsd:string
+Cardinaliteit | 0..*, Aanbevolen
+Opmerking | Het gaat hier om vrije tekst, niet te verwarren met dcat:theme. Bij deze laatste eigenschap komen de termen uit een controled vacabulary (of vastgesteld begrippenkader), en hebben een meer formele status. Overigens geldt voor beide vormen dat deze de vindbaarheid van de besbetreffende resource moeten verbeteren.
 
 ### Property: landing page
 
+Deze eigenschap verwijst naar de webpagina die toegang geeft tot de dataset, de distributie en/of aanvullende informatie verschaft over de resource. Het gaat hierbij om de webpagina van de data-eigenaar.
+
 RDF Property: | [dcat:landingPage](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_landing_page)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking |
+Bereik | xsd:anyURI
+Cardinaliteit | 0..1, Optioneel
 
 ### Property: qualified attribution
 
+Deze eigenschap verwijst naar een persoon of organisatie die enige verantwoordelijkheid heeft voor de resource buten de maker of de uitgever. 
+
 RDF Property: | [prov:qualifiedAttribution](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_attribution)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking |
+Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
 
 ### Property: license
 
+Deze eigenschap verwijst naar het juridische document dat aangeeft ??.
+
+> **Vraag**:  De DCAT standaard voorziet in `dct:rights`, `dct:license` en `dct:accessRights` om de rechten en plichten te beschrijven die rusten op de gegevens die ten grondslag liggen aan de resource. Ondertussen zijn er diverse initiatieven die ertoe moeten leiden dat deze rechten machine leesbaar worden. Welke van deze drie eigenschappen willen we opnemen in toepassingsprofiel?
+
 RDF Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_license)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking |
+Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json. De lijst is samengesteld uit waarden die zijn overgenomen van creativecommons.org en OWMS.
+Cardinaliteit | 1..1, verplicht
+Opmerking | Deze eigenschap is geen onderdeel van DCAT-AP-EU.
+Opmerking | Omdat de OWMS-waardelijsten op korte termijn worden vervangen door TOOI, zal ook deze lijst moeten worden geupdatet.
 
 ### Property: rights
 
+Een verklaring over de rechten die niet onder dct:license of dct:accessRights vallen, zoals copyrightverklaringen.
+
 RDF Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_rights)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking |
+Bereik | xsd:string
+Cardinaliteit | 0..1, optioneel
+Opmerking | Deze eigenschap is geen onderdeel van DCAT-AP-EU.
 
 ### Property: has policy
 
