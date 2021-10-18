@@ -52,7 +52,30 @@ Opmerking | Een catalogus heeft dus altijd tenminste een dataset.
 
 Deze eigenschap verwijst naar de (metadata van de) dataservice die voorkomt in de catalogus.
 
-RDF Property: | [dcat:dataset](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_dataset)
+RDF Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_service)
 :--- | :---
 Bereik | dcat:DataService
 Cardinaliteit | 0..*
+Opmerking | Dataservice is een nieuwe resource in DCAT2. Om de metadata van dataservices te kunnen uitwisselen krijgt data.overheid.nl een nieuwe API voorziening.
+
+### Property: catalog
+
+Deze eigenschap verwijst naar de (metadata van de) catalogus die voorkomt in de catalogus. Deze eigenschap maakt dus mogelijk om een catalogus te beschouwen ale een dataset en deze op te nemen in een catalogus.
+
+> Vraag: Op dit moment is het op data.overheid.nl al mogelijk om catalogi op te nemen in een catalogus, maar worden deze catalogi geregistreerd als dataset. In DCAT2 is een catalogus, net als een dataset en dataservice, gemodelleerd als aparte resource. Hoe willen we hiermee omgaan?
+
+RDF Property: | [dcat:catalog](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog)
+:--- | :---
+Bereik | dcat:Catalog
+Cardinaliteit | 0..*
+Opmerking | De mogelijkheid om een catalogus op te nemen in een catalogus is nieuw ten opzichte van de huidige versie van data.overheid.nl.
+
+### Property: catalog record
+
+Deze eigenschap beschrijft de administratieve metadata van de registratie van een resource in een catalogus. HIerbij kan worden gedacht aan de datum/tijd waarop een bepaalde resource is geregistreerd.
+
+RDF Property: | [dcat:record](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_catalog_record)
+:--- | :---
+Bereik | dcat:CatalogRecord
+Opmerking | Deze property en de klasse dcat:CatalogRecord worden niet opgenomen in het toepassingsprofiel, omdat eerder is gebleken dat deze informatie weinig toevoegt en de uitwisseling van data nodeloos compliceert.
+
