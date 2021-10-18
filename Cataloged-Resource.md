@@ -54,7 +54,7 @@ Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
 Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
 
-### Property: Title
+### Property: title
 
 De naam van de beschreven resource. Op data.overheid.nl wordt deze naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in de naam.
 
@@ -83,4 +83,6 @@ Bereik | Waardelijst xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
 Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeven, omdat maximaal een waarde is toegestaan.
 
+### Property: language
 
+Deze eigenschap beschrijft de taal van de inhoud van de resource. Deze eigenschap moet niet worden verward met eigenschap `donl:metadataLanguage die de taal beschrijft van de metadata
