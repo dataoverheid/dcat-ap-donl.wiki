@@ -85,4 +85,4 @@ Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeve
 
 ### Property: language
 
-Deze eigenschap beschrijft de taal van de inhoud van de resource. Deze eigenschap moet niet worden verward met eigenschap `donl:metadataLanguage die de taal beschrijft van de metadata
+Deze eigenschap beschrijft de taal van de data. Deze eigenschap moet niet worden verward met eigenschap `donl:metadataLanguage` die de taal beschrijft van de metadata.
