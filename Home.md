@@ -1,1 +1,3 @@
-Welcome to the dcat-ap-donl wiki!
+# Inhoudsopgave
+
+[Specificatie van de DCAT klassen en properties]
