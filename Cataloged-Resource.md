@@ -1,0 +1,86 @@
+## Class: Cataloged Resource
+
+Een catalogus-resource is de super-class van dcat:Dataset, dcat:DataService en dcat:Catalog. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
+
+Bij de uitwerking van de eigenschappen in de onderliggende paragrafen, wordt telkens ook bij de cardinaliteit aangegeven of de eigenschap verplicht, aanbevolen of optioneel is. Deze aanduiding geldt dan voor dataset, dataservice als catalogus, tenzij anders aangegeven.
+
+### Property: access rights
+
+Deze eigenschap geeft informatie over het openbaarheidsniveau van de resource.
+
+RDF Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_access_rights)
+:--- | :---
+Bereik | Waardelijst donl:Openbaarheidsniveau
+Cardinaliteit | 0..1, optineel
+Opmerking | De mogelijke waarden zijn afkomstig van het publicatiebureau van de EU en bevat de waarden `Publiek`, `Niet publiek` en `Beperkt`. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
+
+### Property: conforms to
+
+Deze eigenschap verwijst naar de vastgestelde standaard waaraan de data van de beschreven resource voldoet. Hierbij kan worden gedacht aan het model, schema, ontology, view of profiel.
+
+RDF Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_conforms_to)
+:--- | :---
+Bereik | Waardelijst donl:Specification
+Cardinaliteit | 0..*, optineel
+Opmerking | Deze waardelijst moet nog worden opgesteld.
+
+### Property: contact point
+
+Deze eigenschap beschrijft de contact-informatie van de beschreven resource.
+
+RDF Property: | [dcat:contactPoint](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_contact_point)
+:--- | :---
+Bereik | Waardelijst donl:ContactPoint
+Cardinaliteit | 1..1, verplicht
+Opmerking | Deze waardelijst moet nog worden opgesteld.
+
+### Property: resource creator
+
+Deze eigenschap beschrijft de organisatie die verantwoordelijk is voor de beschreven resource.
+
+RDF Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_creator)
+:--- | :---
+Bereik | Waardelijst donl:Organization
+Cardinaliteit | 1..1, verplicht
+Opmerking | Deze waardelijst bevat waarden van organisaties die afkomstig zijn uit OWMS. De OWMS-waardelijsten zullen op korte termijn worden vervangen door TOOI-waardelijsten. Dit betekent o.a. dat de identificatie van de organisaties zullen veranderen. De nu gebruikte OWMS waardelijst is beschikbaar op https://waardelijsten.dcat-ap-donl.nl/donl_organization.json.
+
+### Property: description
+
+Deze eigenschap beschrijft de beschreven resource. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in deze beschrijving.
+
+RDF Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
+:--- | :---
+Bereik | Waardelijst xsd:string
+Cardinaliteit | 1..1, verplicht
+Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+
+### Property: Title
+
+De naam van de beschreven resource. Op data.overheid.nl wordt deze naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in de naam.
+
+RDF Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_title)
+:--- | :---
+Bereik | Waardelijst xsd:string
+Cardinaliteit | 1..1, verplicht
+Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+
+### Property: release date
+
+Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceerd. Het betreft hier dus de eerste publicatiedatum. Wanneer de data later wijzigt, kan dit worden aangegeven in `dct:modified`.
+
+RDF Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
+:--- | :---
+Bereik | Waardelijst xsd:dateTime
+Cardinaliteit | 0..1, aanbevolen
+
+### Property: update/modification date
+
+Deze eigenschap beschrijft de datum waarop de beschreven resource is gewijzigd.
+
+RDF Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_update_date)
+:--- | :---
+Bereik | Waardelijst xsd:dateTime
+Cardinaliteit | 0..1, aanbevolen
+Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeven, omdat maximaal een waarde is toegestaan.
+
+
