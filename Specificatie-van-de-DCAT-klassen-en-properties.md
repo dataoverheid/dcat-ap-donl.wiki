@@ -1,4 +1,4 @@
-# Specificatie
+# Specificatie DCAT toepassingsprofiel voor data.verheid.nl
 
 Deze pagina inventariseert alle klassen en properties die onderdeel zijn van de DCAT2 standaard en het Europese toepassingsprofiel en geeft vervolgens aan of en hoe deze worden overgenomen in het toepassingsprofiel voor data.overheid.nl. 
 
