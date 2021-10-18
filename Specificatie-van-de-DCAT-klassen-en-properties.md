@@ -6,5 +6,5 @@ Deze pagina inventariseert alle klassen en properties die onderdeel zijn van de 
 
 DCAT Klassen:
 
-1. [Catalogus](wiki/Catalogus)
-1. [Resource](wiki/Cataloged-Resource)
+1. [Catalogus](Catalogus)
+1. [Resource](Cataloged-Resource)
