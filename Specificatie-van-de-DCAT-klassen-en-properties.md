@@ -127,3 +127,44 @@ RDF Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:resou
 Bereik | Waardelijst donl:Organization
 Cardinaliteit | 1..1, verplicht
 Opmerking | Deze waardelijst bevat waarden van organisaties die afkomstig zijn uit OWMS. De OWMS-waardelijsten zullen op korte termijn worden vervangen door TOOI-waardelijsten. Dit betekent o.a. dat de identificatie van de organisaties zullen veranderen. De nu gebruikte OWMS waardelijst is beschikbaar op https://waardelijsten.dcat-ap-donl.nl/donl_organization.json.
+
+### Property: description
+
+Deze eigenschap beschrijft de beschreven resource. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in deze beschrijving.
+
+RDF Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
+:--- | :---
+Bereik | Waardelijst xsd:string
+Cardinaliteit | 1..1, verplicht
+Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+
+### Property: Title
+
+De naam van de beschreven resource. Op data.overheid.nl wordt deze naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in de naam.
+
+RDF Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_title)
+:--- | :---
+Bereik | Waardelijst xsd:string
+Cardinaliteit | 1..1, verplicht
+Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+
+### Property: release date
+
+Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceerd. Het betreft hier dus de eerste publicatiedatum. Wanneer de data later wijzigt, kan dit worden aangegeven in `dct:modified`.
+
+RDF Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
+:--- | :---
+Bereik | Waardelijst xsd:dateTime
+Cardinaliteit | 0..1, aanbevolen
+
+### Property: update/modification date
+
+Deze eigenschap beschrijft de datum waarop de beschreven resource is gewijzigd.
+
+RDF Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_update_date)
+:--- | :---
+Bereik | Waardelijst xsd:dateTime
+Cardinaliteit | 0..1, aanbevolen
+Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeven, omdat maximaal een waarde is toegestaan.
+
+
