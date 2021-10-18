@@ -4,7 +4,7 @@ Een catalogus beschrijft de collectie van metadata van resources, namelijk datas
 
 > **Vraag**: Gaat het hier nu om een _willekeurige_ collectie, of is het gewenst om specifieke catalogi samen te stellen uit geselecteerde datasets en dataservices? Een van de aanwijzingen in de DCAT standaard voor het samenstellen van catalogi die bestaan uit specifieke resources is property [dcat:themeTaxonomy](https://www.w3.org/ns/dcat#themeTaxonomy). Deze bevat namelijk het bereik van thema's (dus de waardelijsten) voor de resources die in de catalogus zijn opgenomen.
 
-De onderstaande paragrafen beschrijven de eigenschappen van een catalogus. Daarnaast bevat een catalogus eigenschappen die volgens het informatiemodel zijn opgenomen in de super-klasse [Cataloged Resource](Cataloged-Resource).
+De onderstaande paragrafen beschrijven de eigenschappen van een catalogus. Daarnaast bevat een catalogus eigenschappen die volgens het informatiemodel zijn opgenomen in de super-class [Cataloged Resource](Cataloged-Resource).
  
 ### Property: homepage
 
