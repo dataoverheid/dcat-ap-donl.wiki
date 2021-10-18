@@ -97,3 +97,27 @@ Opmerking | Er kan altijd maar een taal worden vastgelegd.
 Opmerking | De waarde voor natuurlijke taal in de resources in een catalogus overrulen de waarde die is vastgelegd in de catalogus.
 
 ### Property: publisher
+
+### Property: identifier
+
+### Property: theme/category
+
+### Property: type/genre
+
+### Property: resource relation
+
+### Property: qualified relation
+
+### Property: keyword/tag
+
+### Property: landing page
+
+### Property: qualified attribution
+
+### Property: license
+
+### Property: rights
+
+### Property: has policy
+
+### Property: is referenced by
