@@ -98,11 +98,12 @@ Opmerking | De waarde voor natuurlijke taal in de resources in een catalogus ove
 
 ### Property: publisher
 
+Deze eigenschap verwijst naar de organisatie die verantwoordelijk is voor de uitgifte/publicatie van de resource.
+
 RDF Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_publisher)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Bereik | Waardelijst donl:Organization, zie https://waardelijsten.dcat-ap-donl.nl/donl_organization.json
+Cardinaliteit | 0..1, Aanbevolen
 
 ### Property: identifier
 
