@@ -1,6 +1,6 @@
 ## Class: Cataloged Resource
 
-Een catalogus-resource is de super-class van dcat:Dataset, dcat:DataService en dcat:Catalog. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
+Een catalogus-resource is de super-class van `dcat:Dataset`, `dcat:DataService` en `dcat:Catalog`. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
 
 Bij de uitwerking van de eigenschappen in de onderliggende paragrafen, wordt telkens ook bij de cardinaliteit aangegeven of de eigenschap verplicht, aanbevolen of optioneel is. Deze aanduiding geldt dan voor dataset, dataservice als catalogus, tenzij anders aangegeven.
 
@@ -11,7 +11,7 @@ Deze eigenschap geeft informatie over het openbaarheidsniveau van de resource.
 RDF Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_access_rights)
 :--- | :---
 Bereik | Waardelijst donl:Openbaarheidsniveau
-Cardinaliteit | 0..1, optineel
+Cardinaliteit | 0..1, Optioneel
 Opmerking | De mogelijke waarden zijn afkomstig van het publicatiebureau van de EU en bevat de waarden `Publiek`, `Niet publiek` en `Beperkt`. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 
 ### Property: conforms to
