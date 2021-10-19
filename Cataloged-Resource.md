@@ -1,4 +1,4 @@
-## Class: Cataloged Resource
+## Class: Cataloged Resource volgens W3C
 
 Een catalogus-resource is de super-class van `dcat:Dataset`, `dcat:DataService` en `dcat:Catalog`. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
 
@@ -216,3 +216,8 @@ Deze eigenschap verwijst naar een gerelateerde resource, bijvoorbeeld een public
 RDF Property: | [dct:isReferencedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_is_referenced_by)
 :--- | :---
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
+
+## Aanvullingen op class Cataloged Resource volgens het Europese toepassingsprofiel
+
+## Aanvullingen op class Cataloged Resource volgens het data.overheid.nl
+
