@@ -135,19 +135,19 @@ Opmerking | Deze property wordt niet overgenomen in het toepassingsprofiel van d
 
 ### Property: resource relation
 
+Deze eigenschap maakt het mogelijk om een niet-gespecificeerde relatie te leggen met een andere resource in een catalogus.
+
 RDF Property: | [dct:relation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_relation)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
 ### Property: qualified relation
 
+Onduidelijk wat hiervan precies de bedoeling is. Het betreft ook een relatie, maar lijkt een soort restpost.
+
 RDF Property: | [dcat:qualifiedRelation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
 ### Property: keyword/tag
 
