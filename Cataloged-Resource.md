@@ -52,7 +52,7 @@ RDF Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:r
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
 
 ### Property: title
 
@@ -62,7 +62,7 @@ RDF Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:resourc
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `donl:metadataLanguage`.
+Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
 
 ### Property: release date
 
@@ -107,27 +107,31 @@ Cardinaliteit | 0..1, Aanbevolen
 
 ### Property: identifier
 
+Deze eigenschap identificeert de resource volgens de eigenaar van de data. Dit is bij voorkeur een URI.
+
 RDF Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_identifier)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Bereik | xsd:string
+Cardinaliteit | 1..1, Verplicht
 
 ### Property: theme/category
 
+Deze eigenschap verwijst naar een thema uit de taxonomie beleidsagenda. Data.overheid.nl gebruikt dit thema om de datasets en andere resources naar onderwerp in te delen. Deze indeling wordt op de homepage weergegeven.
+
 RDF Property: | [dcat:theme](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_theme)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Bereik | Waardelijst Taxonomie beleidsagenda, zie https://waardelijsten.dcat-ap-donl.nl/overheid_taxonomiebeleidsagenda.json
+Cardinaliteit | 1..*, Verplicht
+Opmerking 1 | Er is hier geen relatie met property `dcat:themeTaxonomy` in de catalogus, omdat er maar een vaste waardelijst wordt gebruikt.
+Opmerking 2 | Het is gewenst om de resources ook te kunnen verrijken met andere begrippenkaders. We onderzoeken of hiervoor een nieuwe property moet worden geïntroduceerd, of dat kan worden volstaan met deze property. Wel is het nodig om aan te geven welke begrippenkaders zijn toegestaan. Mogelijk kan dit worden opgelost door ze aan te geven in `dcat:themeTaxonomy` in de catalogus.
 
 ### Property: type/genre
 
+Deze property beschrijft het type van de resource. Het gaat hierbij niet om het formaat, omdat hiervoor een andere property (dct:format) beschikbaar is.
+
 RDF Property: | [dct:type](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_type)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
-Opmerking | 
+Opmerking | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze niet nodig is. 
 
 ### Property: resource relation
 
