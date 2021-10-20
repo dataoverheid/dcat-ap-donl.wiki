@@ -219,7 +219,7 @@ RDF Property: | [dct:isReferencedBy](https://www.w3.org/TR/vocab-dcat-2/#Propert
 :--- | :---
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
 
-## Aanvullingen op class Cataloged Resource volgens het Europese toepassingsprofiel
 
-## Aanvullingen op class Cataloged Resource volgens het data.overheid.nl
+
+
 
