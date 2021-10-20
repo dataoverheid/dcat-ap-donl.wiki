@@ -70,5 +70,13 @@ RDF Property: | [prov:wasGeneratedBy](https://www.w3.org/TR/vocab-dcat-2/#Proper
 Bereik | prov:Entity
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl.
 
+## Class: Cataloged Resource
+
+Zie [Cataloged Resource](Cataloged-Resource)
+
+## Overige properties volgens het Europese toepassingsprofiel
+
+
+## Overige properties volgens het huidige toepassingsprofiel van data.overheid.nl
 
 
