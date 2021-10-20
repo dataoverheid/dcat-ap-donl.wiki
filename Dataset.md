@@ -30,24 +30,31 @@ Deze eigenschap beschrijft het geografische gebied waarop de gegevens in de data
 RDF Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial)
 :--- | :---
 Bereik | De naam of de coördinaten van een gebied.
-Cardinaliteit | 1..*, Verplicht
-Vraag| dct:Location is een vrij ruim begrip, op eoa manier uitzoeken hoe we de range behapbaar kunnen maken.
+Cardinaliteit | 0..*, Optioneel
+Vraag| dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken.
 
 ### Property: spatial resolution
 
-RDF Property: | []()
+Deze eigenschap geeft een indicatie van het geografische detailniveau In meters) van de gegevens in de dataset. 
+
+RDF Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial_resolution)
 :--- | :---
-Bereik | 
-Cardinaliteit | 1..*, Verplicht
+Bereik | xsd:decimal
+Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
 ### Property: temporal coverage
 
-RDF Property: | []()
+Deze eigenschap beschrijft de periode waarop de gegevens in de dataset betrekking hebben.
+
+RDF Property: | [dct:temporal](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal)
 :--- | :---
-Bereik | 
-Cardinaliteit | 1..*, Verplicht
+Bereik | dct:PeriodOfTime
+Cardinaliteit | 0..1, Optioneel
+Opmerking| Uitzoeken wat dit bereik precies betekent.
 
 ### Property: temporal resolution
+
+
 
 RDF Property: | []()
 :--- | :---
