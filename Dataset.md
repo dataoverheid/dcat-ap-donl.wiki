@@ -31,7 +31,7 @@ RDF Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:datas
 :--- | :---
 Bereik | De naam of de coördinaten van een gebied.
 Cardinaliteit | 0..*, Optioneel
-Vraag| dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken.
+Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken.
 
 ### Property: spatial resolution
 
@@ -50,7 +50,7 @@ RDF Property: | [dct:temporal](https://www.w3.org/TR/vocab-dcat-2/#Property:data
 :--- | :---
 Bereik | dct:PeriodOfTime
 Cardinaliteit | 0..1, Optioneel
-Opmerking| Uitzoeken wat dit bereik precies betekent.
+Opmerking | Uitzoeken wat dit bereik precies betekent.
 
 ### Property: temporal resolution
 
@@ -76,7 +76,70 @@ Zie [Cataloged Resource](Cataloged-Resource)
 
 ## Overige properties volgens het Europese toepassingsprofiel
 
+Een Dataset in het Europese toepassingsprofiel bevat enkele eigenschappen die geen onderdeel zijn van de DCAT 2 standaard. Hierbij gaat het om de volgende eigenschappen. 
 
-## Overige properties volgens het huidige toepassingsprofiel van data.overheid.nl
+### Property: documentation
+
+Deze eigenschap verwijst naar een webpagina die nadere informatie verschaft over de dataset. 
+
+RDF Property: | foaf:page
+:--- | :---
+Bereik | foaf:Document
+Opmerking | Deze eigenschap lijkt sterk op eigenschap [landingPage](https://github.com/dataoverheid/dcat-ap-donl/wiki/Cataloged-Resource#property-landing-page) en wordt daarom niet overgenomen in het toepassingsprofiel van data.overheid.nl.
+
+### Property: has version
+
+Deze eigenschap verwijst naar een gerelateerde dataset waarin een andere versie (of andere aanpassing) van de gegevens zijn opgenomen.
+
+RDF Property: | dct:hasVersion
+:--- | :---
+Bereik | dcat:Dataset
+Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl, omdat data.overheid.nl op dit moment geen aparte versies bijhoudt van datasets.
+Opmerking 2 | In DCAT 3 worden nieuwe eigenschappen toegevoegd waarin de versies van datasets netter kunnen worden bijgehouden.
+
+### Property: is version of
+
+Deze eigenschap is de inverse van `has version`.
+
+RDF Property: | dct:isVersionOf
+:--- | :---
+Bereik | dcat:Dataset
+Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl, omdat eigenschap `has version` niet wordt overgenomen.
+
+### Property: other identifier
+
+De verplichte eigenschap `dct:identifier` bevat de unieke identificatie van de dataset volgens de data-eigenaar. Deze eigenschap bevat evt. andere unieke identifiers van de dataset.
+
+RDF Property: | adms:identifier
+:--- | :---
+Bereik | rdfs:Literal
+Cardinaliteit | 0..*, Optioneel
+Opmerking | Een voorbeeld van een alternatieve identificatie is de URI die de dataset krijgt zodra deze wordt opgenomen in de catalogus op data.overheid.nl.
+
+### Property: provenance
+
+Deze eigenschap bevat informatie over de herkomst van de resource.
+
+RDF Property: | dct:provenance
+:--- | :---
+Bereik | dct:ProvenanceStatement
+Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel, omdat het Europese toepassingsprofiel deze eingenschap onvoldoende heeft uitgewerkt. Wanneer partijen deze gegevens gaan uitwisselen, ontstaat wildgroei die naar verwachting verwarring zal oproepen.
+Opmerking 2. | We zouden deze eigenschap mogelijk kunnen gebruiken om te verwijzen naar het registratiesysteem waaruit de gegevens afkomstig zijn. In dat geval kunnen we een waardelijst aanleggen die de mogelijke input kanaliseert. Hiermee krijgen we tevens een mogelijkheid om een link te leggen naar bijvoorbeeld de sites van de Stelselcatalogus en het stelsel voor basisregistraties.
+
+### Property: sample
+
+Deze eigenschap verwijst naar een distributie waarin een (kleine) selectie van de data is opgenomen. Die kan bijvoorbeeld worden weergegeven op het dataportaal bij de dataset, zodat eindgebruikers niet zelf de dataset hoeven downloaden om te zien wat er in zit.
+
+RDF Property: | adms:sample
+:--- | :---
+Bereik | dcat:Distribution
+Opmerking | Deze eigenschap nemen we niet over.
+
+### Property: source
+### Property: version
+### Property: version notes
+
+
+## Aanvullingen volgens het DCAT1 toepassingsprofiel van data.overheid.nl
 
 
