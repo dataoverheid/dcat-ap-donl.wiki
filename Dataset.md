@@ -2,7 +2,7 @@
 
 Deze eigenschap verwijst naar de distributie van de dataset.
 
-RDF Property: | [dcat:distribution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_distribution)
+RDF&nbsp;Property: | [dcat:distribution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_distribution)
 :--- | :---
 Bereik | dcat:Distribution
 Cardinaliteit | 1..*, Verplicht
@@ -11,7 +11,7 @@ Cardinaliteit | 1..*, Verplicht
 
 Deze eigenschap geeft een indicatie van de frequentie waarmee de dataset wordt ververst.
 
-RDF Property: | [dct:accrualPeriodicity](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_frequency)
+RDF&nbsp;Property: | [dct:accrualPeriodicity](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_frequency)
 :--- | :---
 Bereik | Waardelijst donl:Frequentie, zie https://waardelijsten.dcat-ap-donl.nl/overheid_frequency.json
 Cardinaliteit | 0..1, Optioneel
@@ -31,7 +31,7 @@ Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze be
 
 Deze eigenschap geeft een indicatie van het geografische detailniveau In meters) van de gegevens in de dataset. 
 
-RDF Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial_resolution)
+RDF&nbsp;Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial_resolution)
 :--- | :---
 Bereik | xsd:decimal
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
@@ -40,7 +40,7 @@ Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van
 
 Deze eigenschap beschrijft de periode waarop de gegevens in de dataset betrekking hebben.
 
-RDF Property: | [dct:temporal](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal)
+RDF&nbsp;Property: | [dct:temporal](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal)
 :--- | :---
 Bereik | dct:PeriodOfTime
 Cardinaliteit | 0..1, Optioneel
@@ -50,7 +50,7 @@ Opmerking | Uitzoeken wat dit bereik precies betekent.
 
 Deze eigenschap is van toepassing op datasets die gegevens bevatten die een afhankelijkheid hebben met tijd. Deze eigenschap beschrijft de kleinste periode waarover gegevens in de dataset informatie verschaffen.
 
-RDF Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal_resolution)
+RDF&nbsp;Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal_resolution)
 :--- | :---
 Bereik | xsd:duration
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl.
@@ -59,7 +59,7 @@ Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van dat
 
 Deze eigenschap beschrijft de activiteit of business context waaruit de dataset is voortgekomen.
 
-RDF Property: | [prov:wasGeneratedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_was_generated_by)
+RDF&nbsp;Property: | [prov:wasGeneratedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_was_generated_by)
 :--- | :---
 Bereik | prov:Entity
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl.
@@ -76,7 +76,7 @@ Een Dataset in het Europese toepassingsprofiel bevat enkele eigenschappen die ge
 
 Deze eigenschap verwijst naar een webpagina die nadere informatie verschaft over de dataset. 
 
-RDF Property: | foaf:page
+RDF&nbsp;Property: | foaf:page
 :--- | :---
 Bereik | foaf:Document
 Opmerking | Deze eigenschap lijkt sterk op eigenschap [landingPage](https://github.com/dataoverheid/dcat-ap-donl/wiki/Cataloged-Resource#property-landing-page) en wordt daarom niet overgenomen in het toepassingsprofiel van data.overheid.nl.
@@ -85,7 +85,7 @@ Opmerking | Deze eigenschap lijkt sterk op eigenschap [landingPage](https://gith
 
 Deze eigenschap verwijst naar een gerelateerde dataset waarin een andere versie (of andere aanpassing) van de gegevens zijn opgenomen.
 
-RDF Property: | dct:hasVersion
+RDF&nbsp;Property: | dct:hasVersion
 :--- | :---
 Bereik | dcat:Dataset
 Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl, omdat data.overheid.nl op dit moment geen aparte versies bijhoudt van datasets.
@@ -95,7 +95,7 @@ Opmerking 2 | In DCAT 3 worden nieuwe eigenschappen toegevoegd waarin de versies
 
 Deze eigenschap is de inverse van `has version`.
 
-RDF Property: | dct:isVersionOf
+RDF&nbsp;Property: | dct:isVersionOf
 :--- | :---
 Bereik | dcat:Dataset
 Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl, omdat eigenschap `has version` niet wordt overgenomen.
@@ -104,7 +104,7 @@ Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel van d
 
 De verplichte eigenschap `dct:identifier` bevat de unieke identificatie van de dataset volgens de data-eigenaar. Deze eigenschap bevat evt. andere unieke identifiers van de dataset.
 
-RDF Property: | adms:identifier
+RDF&nbsp;Property: | adms:identifier
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 0..*, Optioneel
@@ -114,7 +114,7 @@ Opmerking | Een voorbeeld van een alternatieve identificatie is de URI die de da
 
 Deze eigenschap bevat informatie over de herkomst van de resource.
 
-RDF Property: | dct:provenance
+RDF&nbsp;Property: | dct:provenance
 :--- | :---
 Bereik | dct:ProvenanceStatement
 Opmerking 1 | Deze eigenschap nemen we niet over in het toepassingsprofiel, omdat het Europese toepassingsprofiel deze eingenschap onvoldoende heeft uitgewerkt. Wanneer partijen deze gegevens gaan uitwisselen, ontstaat wildgroei die naar verwachting verwarring zal oproepen.
@@ -124,7 +124,7 @@ Opmerking 2. | We zouden deze eigenschap mogelijk kunnen gebruiken om te verwijz
 
 Deze eigenschap verwijst naar een distributie waarin een (kleine) selectie van de data is opgenomen. Die kan bijvoorbeeld worden weergegeven op het dataportaal bij de dataset, zodat eindgebruikers niet zelf de dataset hoeven downloaden om te zien wat er in zit.
 
-RDF Property: | adms:sample
+RDF&nbsp;Property: | adms:sample
 :--- | :---
 Bereik | dcat:Distribution
 Opmerking | Deze eigenschap nemen we niet over.
