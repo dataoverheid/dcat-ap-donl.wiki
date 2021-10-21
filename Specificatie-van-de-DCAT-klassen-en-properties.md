@@ -1,3 +1,5 @@
+status: `Nog te bespreken`
+
 # Specificatie DCAT toepassingsprofiel voor data.verheid.nl
 
 Deze pagina inventariseert alle klassen en properties die onderdeel zijn van de DCAT2 standaard en het Europese toepassingsprofiel en geeft vervolgens aan of en hoe deze worden overgenomen in het toepassingsprofiel voor data.overheid.nl. 
@@ -15,6 +17,14 @@ Een catalogus beschrijft de collectie van metadata van resources, namelijk datas
 De onderstaande paragrafen beschrijven de eigenschappen van een catalogus. Daarnaast bevat een catalogus eigenschappen die volgens het informatiemodel zijn opgenomen in de super-class [Cataloged Resource](Cataloged-Resource).
 
 De eigenschappen van worden beschreven in [Catalogus](Catalogus).
+
+## Class: Cataloged Resource volgens W3C
+
+Een catalogus-resource is de super-class van `dcat:Dataset`, `dcat:DataService` en `dcat:Catalog`. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
+
+Bij de uitwerking van de eigenschappen in de onderliggende paragrafen, wordt telkens ook bij de cardinaliteit aangegeven of de eigenschap verplicht, aanbevolen of optioneel is. Deze aanduiding geldt dan voor dataset, dataservice als catalogus, tenzij anders aangegeven.
+
+De eigenschappen worden beschreven in [Resource](Cataloged-Resource)
  
 ## Class: Dataset
 
@@ -24,5 +34,3 @@ Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource)
 
 De eigenschappen worden beschreven in [Dataset](Dataset)
 
-
-1. [Resource](Cataloged-Resource)
