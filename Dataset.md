@@ -21,7 +21,7 @@ Opmerking | De waardelijst voor frequentie is overgenomen van de publicatieburea
 
 Deze eigenschap beschrijft het geografische gebied waarop de gegevens in de dataset betrekking hebben.
 
-RDF Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial)
+RDF&nbsp;Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial)
 :--- | :---
 Bereik | De naam of de coördinaten van een gebied.
 Cardinaliteit | 0..*, Optioneel
