@@ -1,11 +1,3 @@
-status: `Nog te bespreken`
-
-## Class: Cataloged Resource volgens W3C
-
-Een catalogus-resource is de super-class van `dcat:Dataset`, `dcat:DataService` en `dcat:Catalog`. Het beschrijft de algemene eigenschappen van datasets, dataservices en catalogi die voorkomen in een catalogus.
-
-Bij de uitwerking van de eigenschappen in de onderliggende paragrafen, wordt telkens ook bij de cardinaliteit aangegeven of de eigenschap verplicht, aanbevolen of optioneel is. Deze aanduiding geldt dan voor dataset, dataservice als catalogus, tenzij anders aangegeven.
-
 ### Property: access rights
 
 Deze eigenschap geeft informatie over het openbaarheidsniveau van de resource.
