@@ -31,7 +31,7 @@ RDF Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:datas
 :--- | :---
 Bereik | De naam of de coördinaten van een gebied.
 Cardinaliteit | 0..*, Optioneel
-Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken.
+Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken. Zie issue #3.
 
 ### Property: spatial resolution
 
