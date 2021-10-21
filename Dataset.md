@@ -221,7 +221,7 @@ Opmerking | Het lijkt erop dat deze eigenschap nog niet operationeel is, omdat d
 
 Deze eigenschap geeft aan in welke catalogus de dataset als eerste is gepubliceerd.
 
-RDF&nbsp;Property: | donl:wobExclusionReason
+RDF&nbsp;Property: | donl:sourceCatalog
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
