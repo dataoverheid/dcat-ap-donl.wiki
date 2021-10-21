@@ -6,8 +6,14 @@ Deze pagina inventariseert alle klassen en properties die onderdeel zijn van de 
 
 De onderstaande paragrafen beschrijven de klassen en properties zoals gespecificeerd in de W3C standaard. Hierbij zijn de definities van de properties naar het Nederlands vertaald. Bij elke property wordt de naam, het bereik en de cardinaliteit aangegeven. De naam bevat een link naar de DCAT2 specificatie op https://www.w3.org/TR/vocab-dcat-2/. Als een property niet wordt opgenomen in het toepassingsprofiel van data.overheid.nl, dan wordt deze keuze gemotiveerd in een extra Opmerking.
 
-DCAT Klassen:
+## Class: Dataset
+
+Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.
+
+Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
+
+Zie [Dataset](Dataset)
 
 1. [Catalogus](Catalogus)
 1. [Resource](Cataloged-Resource)
-1. [Dataset](Dataset)
+1. 
