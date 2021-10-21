@@ -19,13 +19,13 @@ Opmerking | De waardelijst voor frequentie is overgenomen van de publicatieburea
 
 ### Property: spatial/geographical coverage
 
-Deze eigenschap beschrijft het geografische gebied waarop de gegevens in de dataset betrekking hebben. Zie [issue 3](#3)
+Deze eigenschap beschrijft het geografische gebied waarop de gegevens in de dataset betrekking hebben.
 
 RDF Property: | [dct:spatial](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial)
 :--- | :---
 Bereik | De naam of de coördinaten van een gebied.
 Cardinaliteit | 0..*, Optioneel
-Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken. Zie issue #3.
+Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze behapbaar kunnen maken. Zie [Issue #3](../issues/3)
 
 ### Property: spatial resolution
 
