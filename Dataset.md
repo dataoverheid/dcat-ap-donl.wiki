@@ -122,7 +122,7 @@ Opmerking 2. | We zouden deze eigenschap mogelijk kunnen gebruiken om te verwijz
 
 ### Property: sample
 
-Deze eigenschap verwijst naar een distributie waarin een (kleine) selectie van de data is opgenomen. Die kan bijvoorbeeld worden weergegeven op het dataportaal bij de dataset, zodat eindgebruikers niet zelf de dataset hoeven downloaden om te zien wat er in zit.
+Deze eigenschap verwijst naar een distributie waarin een (kleine) selectie van de data is opgenomen. Die kan bijvoorbeeld worden weergegeven op het dataportaal bij de dataset, zodat eindgebruikers niet zelf eerst de dataset hoeven downloaden om te zien wat er in zit.
 
 RDF&nbsp;Property: | adms:sample
 :--- | :---
@@ -130,10 +130,99 @@ Bereik | dcat:Distribution
 Opmerking | Deze eigenschap nemen we niet over.
 
 ### Property: source
+
+Deze eigenschap verwijst naar een gerelateerde dataset waaruit de onderhavige dataset is afgeleid.
+
+RDF&nbsp;Property: | dct:source
+:--- | :---
+Bereik | dcat:Dataset
+Opmerking | Deze eigenschap nemen we niet over.
+
 ### Property: version
+
+Deze eigenschap bevat een versienummer of andere aanduiding van de versie van de dataset.
+
+RDF&nbsp;Property: | owl:verionInfo
+:--- | :---
+Bereik | rdfs:Literal
+Opmerking | Deze eigenschap nemen we niet over.
+
 ### Property: version notes
 
+Deze eigenschap bevat een beschrijving van de verschillen ten opzichte van de vorige versie van de dataset.
+
+RDF&nbsp;Property: | adms:versionNotes
+:--- | :---
+Bereik | rdfs:Literal
+Opmerking | Deze eigenschap nemen we niet over.
 
 ## Aanvullingen volgens het DCAT1 toepassingsprofiel van data.overheid.nl
 
+### Property: metadataLanguage
 
+Deze eigenschap beschrijft de natuurlijke taal waarin de dataset is beschreven. Deze eigenschap kan vervallen, omdat deze eigenschap [dct:language(Cataloged-Resource#property-language) hiervoor is bedoeld.
+
+### Property: authority
+
+Deze eigenschap verwijst naar de organisatie die verantwoordelijk is voor de dataset. Deze gaat vervallen, omdat deze ongeveer dezelfde lading dekt als [dct:creator](Cataloged-Resource#property-resource-creator). 
+
+### Property: status
+
+Deze eigenschap verschaft informatie over de beschikbaarheid van de dataset.
+
+RDF&nbsp;Property: | donl:status
+:--- | :---
+Bereik | Waardelijst Overheid:DatasetStatus, zie https://waardelijsten.dcat-ap-donl.nl/overheid_dataset_status.json
+Cardinaliteit | 1..1, Verplicht
+Opmerking 1 | Mogelijke waarden zijn: `Beschikbaar`, `Gepland`, `In onderzoek` en `Niet beschikbaar`.
+Opmerking 2 | De naam van deze eigenschap is verwarrend.
+
+### Property: legal foundation
+
+Deze eigenschap verwijst naar het regelingelement dat de wettelijke grondslag vormt voor de dataset. 
+
+RDF&nbsp;Property: | donl:legalFoundation
+:--- | :---
+Bereik | xsd:anyURI
+Cardinaliteit | 0..1, Optioneel
+Opmerking | Bij verwijzingen naar Nederlandse wet- en regelgeving moet de hyperlink voldoen aan de Juriconnect standaard.
+
+### Property: datePlanned
+
+Deze eigenschap bevat de datum waarop een dataset met status gelijk aan `Gepland`, beschikbaar komt. Het is echter gebleken dat hiervan in praktijk geen gebruik wordt gemaakt. Daarom kan deze eigenschap vervallen.
+
+### Property: resource classification, zoals highValue, basisRegister, referentieData, nationalCoverage
+
+Deze 4 eigenschappen geven met ja of nee aan dat:
+
+1. De dataset een `high value` dataset is.
+1. De gegevens in de dataset zijn voortgekomen uit een basisregistratie.
+1. De dataset referentiedata betreft.
+1. De gegevens in de dataset een landelijke dekking hebben.
+
+Het is gewenst om deze eigenschap te wijzigen in een nieuwe eigenschap waarin bovenstaande - en evt. in de toekomst ook andere - classificaties kunnen worden aangegeven. De mogelijke waarden worden beperk aan de hand van een nieuw te maken waardelijst. 
+
+RDF&nbsp;Property: | donl:resourceClassification
+:--- | :---
+Bereik | Waardelijst
+Cardinaliteit | 0..*, Optioneel
+
+### Property: wob exclusion reason
+
+Deze eigenschap beschrijft de WOB uitzonderingsgronden die gebruikt kunnen worden om aan te geven waarom de dataset niet publiekelijk beschikbaar is.
+
+RDF&nbsp;Property: | donl:wobExclusionReason
+:--- | :---
+Bereik | Waardelijst donl:WOBUitzondering, zie https://waardelijsten.dcat-ap-donl.nl/donl_wobuitzondering.json
+Cardinaliteit | 0..1, Optioneel
+Opmerking | Het lijkt erop dat deze eigenschap nog niet operationeel is, omdat de waardelijst geen waarden bevat.
+
+### Property source catalog
+
+Deze eigenschap geeft aan in welke catalogus de dataset als eerste is gepubliceerd.
+
+RDF&nbsp;Property: | donl:wobExclusionReason
+:--- | :---
+Bereik | xsd:string
+Cardinaliteit | 1..1, Verplicht
+Opmerking | Default waarde is `data.overheid.nl`
