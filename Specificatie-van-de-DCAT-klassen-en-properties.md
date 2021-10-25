@@ -12,13 +12,7 @@ De onderstaande paragrafen beschrijven de klassen en properties zoals gespecific
 
 [Resource](Cataloged-Resource)
 
-## Class: Dataset
-
-Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.
-
-Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
-
-De eigenschappen worden beschreven in [Dataset](Dataset)
+[Dataset](Dataset)
 
 ## Class: Distribution
 
