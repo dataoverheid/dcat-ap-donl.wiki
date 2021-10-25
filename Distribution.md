@@ -6,33 +6,232 @@ RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:di
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
-Opmerking | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dfataset.
+Opmerking | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
+### Property: description
 
-dct:description	description	rdfs:Literal
-dct:issued	release date	rdfs:Literal
-dct:modified	update/modification date	rdfs:Literal
-dct:license	license	dct:LicenseDocument
-dct:accessRights	access rights	dct:RightsStatement
-dct:rights	rights	dct:RightsStatement
-odrl:hasPolicy	has policy	odrl:Policy
+Deze eigenschap bevat een nadere beschrijving van de distributie.
+
+RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_description)
+:--- | :---
+Bereik | rdfs:Literal
+Cardinaliteit | 1..1, Verplicht
+Opmerking | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
+
+### Property: release date
+
+RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_release_date)
+:--- | :---
+Bereik | xsd:dateTime
+Cardinaliteit | 0..1, Optioneel
+Opmerking | De datum verwijst naar het eerste moment van publicatie door de data-eigenaar.
+
+### Property: update/modification date
+
+RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_update_date)
+:--- | :---
+Bereik | xsd:dateTime
+Cardinaliteit | 0..1, Optioneel
+Opmerking | Deze datum betreft de meest recente datum waarop de distributie is gewijzigd door de data-eigenaar. Bij de eerstvolgende wijziging wordt dus de oude wijzigingsdatum overschreven.
+
+### Property: license
+
+RDF&nbsp;Property: | [license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
+:--- | :---
+Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json
+Cardinaliteit | 1..1, Verplicht
+
+### Property: access rights
+
+Deze eigenschap beschrijft de toegangsrechten tot de distributie.
+
+RDF&nbsp;Property: | [accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
+:--- | :---
+Bereik | xsd:string
+Cardinaliteit | 0..1, Optioneel
+
+### Property: rights
+
+RDF&nbsp;Property: | [rights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_rights)
+:--- | :---
+Bereik | xsd:string
+Cardinaliteit | 0..1, Optioneel
+
+### Property: has policy
+
+Deze eigenschap verwijst naar een instantie van de ODRL klasse, waarin  
+
+RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_has_policy)
+:--- | :---
+Bereik | odrl:Policy
+Cardinaliteit | 0..1, Optioneel
+Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.overheid.nl zie nog verder moet worden uitgewerkt. 
+
+### Property: 
+
 dcat:accessURL	access URL	rdfs:Resource
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:accessService	access service	dcat:DataService
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:downloadURL	download URL	rdfs:Resource
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:byteSize	byte size	rdfs:Literal, typed as xsd:decimal
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:spatialResolutionInMeters	spatial resolution	xsd:decimal
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:temporalResolution	temporal resolution	xsd:duration
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dct:conformsTo	conforms to, linked schemas	dct:Standard
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:mediaType	media type	dct:MediaType
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dct:format	format	dct:MediaTypeOrExtent
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:compressFormat	compression format	dct:MediaType
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dcat:packageFormat	packaging format	dct:MediaType
-		
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
 		
 dcatap:availability 	availability	skos:Concept
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 spdx:checksum	checksum	spdx:Checksum
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 foaf:page	documentation	foaf:Document
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 dct:language	language	dct:LinguisticSystem
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
 adms:status	status	skos:Concept
-		
-	distributionType	
+
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
+
+### Property: 
+
+distributionType
+
+RDF&nbsp;Property: | []()
+:--- | :---
+Bereik | 
+Cardinaliteit | 
