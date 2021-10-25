@@ -8,13 +8,7 @@ Deze pagina inventariseert alle klassen en properties die onderdeel zijn van de 
 
 De onderstaande paragrafen beschrijven de klassen en properties zoals gespecificeerd in de W3C standaard. Hierbij zijn de definities van de properties naar het Nederlands vertaald. Bij elke property wordt de naam, het bereik en de cardinaliteit aangegeven. De naam bevat een link naar de DCAT2 specificatie op https://www.w3.org/TR/vocab-dcat-2/. Als een property niet wordt opgenomen in het toepassingsprofiel van data.overheid.nl, dan wordt deze keuze gemotiveerd in een extra Opmerking.
 
-## Class: Catalog
-
-Een catalogus beschrijft de collectie van metadata van resources, namelijk datasets en dataservices en catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus.
-
-> Opmerking: Een catalogus op data.overheid.nl vervult twee functies: (1) Een catalogus is zelf een soort dataset en vormt dus een informatie-object op het portaal, en (2) Het biedt de mogelijkheid om de datasets, dataservices en catalogi op het dataportaal te groeperen, bijvoorbeeld de datasets die afkomstig zijn van een bepaalde organisatie, of datasets die betrekking hebben op een bepaald onderwerp.
-
-Pagina [Catalogus](Catalogus) beschrijft de eigenschappen van een catalogus. Daarnaast bevat een catalogus eigenschappen die volgens het informatiemodel zijn opgenomen in de super-class [Cataloged Resource](Cataloged-Resource).
+[Catalogus](Catalogus)
 
 ## Class: Cataloged Resource volgens W3C
 
