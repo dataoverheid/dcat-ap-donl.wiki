@@ -4,7 +4,7 @@ Deze eigenschap verwijst naar de homepage van de catalogus.
 
 > **Vraag**: Verwijst de URL van de homepage naar de pagina op data.overheid.nl, of naar de originele pagina op de site van de aanbieder/eigenaar van de catalogus?
 
-RDF Property: | [foaf:homepage](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_homepage)
+RDF&nbsp;Property: | [foaf:homepage](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_homepage)
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 1..1
@@ -15,7 +15,7 @@ Deze eigenschap verwijst naar de codelijsten met mogelijke waarden voor thema's 
 
 > **Vraag**: Gaan we deze eigenschap ook gebruiken voor de uitbreiding met begrippen?
 
-RDF Property: | [dcat:themeTaxonomy](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_themes)
+RDF&nbsp;Property: | [dcat:themeTaxonomy](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_themes)
 :--- | :---
 Bereik | xsd:anyURI van een waardelijst, zoals gepubliceerd op https://waardelijsten.dcat-ap-donl.nl/
 Cardinaliteit | 0..*, optioneel
@@ -25,7 +25,7 @@ Opmerking | Op dit moment bevat dcat:theme alleen de waarden uit de taxonomie be
 
 Deze eigenschap verwijst naar de resources die in de catalogus zijn opgenomen.
 
-RDF Property: | [dct:hasPart](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_has_part)
+RDF&nbsp;Property: | [dct:hasPart](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_has_part)
 :--- | :---
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In plaats hiervan maken we gebruik van de meer specifieke properties `dcat:dataset`, `dcat:service` en `dcat:catalog`. Overigens zijn deze properties sub-properties van dct:hasPart.
 
@@ -33,17 +33,17 @@ Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In
 
 Deze eigenschap verwijst naar de (metadata van de) dataset die voorkomt in de catalogus.
 
-RDF Property: | [dcat:dataset](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_dataset)
+RDF&nbsp;Property: | [dcat:dataset](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_dataset)
 :--- | :---
 Bereik | dcat:Dataset
-Cardinaliteit | 1..*, verplicht
-Opmerking | Een catalogus heeft dus altijd tenminste een dataset.
+Cardinaliteit | 0..*, Aanbevolen
+Opmerking | Zie de discussie op https://github.com/SEMICeu/DCAT-AP/issues/180
 
 ### Property: service
 
 Deze eigenschap verwijst naar de (metadata van de) dataservice die voorkomt in de catalogus.
 
-RDF Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_service)
+RDF&nbsp;Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_service)
 :--- | :---
 Bereik | dcat:DataService
 Cardinaliteit | 0..*, aanbevolen
@@ -55,7 +55,7 @@ Deze eigenschap verwijst naar de (metadata van de) catalogus die voorkomt in de 
 
 > **Vraag**: Op dit moment is het op data.overheid.nl al mogelijk om catalogi op te nemen in een catalogus, maar worden deze catalogi geregistreerd als dataset. In DCAT2 is een catalogus, net als een dataset en dataservice, gemodelleerd als aparte resource. Hoe willen we hiermee omgaan?
 
-RDF Property: | [dcat:catalog](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog)
+RDF&nbsp;Property: | [dcat:catalog](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog)
 :--- | :---
 Bereik | dcat:Catalog
 Cardinaliteit | 0..*, aanbevolen
@@ -65,7 +65,7 @@ Opmerking | De mogelijkheid om een catalogus op te nemen in een catalogus is nie
 
 Deze eigenschap beschrijft de administratieve metadata van de registratie van een resource in een catalogus. HIerbij kan worden gedacht aan de datum/tijd waarop een bepaalde resource is geregistreerd.
 
-RDF Property: | [dcat:record](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_catalog_record)
+RDF&nbsp;Property: | [dcat:record](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_catalog_record)
 :--- | :---
 Bereik | dcat:CatalogRecord
 Opmerking | Deze property en de klasse dcat:CatalogRecord worden niet opgenomen in het toepassingsprofiel, omdat eerder is gebleken dat deze informatie weinig toevoegt en de uitwisseling van data nodeloos compliceert.
