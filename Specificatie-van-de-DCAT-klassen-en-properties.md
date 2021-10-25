@@ -30,3 +30,8 @@ Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource)
 
 De eigenschappen worden beschreven in [Dataset](Dataset)
 
+## Class: Distribution
+
+Een distributie beschrijft een specifieke representatie van een dataset. De aanbieder van een dataset kan de gegevens aanbieden in meerdere verschillende formaten en/of samenstellingen die zijn afgestemd op de behoeften van afnemers. Deze worden elk als afzonderlijke distributies beschreven en gerelateerd aan de dataset. Als een dataset (ook) wordt aangeboden in de vorm van een dataservice, dan worden hierover aanvullende gegevens opgenomen in een voorkomen van de klasse DataService en gerelateerd aan de bijbehorende distributie.
+
+De eigenschappen worden beschreven in [Distribution](Distribution)
