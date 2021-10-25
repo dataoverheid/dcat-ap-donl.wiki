@@ -4,7 +4,7 @@ Deze wiki beschrijft het toepassingsprofiel van DCAT2 voor data.overheid.nl. Dez
 
 [Definities](wiki/Definities)
 
-[Relevante Brondocumenten](wiki/Relevante-bronnen)
+[Referenties](wiki/Referenties)
 
 [Specificatie van de DCAT klassen en properties](wiki/Specificatie-van-de-DCAT-klassen-en-properties)
 * [Catalogus](wiki/Catalogus)
