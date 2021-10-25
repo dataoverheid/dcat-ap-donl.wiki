@@ -12,7 +12,7 @@ De onderstaande paragrafen beschrijven de klassen en properties zoals gespecific
 
 Een catalogus beschrijft de collectie van metadata van resources, namelijk datasets en dataservices en catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus.
 
-> Opmerking: De Catalog-klasse biedt de mogelijkheid om datasets te groeperen, bijvoorbeeld de datasets die afkomstig zijn van een bepaalde organisatie, of datasets die betrekking hebben op een bepaald onderwerp. 
+> Opmerking: Een catalogus op data.overheid.nl vervult twee functies: (1) Een catalogus is zelf een soort dataset en vormt dus een informatie-object op het portaal, en (2) Het biedt de mogelijkheid om de datasets, dataservices en catalogi op het dataportaal te groeperen, bijvoorbeeld de datasets die afkomstig zijn van een bepaalde organisatie, of datasets die betrekking hebben op een bepaald onderwerp.
 
 Pagina [Catalogus](Catalogus) beschrijft de eigenschappen van een catalogus. Daarnaast bevat een catalogus eigenschappen die volgens het informatiemodel zijn opgenomen in de super-class [Cataloged Resource](Cataloged-Resource).
 
