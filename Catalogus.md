@@ -1,3 +1,11 @@
+## Class: Catalog
+
+Een catalogus beschrijft de collectie van metadata van resources, namelijk datasets en dataservices en catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus.
+
+> Opmerking: Een catalogus op data.overheid.nl vervult twee functies: (1) Een catalogus is zelf een soort dataset en vormt dus een informatie-object op het portaal, en (2) Het biedt de mogelijkheid om de datasets, dataservices en catalogi op het dataportaal te groeperen, bijvoorbeeld de datasets die afkomstig zijn van een bepaalde organisatie, of datasets die betrekking hebben op een bepaald onderwerp.
+
+Deze pagina beschrijft de eigenschappen van een catalogus.
+
 ### Property: homepage
 
 Deze eigenschap verwijst naar de homepage van de catalogus.
