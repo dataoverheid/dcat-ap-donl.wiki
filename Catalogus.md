@@ -78,3 +78,6 @@ RDF&nbsp;Property: | [dcat:record](https://www.w3.org/TR/vocab-dcat-2/#Property:
 Bereik | dcat:CatalogRecord
 Opmerking | Deze property en de klasse dcat:CatalogRecord worden niet opgenomen in het toepassingsprofiel, omdat eerder is gebleken dat deze informatie weinig toevoegt en de uitwisseling van data nodeloos compliceert.
 
+## Class: Cataloged Resource
+
+Zie [Cataloged Resource](Cataloged-Resource)
