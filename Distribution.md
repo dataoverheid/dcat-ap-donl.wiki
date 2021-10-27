@@ -144,7 +144,7 @@ Cardinaliteit | 0..1, Aanbevolen
 
 ### Property: media type
 
-Deze eigenschap bevat het media type van de distributie, conform de indeling van IANA.
+Deze eigenschap bevat het media type van de distributie, conform de indeling van IANA [[IANA-MEDIA-TYPES]](Referenties#iana-media-types).
 
 
 RDF&nbsp;Property: | [dcat:mediaType]()
