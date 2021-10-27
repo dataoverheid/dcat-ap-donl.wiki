@@ -1,6 +1,6 @@
 # Overzicht van berichten
 
-## Aan de werkgroep
+## Berichten aan de werkgroep
 
 ### 27-10-2021 (?)
 
