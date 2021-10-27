@@ -75,86 +75,81 @@ Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.
 
 ### Property: access URL
 
-Deze eigenschap bevat de URL die eindgebruikers toegang geeft tot het data-bestand, de landingpagina van de dataset of het SPARQL endpoint.
+Deze eigenschap is van toepassing op datasets die toegankelijk worden gemaakt via een webservice. Het bevat het web-adres (URL) van de site die die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call.
 
-RDF&nbsp;Property: | [accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
+RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
 Bereik | xsd:anyURI
-Cardinaliteit | 1..1, Verplicht
-Opmerking | dcat:accessURL SHOULD be used for the URL of a service or location that can provide access to this distribution, typically through a Web form, query or API call.
-
-dcat:downloadURL is preferred for direct links to downloadable resources.
+Cardinaliteit | 0..1, Aanbevolen
+Opmerking | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
 
 ### Property: access service
 
-Deze eigenschap is van toepassing wanneer de distributie een `dataservice` betreft. Het verwijst naar de instantie van Dataservice waarin nadere informatie over de dataservice is opgenomnen. 
+Deze eigenschap is van toepassing wanneer de distributie een `dataservice` betreft. Het verwijst naar de instantie van Dataservice waarin nadere informatie over de dataservice is opgenomen. 
 
-		dcat:DataService
-
-
-RDF&nbsp;Property: | [accessService]()
+RDF&nbsp;Property: | [dcat:accessService](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_service)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | dcat:DataService
+Cardinaliteit | 0..1, Aanbevolen
+Opmerking | Deze eigenschap is nieuw in DCAT2 en biedt aanbieders van datasets de mogelijkheid om extra informatie te verstrekken over datasets die via een dataservice wordt aangeboden. In DCAT1 bood eigenschap dcat:accessURL de mogelijkheid om te verwijzen naar de locatie van de webservice. Deze eigenschap blijft beschikbaar in DCAT 2, zodat het backwards compatible blijft met DCAT 1.
 
-### Property: 
+### Property: download URL
 
-dcat:downloadURL	download URL	rdfs:Resource
+Deze eigenschap bevat de URL waarmee eindgebruikers het bestand kunnen downloaden in een van de beschikbare formaten. Dit formaat wordt aangegeven in de distributie in eigenschap dct:format en/of dcat:mediaType.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:downloadURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_download_url)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:anyURI
+Cardinaliteit | 0..1, Aanbevolen
+Opmerking | Op data.overheid.nl blijkt de vulling van deze eigenschap altijd gelijk aan dcat:accessURL. Mogelijk kan deze eigenschap daardoor vervallen.
 
-### Property: 
+### Property: byte size
 
-dcat:byteSize	byte size	rdfs:Literal, typed as xsd:decimal
+De omvang van de distributie (het feitelijke bestand) in bites
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:byteSize](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_size)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:decimal
+Cardinaliteit | 0..1, Aanbevolen
+Opmerking | Deze eigenschap is niet van toepassing op distributies die beschikbaar zijn als dataservice.
 
-### Property: 
+### Property: spatial resolution
 
-dcat:spatialResolutionInMeters	spatial resolution	xsd:decimal
+Deze eigenschap geeft een indicatie van het geografische detailniveau in meters van de gegevens in de distributie.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_spatial_resolution)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:decimal
+Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
+Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
-### Property: 
+### Property: temporal resolution
 
-dcat:temporalResolution	temporal resolution	xsd:duration
+Deze eigenschap beschrijft de periode waarop de gegevens in de distributie betrekking hebben.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_temporal_resolution)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:duration
+Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
+Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
-### Property: 
+### Property: conforms to, linked schemas
 
-dct:conformsTo	conforms to, linked schemas	dct:Standard
+Deze eigenschap verwijst naar een vastgestelde standaard waaraan de data in de distributie voldoet.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_conforms_to)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst
+Cardinaliteit | 0..1, Aanbevolen
 
-### Property: 
+### Property: media type
 
-dcat:mediaType	media type	dct:MediaType
+Deze eigenschap bevat het media type van de distributie, conform de indeling van IANA.
 
 
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:mediaType]()
 :--- | :---
-Bereik | 
+Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
 Cardinaliteit | 
 
 ### Property: 
