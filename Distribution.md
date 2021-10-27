@@ -144,33 +144,33 @@ Cardinaliteit | 0..1, Aanbevolen
 
 ### Property: media type
 
-Deze eigenschap bevat het media type van de distributie, conform de indeling van IANA [[IANA-MEDIA-TYPES]](Referenties#iana-media-types).
-
+Deze eigenschap bevat informatie over de bestandsindeling (of MIME type) van de distributie, volgens de indeling van IANA [[IANA-MEDIA-TYPES]](Referenties#iana-media-types).
 
 RDF&nbsp;Property: | [dcat:mediaType]()
 :--- | :---
 Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
-Cardinaliteit | 
+Cardinaliteit | 0..1, Aanbevolen
+Zie ook | dct:format. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
+Opmerking | Afstemmen met Willem, omdat zijn opmerking afwijkt van die in DCAT2.
 
-### Property: 
+### Property: format
 
-dct:format	format	dct:MediaTypeOrExtent
+Deze eigenschap bevat informatie over het bestandsformaat van de distributie volgens de indeling van het publicatiebureau van de EU.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dct:format](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_format)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst mdr:Filetype, zie https://waardelijsten.dcat-ap-donl.nl/mdr_filetype_nal.json
+Cardinaliteit | 0..1, Optioneel
+Zie ook| dct:mediaType. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
+Opmerking | Afstemmen met Willem, omdat zijn opmerking afwijkt van die in DCAT2.
 
-### Property: 
+### Property: compression format
 
-dcat:compressFormat	compression format	dct:MediaType
+Deze eigenschap specificeert het compressie-formaat van de distributie die is toegepast om de omvang van het bestand te verminderen.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:compressFormat](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_compression_format)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
 ### Property: 
 
