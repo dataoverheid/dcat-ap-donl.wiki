@@ -4,9 +4,9 @@
 
 ### 27-10-2021 (?)
 
-Kees Trautwein en Jan Meijer hebben de afgelopen weken gewerkt aan de inrichting van de [wiki op GitHub](https://github.com/dataoverheid/dcat-ap-donl/wiki). Deze zal een overzicht bieden van alle klassen en properties van [DCAT 2](https://www.w3.org/TR/vocab-dcat-2/), met Nederlandstalige definities. Bij elke property zullen we aangegeven of deze is opgenomen in het toepassingsprofiel. In dat geval nemen we hierbij ook het bereik en de cardinaliteit op. 
+Kees Trautwein en Jan Meijer hebben de afgelopen weken gewerkt aan de inrichting van de [wiki op GitHub](https://github.com/dataoverheid/dcat-ap-donl/wiki). Deze zal een overzicht bieden van alle klassen en properties van [DCAT 2](https://www.w3.org/TR/vocab-dcat-2/), met Nederlandstalige definities. Bij elke property zullen we aangeven of deze is opgenomen in het toepassingsprofiel. In dat geval nemen we hierbij ook het bereik en de cardinaliteit op. 
 
-Zodra we klaar zijn met de initiële opzet van de specificatie, laten we je dit weten.
+Zodra we deze initiële opzet van de specificatie hebben afgerond, laten we je dit weten.
 
 **Scope**
 
