@@ -12,7 +12,7 @@ Zodra we deze initiële opzet van de specificatie hebben afgerond, laten we je d
 
 De primaire scope van de specificatie van het toepassingsprofiel is de uitwisseling van informatie over datasets en dataservices met `data.overheid.nl`. Dit is vooral een praktische keuze die ertoe moet leiden dat we op korte termijn data.overheid.nl kunnen upgraden. Hierbij streven we er naar om backwards compatible te zijn met het huidige toepassingsprofiel voor DCAT 1.
 
-Daarnaast streven we naar een breder toepassing van DCAT voor uitwisseling tussen verschillende diensten met name tussen data.overheid.nl, Stelselcatalogus en Platform Stelsel van Basisregistraties van Logius. 
+Daarnaast streven we naar een bredere toepassing van DCAT voor uitwisseling tussen verschillende diensten met name tussen data.overheid.nl, Stelselcatalogus en Platform Stelsel van Basisregistraties van Logius. 
 
 We staan daarom open voor zowel commentaar op de beperkte scope als voor bredere toepassing. Op die manier zouden we het toepassingsprofiel voor data.overheid.nl door kunnen ontwikkelen richting een toepassingsprofiel voor Nederland (DCAT-AP-NL-2). Als dat aan de orde is, dan richten we hiervoor een aparte omgeving in, zodat er geen verwarring ontstaat.
 
