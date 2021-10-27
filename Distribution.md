@@ -65,7 +65,7 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: has policy
 
-Deze eigenschap verwijst naar een instantie van de ODRL klasse, waarin  
+Deze eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
 
 RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_has_policy)
 :--- | :---
@@ -73,22 +73,26 @@ Bereik | odrl:Policy
 Cardinaliteit | 0..1, Optioneel
 Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.overheid.nl zie nog verder moet worden uitgewerkt. 
 
-### Property: 
+### Property: access URL
 
-dcat:accessURL	access URL	rdfs:Resource
+Deze eigenschap bevat de URL die eindgebruikers toegang geeft tot het data-bestand, de landingpagina van de dataset of het SPARQL endpoint.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:anyURI
+Cardinaliteit | 1..1, Verplicht
+Opmerking | dcat:accessURL SHOULD be used for the URL of a service or location that can provide access to this distribution, typically through a Web form, query or API call.
 
-### Property: 
+dcat:downloadURL is preferred for direct links to downloadable resources.
 
-dcat:accessService	access service	dcat:DataService
+### Property: access service
+
+Deze eigenschap is van toepassing wanneer de distributie een `dataservice` betreft. Het verwijst naar de instantie van Dataservice waarin nadere informatie over de dataservice is opgenomnen. 
+
+		dcat:DataService
 
 
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [accessService]()
 :--- | :---
 Bereik | 
 Cardinaliteit | 
