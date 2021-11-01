@@ -65,7 +65,7 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: has policy
 
-De eigenschappen access rights, rights en license beschrijven de gebruiks- en toegangsrechten in tekst. Er is echter behoefte om de afspraken over het gebruik van data tussen aanbieder en vrager/eindgebruiker in een gestructureerde manier te beschrijven, zodat ze ook machine leesbaar worden. Hiervoor heeft W3C de standarad [Open Digital Rights Language (ODRL)](https://www.w3.org/TR/odrl-model/) ontwikkeld.
+De eigenschappen access rights, rights en license beschrijven de gebruiks- en toegangsrechten in tekst. Er is echter behoefte om de afspraken over het gebruik van data tussen aanbieder en vrager/eindgebruiker op een meer gestructureerde manier te beschrijven, zodat ze ook machine leesbaar worden. Hiervoor heeft W3C de standarad [Open Digital Rights Language (ODRL)](https://www.w3.org/TR/odrl-model/) ontwikkeld.
 
 De `has policy` eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
 
