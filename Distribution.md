@@ -65,13 +65,15 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: has policy
 
+In sommige gevallen zijn de gegevens in een distributie van dien aard dat er aanvullende afspraken nodig zijn tussen aanbieder en vrager/eindgebruiker van de data. In dat geval volstaan de overige eigenschappen zoals access rights, rights en license niet en is er behoefte aan een gestructureerde manier om gebruikscondities te beschrijven, zodat ze ook machine leesbaar worden. 
+
 Deze eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
 
 RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_has_policy)
 :--- | :---
 Bereik | odrl:Policy
 Cardinaliteit | 0..1, Optioneel
-Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.overheid.nl zie nog verder moet worden uitgewerkt. 
+Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
 
 ### Property: access URL
 
