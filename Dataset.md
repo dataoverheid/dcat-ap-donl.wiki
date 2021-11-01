@@ -1,8 +1,10 @@
-## Class: Dataset
+# Class: Dataset
 
 Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.
 
 Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van Cataloged Resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
+
+## Properties van Dataset
 
 ### Property: dataset distribution
 
@@ -70,11 +72,11 @@ RDF&nbsp;Property: | [prov:wasGeneratedBy](https://www.w3.org/TR/vocab-dcat-2/#P
 Bereik | prov:Entity
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl.
 
-## Class: Cataloged Resource
+## Properties van superclass Cataloged Resource
 
 Zie [Cataloged Resource](Cataloged-Resource)
 
-## Overige properties volgens het Europese toepassingsprofiel
+## Overige properties volgens het Europese toepassingsprofiel DCAT-AP-EU
 
 Een Dataset in het Europese toepassingsprofiel bevat enkele eigenschappen die geen onderdeel zijn van de DCAT 2 standaard. Hierbij gaat het om de volgende eigenschappen. 
 
