@@ -65,15 +65,15 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: has policy
 
-In sommige gevallen zijn de gegevens in een distributie van dien aard dat er aanvullende afspraken nodig zijn tussen aanbieder en vrager/eindgebruiker van de data. In dat geval volstaan de overige eigenschappen zoals access rights, rights en license niet en is er behoefte aan een gestructureerde manier om gebruikscondities te beschrijven, zodat ze ook machine leesbaar worden. 
+De eigenschappen access rights, rights en license beschrijven de gebruiks- en toegangsrechten in tekst. Er is echter behoefte om de afspraken over het gebruik van data tussen aanbieder en vrager/eindgebruiker in een gestructureerde manier te beschrijven, zodat ze ook machine leesbaar worden. Hiervoor heeft W3C de standarad [Open Digital Rights Language (ODRL)](https://www.w3.org/TR/odrl-model/) ontwikkeld.
 
-Deze eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
+De `has policy` eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
 
 RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_has_policy)
 :--- | :---
 Bereik | odrl:Policy
 Cardinaliteit | 0..1, Optioneel
-Opmerking | Deze eigenschap is onderwerp van een van de uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
+Opmerking | Deze eigenschap is onderwerp van een van een uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
 
 ### Property: access URL
 
@@ -238,9 +238,11 @@ Vraag | Is het überhaupt gewenst om op data.overheid.nl distributies op te neme
 
 ### Property: distribution type
 
-Deze eigenschap is specifiek voor data.overheid.nl. Het is bedoelt om verschillende soorten distributies te onderscheiden, aan de hand van mogelijke typen in een waardelijst. Voorbeelden hiervan zijn: `Data schema`, `Documentatie`, 'Downloadbaar bestand`, `Visualisatie`, of `Webservice`.  
+Deze eigenschap is specifiek voor data.overheid.nl. Het is bedoelt om verschillende soorten distributies te onderscheiden, aan de hand van mogelijke typen in een waardelijst. Voorbeelden hiervan zijn: `Data schema`, `Documentatie`, `Downloadbaar bestand`, `Visualisatie`, of `Webservice`.  
 
 RDF&nbsp;Property: | [donl:distributionType]()
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst donl:DistributionType, zie https://waardelijsten.dcat-ap-donl.nl/donl_distributiontype.json
+Cardinaliteit | 1..1, Verplicht, default waarde is `Downloadbaar bestand`.
+Opmerking | De waarde `Webservice` kan vervallen, omdat DCAT 2 hiervoor de nieuwe klasse DataService heeft geïntroduceerd.
+Vraag | Is dit een eigenschap die we partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel?
