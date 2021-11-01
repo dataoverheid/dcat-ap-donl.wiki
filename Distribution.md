@@ -49,7 +49,7 @@ Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen 
 
 Deze eigenschap verwijst middels een waardelijst naar de licentie die van toepassing is op deze distributie.
 
-RDF&nbsp;Property: | [license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
+RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
 :--- | :---
 Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json
 Cardinaliteit | 1..1, Verplicht
