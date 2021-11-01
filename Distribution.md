@@ -58,14 +58,16 @@ Cardinaliteit | 1..1, Verplicht
 
 Deze eigenschap beschrijft de toegangsrechten tot de distributie.
 
-RDF&nbsp;Property: | [accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
+RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..1, Optioneel
 
 ### Property: rights
 
-RDF&nbsp;Property: | [rights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_rights)
+Deze eigenschap beschrijft de overige gebruiksrechten die niet wordfen gedekt met dct:license of dct:accessRights, zoals de copyright statements.
+
+RDF&nbsp;Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_rights)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..1, Optioneel
