@@ -43,7 +43,7 @@ RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property
 Bereik | xsd:dateTime
 Cardinaliteit | 1..1, Aanbevolen
 Opmerking | Bij de eerstvolgende wijziging wordt de oude wijzigingsdatum overschreven.
-Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen in de actualiteit van de gegevens in de distributie. Is het beter om dit gegeven verplicht te maken?
+Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen in de actualiteit van de gegevens in de distributie. Is het beter om dit gegeven verplicht te maken? Zie [Issue #4](../issues/4)
 
 ### Property: license
 
