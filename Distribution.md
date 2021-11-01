@@ -26,6 +26,8 @@ Opmerking | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt
 
 ### Property: release date
 
+Deze eigenschap geeft de datum waarop de data-eigenaar de distributie voor de eerste keer heeft gepubliceerd.
+
 RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_release_date)
 :--- | :---
 Bereik | xsd:dateTime
