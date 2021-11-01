@@ -66,7 +66,7 @@ Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, z
 
 ### Property: rights
 
-Deze eigenschap beschrijft de overige gebruiksrechten die niet wordfen gedekt met dct:license of dct:accessRights, zoals de copyright statements.
+Deze eigenschap beschrijft de overige gebruiksrechten die niet worden gedekt met dct:license of dct:accessRights, zoals de copyright statements.
 
 RDF&nbsp;Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_rights)
 :--- | :---
@@ -83,7 +83,7 @@ RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | odrl:Policy
 Cardinaliteit | 0..1, Optioneel
-Opmerking | Deze eigenschap is onderwerp van een van een uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
+Opmerking | Deze eigenschap is onderwerp van een uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
 
 ### Property: access URL
 
