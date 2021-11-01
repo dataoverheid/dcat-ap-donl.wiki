@@ -201,46 +201,44 @@ RDF&nbsp;Property: | [spdx:checksum](https://spdx.org/rdf/terms/#d4e165)
 Bereik | spdx:Checksum
 Cardinaliteit | 0..1, Optioneel
 Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en wordt geïntroduceerd in DCAT3. Hierover was in de werkgroep wel discussie, omdat het niet wordt gebruikt. Zie https://github.com/SEMICeu/DCAT-AP/issues/24
-Opmerking 2 | De spdx:Checksum klasse bevat naast de berekende checksum-waarde ook een property die het gebruikte algoritme aangeeft: <spdx:Checksum>
-<spdx:checksumValue>d6a770ba38583ed4bb4525bd96e50461655d2759</spdx:checksumValue>
-<spdx:algorithm rdf:resource="http://spdx.org/rdf/terms#checksumAlgorithm_sha1"″/>
-</spdx:Checksum> 
+Opmerking 2 | De spdx:Checksum klasse bevat naast de berekende checksum-waarde ook een property die het gebruikte algoritme aangeeft. Op dit moment ondersteunt DCAT-AP-EU alleen SHA1 (spdx:checksumAlgorithm_sha1).
 
-### Property: 
+### Property: documentation
 
-foaf:page	documentation	foaf:Document
+Deze eigenschap verwijst naar de informatiepagina over de distributie.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | foaf:page
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | xsd:anyURI
+Cardinaliteit | 0..n, Optioneel
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
 
-### Property: 
+### Property: language
 
-dct:language	language	dct:LinguisticSystem
+Deze eigenschap beschrijft de natuurlijke taal van de distributie.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | dct:language
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
+Opmerking 2 | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat de taal al kan worden aangegeven in de bijbehorende dataset.
 
-### Property: 
+### Property: status
 
-adms:status	status	skos:Concept
+Deze eigenschap beschrijft de ontwikkelstadium van de distributie. Deze moet een van de volgende waarden bevatten: afgerond, verouderd, in ontwikkeling of ingetrokken.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [adms:status]()
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst adms:DistributieStatus, zie https://waardelijsten.dcat-ap-donl.nl/adms_distributiestatus.json
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
+Opmerking 2 | Deze property wordt verwijderd uit het toepassingsprofiel van data.overheid.nl, omdat het niet wordt gebruikt. 
+Vraag | Is het überhaupt gewenst om op data.overheid.nl distributies op te nemen die afgeschreven, in ontwikkeling of ingetrokken zijn?
 
-### Property: 
+### Property: distribution type
 
-distributionType
+Deze eigenschap is specifiek voor data.overheid.nl. Het is bedoelt om verschillende soorten distributies te onderscheiden, aan de hand van mogelijke typen in een waardelijst. Voorbeelden hiervan zijn: `Data schema`, `Documentatie`, 'Downloadbaar bestand`, `Visualisatie`, of `Webservice`.  
 
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [donl:distributionType]()
 :--- | :---
 Bereik | 
 Cardinaliteit | 
