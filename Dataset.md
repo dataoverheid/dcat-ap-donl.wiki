@@ -1,6 +1,6 @@
 # Class: Dataset
 
-Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.
+Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.[[DCAT-AP-EU-REPO]](#DCAT-AP-EU-REPO)
 
 Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van Cataloged Resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
 
