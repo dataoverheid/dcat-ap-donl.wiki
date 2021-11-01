@@ -1,6 +1,6 @@
 # Class: Dataset
 
-Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.
+Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.[[TPL]](#TPL)
 
 Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van Cataloged Resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
 
@@ -236,3 +236,7 @@ RDF&nbsp;Property: | donl:sourceCatalog
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
 Opmerking | Default waarde is `data.overheid.nl`
+
+#### Notes
+
+<a name="TPL">[TPL]</a> footnote template
