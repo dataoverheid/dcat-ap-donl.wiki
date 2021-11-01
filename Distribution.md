@@ -62,6 +62,7 @@ RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Prop
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..1, Optioneel
+Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, zie https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
 
 ### Property: rights
 
