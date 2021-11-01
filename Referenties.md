@@ -2,9 +2,9 @@
 
 ## Referenties
 
-<a name="DCAT-AP-EU-REPO">[DCAT-AP-EU-REPO]</a> De GitHub repository van het Europese toepassingsprofiel van DCAT 2, zie https://github.com/SEMICeu/DCAT-AP/tree/master/releases/2.0.1
+<a name="DCAT-AP-EU-REPO">[DCAT-AP-EU-REPO]</a>  De GitHub repository van het Europese toepassingsprofiel van DCAT 2, zie https://github.com/SEMICeu/DCAT-AP/tree/master/releases/2.0.1
 
-<a name="DCAT-AP-EU-ISSUES">[DCAT-AP-EU-ISSUES]</a> De actuele en historische issues bij het Europese toepassingsprofiel van DCAT, zie https://github.com/SEMICeu/DCAT-AP/issues
+<a name="DCAT-AP-EU-ISSUES">[DCAT-AP-EU-ISSUES]</a>    De actuele en historische issues bij het Europese toepassingsprofiel van DCAT, zie https://github.com/SEMICeu/DCAT-AP/issues
 
 <a name="IANA-MEDIA-TYPES">[IANA-MEDIA-TYPES]</a> Media Types. IANA. URL: https://www.iana.org/assignments/media-types/
 
