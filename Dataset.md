@@ -166,6 +166,8 @@ Opmerking | Deze eigenschap nemen we niet over.
 
 ## Aanvullingen volgens het DCAT1 toepassingsprofiel van data.overheid.nl
 
+De huidige versie van data.overheid.nl maakt gebruik van [DCAT-AP-DONL 1.1](https://dcat-ap-donl.readthedocs.io/en/latest/) toepassingsprofiel. De onderstaande paragrafen geven een overzicht van de properties die specifiek zijn voor dit toepassingsprofiel en hoe en of deze terugkeren in het nieuwe toepassingsprofiel.
+
 ### Property: metadataLanguage
 
 Deze eigenschap beschrijft de natuurlijke taal waarin de dataset is beschreven. Deze eigenschap kan vervallen, omdat deze eigenschap [dct:language(Cataloged-Resource#property-language) hiervoor is bedoeld.
