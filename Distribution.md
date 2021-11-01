@@ -26,7 +26,7 @@ Opmerking | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt
 
 ### Property: release date
 
-Deze eigenschap geeft de datum waarop de data-eigenaar de distributie voor de eerste keer heeft gepubliceerd.
+Deze eigenschap bevat de datum waarop de data-eigenaar de distributie voor de eerste keer heeft gepubliceerd.
 
 RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_release_date)
 :--- | :---
@@ -36,11 +36,13 @@ Opmerking | De datum verwijst naar het eerste moment van publicatie door de data
 
 ### Property: update/modification date
 
+Deze eigenschap bevat de datum waarop de data-eigenaar de distributie voor het laatst heeft gewijzigd.
+
 RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_update_date)
 :--- | :---
 Bereik | xsd:dateTime
-Cardinaliteit | 0..1, Optioneel
-Opmerking | Deze datum betreft de meest recente datum waarop de distributie is gewijzigd door de data-eigenaar. Bij de eerstvolgende wijziging wordt dus de oude wijzigingsdatum overschreven.
+Cardinaliteit | 1..1, Aanbevolen
+Opmerking | Bij de eerstvolgende wijziging wordt de oude wijzigingsdatum overschreven.
 
 ### Property: license
 
