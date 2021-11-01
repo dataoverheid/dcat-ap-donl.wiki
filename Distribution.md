@@ -146,7 +146,7 @@ Cardinaliteit | 0..1, Aanbevolen
 
 Deze eigenschap bevat informatie over de bestandsindeling (of MIME type) van de distributie, volgens de indeling van IANA [[IANA-MEDIA-TYPES]](Referenties#iana-media-types).
 
-RDF&nbsp;Property: | [dcat:mediaType]()
+RDF&nbsp;Property: | [dcat:mediaType](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_media_type)
 :--- | :---
 Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
 Cardinaliteit | 0..1, Aanbevolen
@@ -172,35 +172,39 @@ RDF&nbsp;Property: | [dcat:compressFormat](https://www.w3.org/TR/vocab-dcat-2/#P
 :--- | :---
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
-### Property: 
+### Property: packaging format
 
-dcat:packageFormat	packaging format	dct:MediaType
+Deze eigenschap is van toepassing op distributies van datasets die zijn samengesteld uit meerdere bestanden en vervolgens worden gebundeld in bijvoorbeeld een zip-bestand. Als dit het geval is, geeft deze eigenschap het media type van het pakket.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [dcat:packageFormat](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_packaging_format)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
+Opmerking | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl, omdat het in praktijk niet voorkomt.
 
-### Property: 
-		
-dcatap:availability 	availability	skos:Concept
+### Property: availability
 
+Deze eigenschap geeft aan hoe lang de distributie beschikbaar zal blijven.
 
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | dcatap:availability
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | Waardelijst
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en komt niet voor in DCAT2.
+Opmerking 2 | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl.
 
-### Property: 
+### Property: checksum
 
-spdx:checksum	checksum	spdx:Checksum
+Met een checksum of controlegetal kan een afnemer eenvoudig vaststellen of een gedownload bestand identiek is aan het aangeboden bestand (en dus niet tussentijds is gewijzigd).
+Deze eigenschap bevat de uitkomst van de checksum of controlegetal die de bronhouder heeft berekend over de inhoud van het data-bestand in de distributie. Wanneer afnemers deze checkum zelf ook berekenen, nadat ze het bestand hebben gedownload, kunnen zij met behoorlijke zekerheid vaststellen dat zij het originele bestand hebben gedownload, door de checksums met elkaar te vergelijken. Deze moeten aan elkaar gelijk zijn.
 
-
-RDF&nbsp;Property: | []()
+RDF&nbsp;Property: | [spdx:checksum](https://spdx.org/rdf/terms/#d4e165)
 :--- | :---
-Bereik | 
-Cardinaliteit | 
+Bereik | spdx:Checksum
+Cardinaliteit | 0..1, Optioneel
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en wordt geïntroduceerd in DCAT3. Hierover was in de werkgroep wel discussie, omdat het niet wordt gebruikt. Zie https://github.com/SEMICeu/DCAT-AP/issues/24
+Opmerking 2 | De spdx:Checksum klasse bevat naast de berekende checksum-waarde ook een property die het gebruikte algoritme aangeeft: <spdx:Checksum>
+<spdx:checksumValue>d6a770ba38583ed4bb4525bd96e50461655d2759</spdx:checksumValue>
+<spdx:algorithm rdf:resource="http://spdx.org/rdf/terms#checksumAlgorithm_sha1"″/>
+</spdx:Checksum> 
 
 ### Property: 
 
