@@ -242,14 +242,12 @@ Opmerking 2 | Deze property wordt niet overgenomen in het toepassingsprofiel van
 
 ### Property: status
 
-Deze eigenschap beschrijft de ontwikkelstadium van de distributie. Deze moet een van de volgende waarden bevatten: afgerond, verouderd, in ontwikkeling of ingetrokken.
+Deze eigenschap beschrijft de ontwikkelstadium van de distributie. Deze moet een van de volgende waarden bevatten: `afgerond`, `verouderd`, `in ontwikkeling` of `ingetrokken`.
 
 RDF&nbsp;Property: | [adms:status]()
 :--- | :---
 Bereik | Waardelijst adms:DistributieStatus, zie https://waardelijsten.dcat-ap-donl.nl/adms_distributiestatus.json
-Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
-Opmerking 2 | Deze property wordt verwijderd uit het toepassingsprofiel van data.overheid.nl, omdat het niet wordt gebruikt. 
-Vraag | Is het überhaupt gewenst om op data.overheid.nl distributies op te nemen die afgeschreven, in ontwikkeling of ingetrokken zijn?
+Opmerking | Deze property is specifiek voor DCAT-AP-EU.
 
 ### Property: distribution type
 
