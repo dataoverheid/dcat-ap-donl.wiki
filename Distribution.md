@@ -47,7 +47,7 @@ Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen 
 
 ### Property: license
 
-Deze eigenschap verwijst middels een waardelijst naar de licentie die van toepassing is op deze distributie.
+Deze eigenschap verwijst middels een waardelijst naar de licentie die van toepassing is op gegevens in deze distributie.
 
 RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
 :--- | :---
