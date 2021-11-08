@@ -242,7 +242,7 @@ Opmerking 2 | Deze property wordt niet overgenomen in het toepassingsprofiel van
 
 ### Property: status
 
-Deze eigenschap beschrijft de ontwikkelstadium van de distributie. Deze moet een van de volgende waarden bevatten: `afgerond`, `verouderd`, `in ontwikkeling` of `ingetrokken`.
+Deze eigenschap beschrijft de toestand van de gegevens in de distributie. Deze moet een van de volgende waarden bevatten: `afgerond`, `verouderd`, `in ontwikkeling` of `ingetrokken`.
 
 RDF&nbsp;Property: | [adms:status]()
 :--- | :---
