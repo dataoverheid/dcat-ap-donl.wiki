@@ -258,4 +258,4 @@ RDF&nbsp;Property: | [donl:distributionType]()
 Bereik | Waardelijst donl:DistributionType, zie https://waardelijsten.dcat-ap-donl.nl/donl_distributiontype.json
 Cardinaliteit | 1..1, Verplicht, default waarde is `Downloadbaar bestand`.
 Opmerking | De waarde `Webservice` kan vervallen, omdat DCAT 2 hiervoor de nieuwe klasse DataService heeft geïntroduceerd.
-Vraag | Is dit een eigenschap die we partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel?
+Vraag | Is dit een eigenschap die partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel?
