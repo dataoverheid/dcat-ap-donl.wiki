@@ -98,7 +98,6 @@ RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Proper
 Bereik | xsd:anyURI
 Cardinaliteit | 0..1, Aanbevolen
 Opmerking 1 | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
-Opmerking 2 | Het is van toepassing op distributions die toegankelijk worden gemaakt via een webservice.
 
 ### Property: access service
 
