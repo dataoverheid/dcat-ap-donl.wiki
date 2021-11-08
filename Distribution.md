@@ -47,6 +47,8 @@ Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen 
 
 ### Property: license
 
+De eigenschap beschrijft de formele of wettelijke toestemming waaronder de gegevens in de distributie gebruikt mogen worden. 
+
 Deze eigenschap verwijst naar de `Creative Commons licentie` die van toepassing is op gegevens in deze distributie. Zie ook https://creativecommons.nl/uitleg/. Als de gegevens in de distribution niet `open` zijn, moet worden gekozen voor de waarde "Geen open licentie".
 
 RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
