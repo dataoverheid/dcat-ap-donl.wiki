@@ -63,7 +63,7 @@ Deze eigenschap beschrijft de toegangsrechten tot de distributie.
 
 RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
 :--- | :---
-Bereik | xsd:string
+Bereik | Een waardelijst, in overeenstemming met die van het Europese publicatiebureau.
 Cardinaliteit | 0..1, Aanbevolen
 Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, zie https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
 
