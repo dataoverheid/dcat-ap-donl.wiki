@@ -36,12 +36,12 @@ Opmerking | De datum verwijst naar het eerste moment van publicatie door de data
 
 ### Property: update/modification date
 
-Deze eigenschap bevat de datum waarop de data-eigenaar de distributie voor het laatst heeft gewijzigd.
+Deze eigenschap bevat de datum waarop de data-eigenaar de gegevens van de distributie voor het laatst heeft gewijzigd. Dat geldt zowel voor een wijziging van de inhoud van de distributie als in de metadata van de distributie. 
 
 RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_update_date)
 :--- | :---
 Bereik | xsd:dateTime
-Cardinaliteit | 1..1, Aanbevolen
+Cardinaliteit | 0..1, Aanbevolen
 Opmerking | Bij de eerstvolgende wijziging wordt de oude wijzigingsdatum overschreven.
 Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen in de actualiteit van de gegevens in de distributie. Is het beter om dit gegeven verplicht te maken? Zie [Issue #4](../issues/4)
 
