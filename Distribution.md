@@ -141,7 +141,7 @@ Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel v
 
 ### Property: temporal resolution
 
-Deze eigenschap beschrijft de periode waarop de gegevens in de distributie betrekking hebben.
+Deze eigenschap beschrijft de kleinste periode tussen twee data-items in de distributie.
 
 RDF&nbsp;Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_temporal_resolution)
 :--- | :---
