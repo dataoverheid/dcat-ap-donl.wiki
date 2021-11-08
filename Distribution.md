@@ -91,13 +91,14 @@ Opmerking | Deze eigenschap is onderwerp van een uitbreidingen voor data.overhei
 
 ### Property: access URL
 
-Deze eigenschap is van toepassing op datasets die toegankelijk worden gemaakt via een webservice. Het bevat het web-adres (URL) van de site die die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call.
+Deze eigenschap bevat het web-adres (URL) van de site die die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call.
 
 RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 0..1, Aanbevolen
-Opmerking | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
+Opmerking 1 | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
+Opmerking 2 | Het is van toepassing op distributions die toegankelijk worden gemaakt via een webservice.
 
 ### Property: access service
 
