@@ -117,7 +117,6 @@ RDF&nbsp;Property: | [dcat:downloadURL](https://www.w3.org/TR/vocab-dcat-2/#Prop
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 0..1, Aanbevolen
-Opmerking | Op data.overheid.nl blijkt de vulling van deze eigenschap altijd gelijk aan dcat:accessURL. Mogelijk kan deze eigenschap daardoor vervallen.
 
 ### Property: byte size
 
