@@ -63,9 +63,10 @@ Deze eigenschap beschrijft de toegangsrechten tot de distributie.
 
 RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
 :--- | :---
-Bereik | Een waardelijst, in overeenstemming met die van het Europese publicatiebureau.
+Bereik | Waardelijst Overheid:Openbaarheidsniveau, zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 Cardinaliteit | 0..1, Aanbevolen
 Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, zie https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
+Vraag | Is het nodig om naast eigenschap dct:accessRights in de dataset ook een eigenschap op te nemen in de distribution?
 
 ### Property: rights
 
