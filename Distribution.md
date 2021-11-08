@@ -135,6 +135,7 @@ Deze eigenschap geeft een indicatie van het geografische detailniveau in meters 
 RDF&nbsp;Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_spatial_resolution)
 :--- | :---
 Bereik | xsd:decimal
+Cardinaliteit | 0..1, Optioneel
 Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
 Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
@@ -145,6 +146,7 @@ Deze eigenschap beschrijft de periode waarop de gegevens in de distributie betre
 RDF&nbsp;Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_temporal_resolution)
 :--- | :---
 Bereik | xsd:duration
+Cardinaliteit | 0..1, Optioneel
 Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
 Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
