@@ -204,7 +204,7 @@ Deze eigenschap geeft aan hoe lang de distributie beschikbaar zal blijven.
 
 RDF&nbsp;Property: | dcatap:availability
 :--- | :---
-Bereik | Waardelijst
+Bereik | Waardelijst bestaande uit de volgende waarden: temporary, experimental, available, stable.
 Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en komt niet voor in DCAT2.
 Opmerking 2 | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl.
 
