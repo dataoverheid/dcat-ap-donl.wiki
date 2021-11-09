@@ -46,7 +46,7 @@ Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van
 
 ### Property: temporal coverage
 
-Deze eigenschap beschrijft de periode waarop de gegevens in de dataset betrekking hebben.
+Deze eigenschap beschrijft de kleinste periode tussen twee data-items in de dataset.
 
 RDF&nbsp;Property: | [dct:temporal](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_temporal)
 :--- | :---
