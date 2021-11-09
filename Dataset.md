@@ -8,7 +8,7 @@ Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource)
 
 ### Property: dataset distribution
 
-Deze eigenschap verwijst naar de distributie van de dataset. Hierbij is het vereist dat één dataset tenminste een distributie heeft, waarin wordt beschreven hoe data-eigenaar de gegevens in de dataset toegankelijk heeft gemaakt.
+Deze eigenschap verwijst naar de distributie van de dataset. Hierbij is het vereist dat een dataset tenminste één distributie heeft, waarin wordt beschreven hoe data-eigenaar de gegevens in de dataset toegankelijk heeft gemaakt.
 
 RDF&nbsp;Property: | [dcat:distribution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_distribution)
 :--- | :---
