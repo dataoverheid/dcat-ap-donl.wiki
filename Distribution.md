@@ -66,7 +66,7 @@ RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Prop
 Bereik | Waardelijst Overheid:Openbaarheidsniveau, zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 Cardinaliteit | 0..1, Aanbevolen
 Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, zie https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
-Vraag | Is het nodig om naast eigenschap dct:accessRights in de dataset ook een eigenschap op te nemen in de distribution?
+Vraag | Is het nodig om naast eigenschap dct:accessRights in de dataset ook een eigenschap op te nemen in de distribution? Zie [Issue #6](../issues/6).
 
 ### Property: rights
 
@@ -88,6 +88,7 @@ RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Proper
 Bereik | odrl:Policy
 Cardinaliteit | 0..1, Optioneel
 Opmerking | Deze eigenschap is onderwerp van een uitbreidingen voor data.overheid.nl die nog verder moet worden uitgewerkt. 
+Vraag | Zie [Issue #7](../issues/7).
 
 ### Property: access URL
 
@@ -169,6 +170,7 @@ Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/
 Cardinaliteit | 0..1, Aanbevolen
 Zie ook | dct:format. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
 Opmerking | Afstemmen met Willem, omdat zijn opmerking afwijkt van die in DCAT2.
+Vraag | Zie [Issue #8](../issues/8).
 
 ### Property: format
 
@@ -178,8 +180,9 @@ RDF&nbsp;Property: | [dct:format](https://www.w3.org/TR/vocab-dcat-2/#Property:d
 :--- | :---
 Bereik | Waardelijst mdr:Filetype, zie https://waardelijsten.dcat-ap-donl.nl/mdr_filetype_nal.json
 Cardinaliteit | 0..1, Optioneel
-Zie ook| dct:mediaType. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
+Zie ook | dct:mediaType. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
 Opmerking | Afstemmen met Willem, omdat zijn opmerking afwijkt van die in DCAT2.
+Vraag | Zie [Issue #8](../issues/8).
 
 ### Property: compression format
 
@@ -188,6 +191,7 @@ Deze eigenschap specificeert het compressie-formaat van de distributie die is to
 RDF&nbsp;Property: | [dcat:compressFormat](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_compression_format)
 :--- | :---
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
+Vraag | Zie [Issue #9](../issues/9).
 
 ### Property: packaging format
 
@@ -197,6 +201,7 @@ RDF&nbsp;Property: | [dcat:packageFormat](https://www.w3.org/TR/vocab-dcat-2/#Pr
 :--- | :---
 Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
 Opmerking | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl, omdat het in praktijk niet voorkomt.
+Vraag | Zie [Issue #9](../issues/9).
 
 ### Property: availability
 
@@ -217,8 +222,9 @@ RDF&nbsp;Property: | [spdx:checksum](https://spdx.org/rdf/terms/#d4e165)
 :--- | :---
 Bereik | spdx:Checksum
 Cardinaliteit | 0..1, Optioneel
-Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en wordt geïntroduceerd in DCAT3. Hierover was in de werkgroep wel discussie, omdat het niet wordt gebruikt. Zie https://github.com/SEMICeu/DCAT-AP/issues/24
+Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en wordt geïntroduceerd in DCAT3. Hierover was in de werkgroep wel discussie, omdat het niet wordt gebruikt. Zie https://github.com/SEMICeu/DCAT-AP/issues/24 op SEMICeu/DCAT-AP.
 Opmerking 2 | De spdx:Checksum klasse bevat naast de berekende checksum-waarde ook een property die het gebruikte algoritme aangeeft. Op dit moment ondersteunt DCAT-AP-EU alleen SHA1 (spdx:checksumAlgorithm_sha1).
+Vraag | Zie [Issue #10](../issues/10).
 
 ### Property: documentation
 
