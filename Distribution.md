@@ -232,13 +232,13 @@ Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
 
 ### Property: language
 
-Deze eigenschap beschrijft de natuurlijke taal van de distributie.
+Deze eigenschap beschrijft de natuurlijke taal van gegevens in de distributie.
 
 RDF&nbsp;Property: | dct:language
 :--- | :---
 Bereik | Waardelijst
-Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
-Opmerking 2 | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat de taal al kan worden aangegeven in de bijbehorende dataset.
+Opmerking | Deze property is specifiek voor DCAT-AP-EU en komt niet voor bij Distribution in de W3C specificatie. 
+
 
 ### Property: status
 
@@ -258,4 +258,4 @@ RDF&nbsp;Property: | [donl:distributionType]()
 Bereik | Waardelijst donl:DistributionType, zie https://waardelijsten.dcat-ap-donl.nl/donl_distributiontype.json
 Cardinaliteit | 1..1, Verplicht, default waarde is `Downloadbaar bestand`.
 Opmerking | De waarde `Webservice` kan vervallen, omdat DCAT 2 hiervoor de nieuwe klasse DataService heeft geïntroduceerd.
-Vraag | Is dit een eigenschap die partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel?
+Vraag | Is dit een eigenschap die partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel? Zie [Issue #12](../issues/12)
