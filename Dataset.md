@@ -1,6 +1,6 @@
 # Class: Dataset
 
-Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties.[[DCAT-AP-EU-REPO]](#DCAT-AP-EU-REPO)
+Een dataset is een gegevensverzameling, samengesteld of gepubliceerd door een (overheids-)organisatie, die digitaal beschikbaar is in een of meer representaties [[DCAT-AP-EU-REPO]](#DCAT-AP-EU-REPO).
 
 Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource). Dit betekent dat het alle eigenschappen van Cataloged Resource bevat, aangevuld met enkele specifieke eigenschappen. Deze eigenschappen worden in de volgende paragrafen toegelicht.
 
@@ -8,7 +8,7 @@ Dataset is een sub-klasse van de klasse [Cataloged Resource](Cataloged-Resource)
 
 ### Property: dataset distribution
 
-Deze eigenschap verwijst naar de distributie van de dataset.
+Deze eigenschap verwijst naar de distributie van de dataset. Hierbij is het vereist dat een dataset tenminste een distributie heeft, waarin wordt beschreven hoe data-eigenaar de gegevens in de dataset toegankelijk heeft gemaakt.
 
 RDF&nbsp;Property: | [dcat:distribution](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_distribution)
 :--- | :---
@@ -23,7 +23,7 @@ RDF&nbsp;Property: | [dct:accrualPeriodicity](https://www.w3.org/TR/vocab-dcat-2
 :--- | :---
 Bereik | Waardelijst donl:Frequentie, zie https://waardelijsten.dcat-ap-donl.nl/overheid_frequency.json
 Cardinaliteit | 0..1, Optioneel
-Opmerking | De waardelijst voor frequentie is overgenomen van de publicatiebureau van de EU.
+Opmerking | De waardelijst voor frequentie is overgenomen van het Publicatiebureau van de EU.
 
 ### Property: spatial/geographical coverage
 
@@ -37,7 +37,7 @@ Vraag | dct:Location is een vrij ruim bereik. We moeten uitzoeken hoe we deze be
 
 ### Property: spatial resolution
 
-Deze eigenschap geeft een indicatie van het geografische detailniveau In meters) van de gegevens in de dataset. 
+Deze eigenschap geeft een indicatie van het geografische detailniveau (in meters) van de gegevens in de dataset. 
 
 RDF&nbsp;Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_spatial_resolution)
 :--- | :---
