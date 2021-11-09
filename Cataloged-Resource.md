@@ -10,7 +10,7 @@ Bij de uitwerking van de eigenschappen geven we telkens aan of de eigenschap ver
 
 Deze eigenschap geeft informatie over het openbaarheidsniveau van de resource.
 
-RDF Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_access_rights)
+RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_access_rights)
 :--- | :---
 Bereik | Waardelijst donl:Openbaarheidsniveau
 Cardinaliteit | 0..1, Optioneel
@@ -20,7 +20,7 @@ Opmerking | De mogelijke waarden zijn afkomstig van het publicatiebureau van de 
 
 Deze eigenschap verwijst naar de vastgestelde standaard waaraan de data van de beschreven resource voldoet. Hierbij kan worden gedacht aan het model, schema, ontology, view of profiel.
 
-RDF Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_conforms_to)
+RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_conforms_to)
 :--- | :---
 Bereik | Waardelijst donl:Specification
 Cardinaliteit | 0..*, optineel
@@ -30,7 +30,7 @@ Opmerking | Deze waardelijst moet nog worden opgesteld.
 
 Deze eigenschap beschrijft de contact-informatie van de beschreven resource.
 
-RDF Property: | [dcat:contactPoint](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_contact_point)
+RDF&nbsp;Property: | [dcat:contactPoint](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_contact_point)
 :--- | :---
 Bereik | Waardelijst donl:ContactPoint
 Cardinaliteit | 1..1, verplicht
@@ -40,7 +40,7 @@ Opmerking | Deze waardelijst moet nog worden opgesteld.
 
 Deze eigenschap beschrijft de organisatie die verantwoordelijk is voor de beschreven resource.
 
-RDF Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_creator)
+RDF&nbsp;Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_creator)
 :--- | :---
 Bereik | Waardelijst donl:Organization
 Cardinaliteit | 1..1, verplicht
@@ -50,7 +50,7 @@ Opmerking | Deze waardelijst bevat waarden van organisaties die afkomstig zijn u
 
 Deze eigenschap beschrijft de beschreven resource. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in deze beschrijving.
 
-RDF Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
+RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
@@ -60,7 +60,7 @@ Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is d
 
 De naam van de beschreven resource. Op data.overheid.nl wordt deze naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in de naam.
 
-RDF Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_title)
+RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_title)
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
@@ -70,7 +70,7 @@ Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is da
 
 Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceerd. Het betreft hier dus de eerste publicatiedatum. Wanneer de data later wijzigt, kan dit worden aangegeven in `dct:modified`.
 
-RDF Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
+RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
@@ -79,7 +79,7 @@ Cardinaliteit | 0..1, aanbevolen
 
 Deze eigenschap beschrijft de datum waarop de beschreven resource is gewijzigd.
 
-RDF Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_update_date)
+RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_update_date)
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
@@ -89,7 +89,7 @@ Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeve
 
 Deze eigenschap verwijst naar de natuurlijk taal van de tekstuele metadata die de resource beschrijft.
 
-RDF Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_language)
+RDF&nbsp;Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_language)
 :--- | :---
 Bereik | Waardelijst donl:Language, zie https://waardelijsten.dcat-ap-donl.nl/donl_language.json
 Cardinaliteit | 1..1, verplicht
@@ -100,7 +100,7 @@ Opmerking 2 | Er is een verschil in definitie van dct:language (voor dataset en 
 
 Deze eigenschap verwijst naar de organisatie die verantwoordelijk is voor de uitgifte/publicatie van de resource.
 
-RDF Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_publisher)
+RDF&nbsp;Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_publisher)
 :--- | :---
 Bereik | Waardelijst donl:Organization, zie https://waardelijsten.dcat-ap-donl.nl/donl_organization.json
 Cardinaliteit | 0..1, Aanbevolen
@@ -109,7 +109,7 @@ Cardinaliteit | 0..1, Aanbevolen
 
 Deze eigenschap identificeert de resource volgens de eigenaar van de data. Dit is bij voorkeur een URI.
 
-RDF Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_identifier)
+RDF&nbsp;Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_identifier)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
@@ -118,7 +118,7 @@ Cardinaliteit | 1..1, Verplicht
 
 Deze eigenschap verwijst naar een thema uit de taxonomie beleidsagenda. Data.overheid.nl gebruikt dit thema om de datasets en andere resources naar onderwerp in te delen. Deze indeling wordt op de homepage weergegeven.
 
-RDF Property: | [dcat:theme](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_theme)
+RDF&nbsp;Property: | [dcat:theme](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_theme)
 :--- | :---
 Bereik | Waardelijst Taxonomie beleidsagenda, zie https://waardelijsten.dcat-ap-donl.nl/overheid_taxonomiebeleidsagenda.json
 Cardinaliteit | 1..*, Verplicht
@@ -129,7 +129,7 @@ Opmerking 2 | Het is gewenst om de resources ook te kunnen verrijken met andere 
 
 Deze property beschrijft het type van de resource. Het gaat hierbij niet om het formaat, omdat hiervoor een andere property (dct:format) beschikbaar is.
 
-RDF Property: | [dct:type](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_type)
+RDF&nbsp;Property: | [dct:type](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_type)
 :--- | :---
 Opmerking | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze niet nodig is. 
 
@@ -137,7 +137,7 @@ Opmerking | Deze property wordt niet overgenomen in het toepassingsprofiel van d
 
 Deze eigenschap maakt het mogelijk om een niet-gespecificeerde relatie te leggen met een andere resource in een catalogus.
 
-RDF Property: | [dct:relation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_relation)
+RDF&nbsp;Property: | [dct:relation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_relation)
 :--- | :---
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
@@ -145,7 +145,7 @@ Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van
 
 Onduidelijk wat hiervan precies de bedoeling is. Het betreft ook een relatie, maar lijkt een soort restpost.
 
-RDF Property: | [dcat:qualifiedRelation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)
+RDF&nbsp;Property: | [dcat:qualifiedRelation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)
 :--- | :---
 Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
@@ -153,7 +153,7 @@ Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van
 
 Deze eigenschap bevat vrije keywords of termen die de resource beschrijven.
 
-RDF Property: | [dcat:keyword](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_keyword)
+RDF&nbsp;Property: | [dcat:keyword](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_keyword)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..*, Aanbevolen
@@ -163,7 +163,7 @@ Opmerking | Het gaat hier om vrije tekst, niet te verwarren met dcat:theme. Bij 
 
 Deze eigenschap verwijst naar de webpagina die toegang geeft tot de dataset, de distributie en/of aanvullende informatie verschaft over de resource. Het gaat hierbij om de webpagina van de data-eigenaar.
 
-RDF Property: | [dcat:landingPage](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_landing_page)
+RDF&nbsp;Property: | [dcat:landingPage](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_landing_page)
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 0..1, Optioneel
@@ -172,7 +172,7 @@ Cardinaliteit | 0..1, Optioneel
 
 Deze eigenschap verwijst naar een persoon of organisatie die enige verantwoordelijkheid heeft voor de resource buten de maker of de uitgever. 
 
-RDF Property: | [prov:qualifiedAttribution](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_attribution)
+RDF&nbsp;Property: | [prov:qualifiedAttribution](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_attribution)
 :--- | :---
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
 
@@ -182,7 +182,7 @@ Deze eigenschap verwijst naar het juridische document dat aangeeft ??.
 
 > **Vraag**:  De DCAT standaard voorziet in `dct:rights`, `dct:license` en `dct:accessRights` om de rechten en plichten te beschrijven die rusten op de gegevens die ten grondslag liggen aan de resource. Ondertussen zijn er diverse initiatieven die ertoe moeten leiden dat deze rechten machine leesbaar worden. Welke van deze drie eigenschappen willen we opnemen in toepassingsprofiel?
 
-RDF Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_license)
+RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_license)
 :--- | :---
 Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json. De lijst is samengesteld uit waarden die zijn overgenomen van creativecommons.org en OWMS.
 Cardinaliteit | 1..1, verplicht
@@ -193,7 +193,7 @@ Opmerking | Omdat de OWMS-waardelijsten op korte termijn worden vervangen door T
 
 Een verklaring over de rechten die niet onder dct:license of dct:accessRights vallen, zoals copyrightverklaringen.
 
-RDF Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_rights)
+RDF&nbsp;Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_rights)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..1, optioneel
@@ -203,7 +203,7 @@ Opmerking | Deze eigenschap is geen onderdeel van DCAT-AP-EU.
 
 Deze eigenschap verwijst naar een ODRL-object dat uitdrukking geeft aan de gebruiksrechten van de desbetreffende resource. 
 
-RDF Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_has_policy)
+RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_has_policy)
 :--- | :---
 Bereik | odrl:Policy
 Cardinaliteit | 0..*, aanbevolen
@@ -213,11 +213,6 @@ Opmerking | Data.overheid.nl doet onderzoek naar mogelijkheden om gebruiksrechte
 
 Deze eigenschap verwijst naar een gerelateerde resource, bijvoorbeeld een publicatie die verwijst naar een resource in een catalogus.
 
-RDF Property: | [dct:isReferencedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_is_referenced_by)
+RDF&nbsp;Property: | [dct:isReferencedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_is_referenced_by)
 :--- | :---
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
-
-
-
-
-
