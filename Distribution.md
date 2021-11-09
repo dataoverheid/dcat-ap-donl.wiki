@@ -237,7 +237,7 @@ Deze eigenschap beschrijft de natuurlijke taal van gegevens in de distributie.
 RDF&nbsp;Property: | dct:language
 :--- | :---
 Bereik | Waardelijst
-Opmerking | Deze property is specifiek voor DCAT-AP-EU en komt niet voor bij Distribution in de W3C specificatie. 
+Opmerking | Deze property is specifiek voor DCAT-AP-EU en komt niet voor bij Distribution in de W3C specificatie. Zie [Issue #11](../issues/11).
 
 
 ### Property: status
