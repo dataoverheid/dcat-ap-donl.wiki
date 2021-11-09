@@ -89,14 +89,12 @@ Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeve
 
 Deze eigenschap verwijst naar de natuurlijk taal van de tekstuele metadata die de resource beschrijft.
 
-> **Let op**: W3C DCAT2 en DCAT-AP-EU definiëren deze eigenschap op verschillende manieren. Volgens DCAT2 gaat het om de natuurlijke taal van de metadata, terwijl DCAT-AP-EU de eigenschap definieert als de natuurlijke taal van de dataset zelf. Data.overheid.nl wil deze eigenschap graag gebruiken volgens de definitie van W3C.
-
 RDF Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_language)
 :--- | :---
 Bereik | Waardelijst donl:Language, zie https://waardelijsten.dcat-ap-donl.nl/donl_language.json
 Cardinaliteit | 1..1, verplicht
-Opmerking | Er kan altijd maar een taal worden vastgelegd. 
-Opmerking | De waarde voor natuurlijke taal in de resources in een catalogus overrulen de waarde die is vastgelegd in de catalogus.
+Opmerking 1 | Er kan altijd maar een taal worden vastgelegd. 
+Opmerking 2 | Er is een verschil in definitie van dct:language (voor dataset en dataservice) tussen de specificaties volgens W3C en DCAT-AP-EU. `Volgens W3C` A language of the item. This refers to the natural language used for textual metadata (i.e. titles, descriptions, etc) of a cataloged resource (i.e. dataset or service) or the textual values of a dataset distribution. `Volgens DCAT-AP-EU` This property refers to a language of the Dataset. Zie [Issue #11](../issues/11).
 
 ### Property: publisher
 
