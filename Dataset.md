@@ -69,7 +69,7 @@ Deze eigenschap beschrijft de activiteit of business context waaruit de dataset 
 
 RDF&nbsp;Property: | [prov:wasGeneratedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:dataset_was_generated_by)
 :--- | :---
-Bereik | prov:Activity
+Bereik | [prov:Activity](https://www.w3.org/TR/prov-o/#Activity)
 Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel van data.overheid.nl.
 
 ## Properties van superclass Cataloged Resource
