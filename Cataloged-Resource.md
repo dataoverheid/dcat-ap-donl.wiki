@@ -22,7 +22,7 @@ Deze eigenschap verwijst naar de vastgestelde standaard waaraan de data van de b
 
 RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_conforms_to)
 :--- | :---
-Bereik | Waardelijst donl:Specification
+Bereik | Waardelijst donl:Standard
 Cardinaliteit | 0..*, optineel
 Opmerking | Deze waardelijst moet nog worden opgesteld.
 
