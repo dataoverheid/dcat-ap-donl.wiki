@@ -22,9 +22,9 @@ Deze eigenschap verwijst naar de vastgestelde standaard waaraan de data van de b
 
 RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_conforms_to)
 :--- | :---
-Bereik | Waardelijst donl:Standard
+Bereik | xsd:string
 Cardinaliteit | 0..*, optineel
-Opmerking | Deze waardelijst moet nog worden opgesteld.
+Opmerking | Het is zeer gewenst dat hier uiteindelijk een waardelijst kan worden samengesteld met standaarden waaran resources voldoen. Op dit moment kan die nog niet worden opgesteld. Daarom maken we hiervan voorlopig een string literal.
 
 ### Property: contact point
 
