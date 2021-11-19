@@ -24,7 +24,7 @@ RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..*, optineel
-Opmerking | Het is zeer gewenst dat hier uiteindelijk een waardelijst kan worden samengesteld met standaarden waaran resources voldoen. Op dit moment kan die nog niet worden opgesteld. Daarom maken we hiervan voorlopig een string literal. Zie [Issue #14](../issues/14).
+DONL | Gebruik deze eigenschap om aan te geven dat een dataset of dataservice voldoet aan een bepaalde standaard, schema of ontologie. Als dat niet het geval is wordt het gegeven niet ingevuld. Het is zeer gewenst dat DONL hiervoor uiteindelijk een waardelijst met mogelijke standaarden, schema's of ontologieen samenstelt. Tot die tijd kan deze eigenschap worden ingevuld met een string. Zie [Issue #14](../issues/14).
 
 ### Property: contact point
 
