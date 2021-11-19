@@ -32,9 +32,9 @@ Deze eigenschap beschrijft de contact-informatie van de beschreven resource.
 
 RDF&nbsp;Property: | [dcat:contactPoint](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_contact_point)
 :--- | :---
-Bereik | Waardelijst donl:ContactPoint
+Bereik | Waardelijst donl:ContactPoint (nog op te stellen)
 Cardinaliteit | 1..1, verplicht
-Opmerking | Deze waardelijst moet nog worden opgesteld.
+DONL| Aan de hand van deze informatie kunnen eindgebruikers op data.overheid.nl contact opnemen met de eigenaar van de dataset of dataservice. Dat betekent dat de waardelijst, afgezien van de naam van de desbetreffende organisatie, ook een telefoonnummer of emailadres moet bevatten. Eigenschap contact point is alleen relevant (en hoeft dus alleen te worden ingevuld) als deze afwijkt van eigenschap `resource creator`. 
 
 ### Property: resource creator
 
@@ -44,7 +44,7 @@ RDF&nbsp;Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:
 :--- | :---
 Bereik | Waardelijst donl:Organization
 Cardinaliteit | 1..1, verplicht
-Opmerking | Deze waardelijst bevat waarden van organisaties die afkomstig zijn uit OWMS. De OWMS-waardelijsten zullen op korte termijn worden vervangen door TOOI-waardelijsten. Dit betekent o.a. dat de identificatie van de organisaties zullen veranderen. De nu gebruikte OWMS waardelijst is beschikbaar op https://waardelijsten.dcat-ap-donl.nl/donl_organization.json.
+DONL | De thans gebruikte waardelijst bevat waarden van organisaties die afkomstig zijn uit OWMS. De OWMS-waardelijsten zullen op korte termijn worden vervangen door TOOI-waardelijsten. Dit betekent o.a. dat de identificatie van de organisaties zullen veranderen. De nu gebruikte OWMS waardelijst is beschikbaar op https://waardelijsten.dcat-ap-donl.nl/donl_organization.json. Organisaties kunnen voorlopig de oude OWMS waarden blijven gebruiken, omdat ze door de software van DONL zullen worden overgezet naar de waarden uit de TOOI-waardelijst.
 
 ### Property: description
 
@@ -54,7 +54,7 @@ RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Prope
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-Opmerking | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
+DONL | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
 
 ### Property: title
 
