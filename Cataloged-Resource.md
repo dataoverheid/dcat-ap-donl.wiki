@@ -52,7 +52,7 @@ Deze eigenschap beschrijft de beschreven resource.
 
 RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
 :--- | :---
-Bereik | Waardelijst xsd:string
+Bereik | xsd:string
 Cardinaliteit | 1..1, verplicht
 DONL | De tekst kan in maximaal één taal worden geregistreerd. Bij voorkeur is dat Nederlands. Een afwijkende taal kan worden aangegeven in eigenschap `dct:language`. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van één of meer woorden in deze beschrijving. 
 
