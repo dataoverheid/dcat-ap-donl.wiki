@@ -48,13 +48,13 @@ DONL | De thans gebruikte waardelijst bevat waarden van organisaties die afkomst
 
 ### Property: description
 
-Deze eigenschap beschrijft de beschreven resource. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van een of meer woorden in deze beschrijving.
+Deze eigenschap beschrijft de beschreven resource. 
 
 RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_description)
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-DONL | De tekst kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
+DONL | De tekst kan in maximaal één taal worden geregistreerd. Bij voorkeur is dat Nederlands. Een afwijkende taal kan worden aangegeven in eigenschap `dct:language`. Op data.overheid.nl wordt deze tekst geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van één of meer woorden in deze beschrijving. 
 
 ### Property: title
 
