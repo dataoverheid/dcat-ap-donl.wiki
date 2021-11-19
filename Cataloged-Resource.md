@@ -14,7 +14,7 @@ RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Prop
 :--- | :---
 Bereik | Waardelijst donl:Openbaarheidsniveau
 Cardinaliteit | 0..1, Optioneel
-DONL | Met deze eigenschap kan worden aangegeven of de dataset `Publiek`, `Niet publiek` of `Beperkt`. Deze mogelijke waarden zijn afkomstig van het Publicatiebureau van de EU en voldoet daarmee aan DCAT-AP-EU. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
+DONL | Met deze eigenschap kan worden aangegeven of de dataset `Publiek`, `Niet publiek` of `Beperkt` is. Als een dataset `Beperkt` is betenent dit dat de dataset alleen toegankelijk is onder bepaalde voorwaarden die zijn opgenomen in XXX. Deze drie mogelijke waarden zijn afkomstig van het Publicatiebureau van de EU en voldoen daarmee aan DCAT-AP-EU. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 
 ### Property: conforms to
 
