@@ -68,12 +68,13 @@ Opmerking | De naam kan in maximaal een taal worden geregistreerd. Bij voorkeur 
 
 ### Property: release date
 
-Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceerd. Het betreft hier dus de eerste publicatiedatum. Wanneer de data later wijzigt, kan dit worden aangegeven in `dct:modified`.
+Deze eigenschap beschrijft de datum waarop de beschreven resource is gepubliceerd.
 
 RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_release_date)
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
+DONL | Data.overheid.nl wil hier graag de eerste (vroegste) publicatiedatum registreren waarop de data-leveancier deze dataset, dataservice of catalogus heeft gepubliceerd. Het gaat hier dus niet om de publicatiedatum van de metadata. Ook niet over de wijzigingsdatum van de dataset, dataservice of catalogus, omdat hiervoor de `update/modification date` bestaat.
 
 ### Property: update/modification date
 
@@ -83,7 +84,7 @@ RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, aanbevolen
-Opmerking | Hierbij kan alleen de meest recente wijzigingsdatum worden aangegeven, omdat maximaal een waarde is toegestaan.
+DONL| Het gaat hierbij om de meest recente datum waarop de dataset, dataservice of catalogus is gewijzigd. Wanneer deze datum wijzigt, wordt automatisch de vorige wijzigingsdatum overschreven. Dat geldt even zo goed voor de data zelf. Nieuwe versies overschrijven de oude versies. Mogelijk in de toekomst (DCAT3) wordt een voorziening ingericht om het mogelijk te maken om meerdere (temporele) versie van de data te kunnen bewaren in het portaal.
 
 ### Property: language
 
@@ -93,8 +94,8 @@ RDF&nbsp;Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | Waardelijst donl:Language, zie https://waardelijsten.dcat-ap-donl.nl/donl_language.json
 Cardinaliteit | 1..1, verplicht
-Opmerking 1 | Er kan altijd maar een taal worden vastgelegd. 
-Opmerking 2 | Er is een verschil in definitie van dct:language (voor dataset en dataservice) tussen de specificaties volgens W3C en DCAT-AP-EU. `Volgens W3C` A language of the item. This refers to the natural language used for textual metadata (i.e. titles, descriptions, etc) of a cataloged resource (i.e. dataset or service) or the textual values of a dataset distribution. `Volgens DCAT-AP-EU` This property refers to a language of the Dataset. Zie [Issue #11](../issues/11).
+Opmerking | Er is een verschil in definitie van dct:language (voor dataset en dataservice) tussen de specificaties volgens W3C en DCAT-AP-EU. `Volgens W3C` A language of the item. This refers to the natural language used for textual metadata (i.e. titles, descriptions, etc) of a cataloged resource (i.e. dataset or service) or the textual values of a dataset distribution. `Volgens DCAT-AP-EU` This property refers to a language of the Dataset. 
+DONL | Deze eigenschap beschrijft de natuurlijke taal van de tekstuele metadata vna de dataset, dataservice en catologus, dus de taal van o.a. de titel en beschrijving. Hierbij kan altijd maar een taal worden vastgelegd. Zie [Issue #11](../issues/11).
 
 ### Property: publisher
 
@@ -104,6 +105,7 @@ RDF&nbsp;Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Propert
 :--- | :---
 Bereik | Waardelijst donl:Organization, zie https://waardelijsten.dcat-ap-donl.nl/donl_organization.json
 Cardinaliteit | 0..1, Aanbevolen
+DONL | De waardelijst geeft een overzicht van alle bekende organisaties. Als de benodigde waarde hierin ontbreekt, kan de contentbeheerder van DONL een nieuwe waarde toevoegen. Het streven is erop gericht om de organisaties op een eenduidige manier te identificeren. Dat betekent dat bijvoorbeeld de `gemeente Eindhoven` op data.overheid.nl op dezelfde manier wordt geïdentificeerd als op andere websites van KOOP, bijvoorbeeld die van officielebekendmakingen.nl. Op deze manier kan uiteindelijk alle informatie van deze organisaties aan elkaar kunnen worden gekoppeld, zodat eindgebruikers ze eenvoudiger kunnen terugvinden.
 
 ### Property: identifier
 
@@ -113,6 +115,7 @@ RDF&nbsp;Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
+DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie over van de data-eigenaar. Afgezien van deze identifier kan de betreffende dataset, dataservice of catalogus - in de loop van de tijd - ook andere identifiers hebben gekregen. Deze worden overgenomen in een andere eigenschap, namelijk `adms:Identifier`. Deze eigenschap kan ook meer dan één keer voorkomen.
 
 ### Property: theme/category
 
