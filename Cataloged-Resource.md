@@ -64,7 +64,7 @@ RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:re
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-Opmerking | De naam kan in maximaal een taal worden geregistreerd. Bij voorkeur is dat Nederlands. Een afwijkende taal kan worden aangegeven in property `dct:language`. Op data.overheid.nl wordt de naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van één of meer woorden in deze naam.
+DONL | De naam kan in maximaal een taal worden geregistreerd. Bij voorkeur is dat Nederlands. Een afwijkende taal kan worden aangegeven in property `dct:language`. Op data.overheid.nl wordt de naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van één of meer woorden in deze naam.
 
 ### Property: release date
 
@@ -119,14 +119,15 @@ DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie over van de 
 
 ### Property: theme/category
 
-Deze eigenschap verwijst naar een thema uit de taxonomie beleidsagenda. Data.overheid.nl gebruikt dit thema om de datasets en andere resources naar onderwerp in te delen. Deze indeling wordt op de homepage weergegeven.
+Deze eigenschap verwijst naar een thema uit de taxonomie beleidsagenda. 
 
 RDF&nbsp;Property: | [dcat:theme](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_theme)
 :--- | :---
 Bereik | Waardelijst Taxonomie beleidsagenda, zie https://waardelijsten.dcat-ap-donl.nl/overheid_taxonomiebeleidsagenda.json
 Cardinaliteit | 1..*, Verplicht
-Opmerking 1 | Er is hier geen relatie met property `dcat:themeTaxonomy` in de catalogus, omdat er maar een vaste waardelijst wordt gebruikt.
-Opmerking 2 | Het is gewenst om de resources ook te kunnen verrijken met andere begrippenkaders. We onderzoeken of hiervoor een nieuwe property moet worden geïntroduceerd, of dat kan worden volstaan met deze property. Wel is het nodig om aan te geven welke begrippenkaders zijn toegestaan. Mogelijk kan dit worden opgelost door ze aan te geven in `dcat:themeTaxonomy` in de catalogus.
+DONL 1 | Data.overheid.nl gebruikt `theme/category` om de datasets, dataservices en catalogi naar onderwerp in te delen. Door de eigenschap verplicht te stellen, kunnen eindgebruikers de betreffende resource altijd terugvinden wanneer zij via het thema zoeken of navigeren. De homepage toont standaard alle beschikbare thema's. De thema indeling is hiërarchisch georganiseerd, zodat datasets ook aan meer specifieke subthema's kunnen worden gekoppeld, bijvoorbeeld subthema `Waterschappen` onder het thema `Bestuur`.
+DONL 2 | Er is hier geen relatie met property `dcat:themeTaxonomy` in de catalogus, omdat er maar een vaste waardelijst wordt gebruikt.
+Opmerking | Het is gewenst om de resources ook te kunnen verrijken met andere begrippenkaders. We onderzoeken of hiervoor een nieuwe property moet worden geïntroduceerd, of dat kan worden volstaan met deze property. Wel is het nodig om aan te geven welke begrippenkaders zijn toegestaan. Mogelijk kan dit worden opgelost door ze aan te geven in `dcat:themeTaxonomy` in de catalogus.
 
 ### Property: type/genre
 
