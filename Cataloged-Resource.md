@@ -64,7 +64,7 @@ RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:re
 :--- | :---
 Bereik | Waardelijst xsd:string
 Cardinaliteit | 1..1, verplicht
-Opmerking | De naam kan in maximaal een taal worden geregistreerd. Meestal is dat Nederlands. De taal kan worden aangegeven in property `dct:language`.
+Opmerking | De naam kan in maximaal een taal worden geregistreerd. Bij voorkeur is dat Nederlands. Een afwijkende taal kan worden aangegeven in property `dct:language`. Op data.overheid.nl wordt de naam geïndexeerd, zodat eindgebruikers de desbetreffende dataset, dataservice of catalogus kunnen terugvinden op basis van één of meer woorden in deze naam.
 
 ### Property: release date
 
