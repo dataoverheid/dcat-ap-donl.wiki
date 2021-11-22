@@ -96,7 +96,7 @@ RDF&nbsp;Property: | [dct:language](https://www.w3.org/TR/vocab-dcat-2/#Property
 Bereik | Waardelijst donl:Language, zie https://waardelijsten.dcat-ap-donl.nl/donl_language.json
 Cardinaliteit | 1..1, verplicht
 Opmerking | Er is een verschil in definitie van dct:language (voor dataset en dataservice) tussen de specificaties volgens W3C en DCAT-AP-EU. `Volgens W3C` A language of the item. This refers to the natural language used for textual metadata (i.e. titles, descriptions, etc) of a cataloged resource (i.e. dataset or service) or the textual values of a dataset distribution. `Volgens DCAT-AP-EU` This property refers to a language of the Dataset. 
-DONL | Deze eigenschap beschrijft de natuurlijke taal van de tekstuele metadata vna de dataset, dataservice en catologus, dus de taal van o.a. de titel en beschrijving. Hierbij kan altijd maar een taal worden vastgelegd. Zie [Issue #11](../issues/11).
+DONL | Deze eigenschap beschrijft de natuurlijke taal van de tekstuele metadata van de dataset, dataservice en catologus, dus de taal van o.a. de titel en beschrijving. Hierbij kan altijd maar een taal worden vastgelegd. Zie [Issue #11](../issues/11).
 
 ### Property: publisher
 
@@ -116,7 +116,7 @@ RDF&nbsp;Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
-DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie over van de data-eigenaar. Afgezien van deze identifier kan de betreffende dataset, dataservice of catalogus - in de loop van de tijd - ook andere identifiers hebben gekregen. Deze worden overgenomen in een andere eigenschap, namelijk `adms:Identifier`. Deze eigenschap kan ook meer dan één keer voorkomen.
+DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie over van de data-eigenaar. Afgezien van deze identifier kan de betreffende dataset, dataservice of catalogus - in de loop van de tijd - ook andere identifiers hebben gekregen. Deze worden overgenomen in een andere eigenschap, namelijk `adms:identifier`. Deze eigenschap kan ook meer dan één keer voorkomen.
 
 ### Property: theme/category
 
