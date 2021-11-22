@@ -45,6 +45,7 @@ RDF&nbsp;Property: | [dct:creator](https://www.w3.org/TR/vocab-dcat-2/#Property:
 Bereik | Waardelijst donl:Organization
 Cardinaliteit | 1..1, verplicht
 DONL | De thans gebruikte waardelijst bevat waarden van organisaties die afkomstig zijn uit OWMS. De OWMS-waardelijsten zullen op korte termijn worden vervangen door TOOI-waardelijsten. Dit betekent o.a. dat de identificatie van de organisaties zullen veranderen. De nu gebruikte OWMS waardelijst is beschikbaar op https://waardelijsten.dcat-ap-donl.nl/donl_organization.json. Organisaties kunnen voorlopig de oude OWMS waarden blijven gebruiken, omdat ze door de software van DONL zullen worden overgezet naar de waarden uit de TOOI-waardelijst.
+DONL | De waardelijst geeft een overzicht van alle bekende organisaties. Als de benodigde waarde hierin ontbreekt, kan de contentbeheerder van DONL een nieuwe waarde toevoegen. Het streven is erop gericht om de organisaties op een eenduidige manier te identificeren. Dat betekent dat bijvoorbeeld de `gemeente Eindhoven` op data.overheid.nl op dezelfde manier wordt geïdentificeerd als op andere websites van KOOP, bijvoorbeeld die van officielebekendmakingen.nl. Op deze manier kan uiteindelijk alle informatie van deze organisaties aan elkaar kunnen worden gekoppeld, zodat eindgebruikers ze eenvoudiger kunnen terugvinden.
 
 ### Property: description
 
@@ -105,7 +106,7 @@ RDF&nbsp;Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Propert
 :--- | :---
 Bereik | Waardelijst donl:Organization, zie https://waardelijsten.dcat-ap-donl.nl/donl_organization.json
 Cardinaliteit | 0..1, Aanbevolen
-DONL | De waardelijst geeft een overzicht van alle bekende organisaties. Als de benodigde waarde hierin ontbreekt, kan de contentbeheerder van DONL een nieuwe waarde toevoegen. Het streven is erop gericht om de organisaties op een eenduidige manier te identificeren. Dat betekent dat bijvoorbeeld de `gemeente Eindhoven` op data.overheid.nl op dezelfde manier wordt geïdentificeerd als op andere websites van KOOP, bijvoorbeeld die van officielebekendmakingen.nl. Op deze manier kan uiteindelijk alle informatie van deze organisaties aan elkaar kunnen worden gekoppeld, zodat eindgebruikers ze eenvoudiger kunnen terugvinden.
+DONL | Zie ook eigenschap `resource creator`.
 
 ### Property: identifier
 
