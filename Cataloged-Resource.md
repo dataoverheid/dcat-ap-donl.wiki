@@ -14,7 +14,7 @@ RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Prop
 :--- | :---
 Bereik | Waardelijst donl:Openbaarheidsniveau
 Cardinaliteit | 0..1, Optioneel
-Toelichting | Met deze eigenschap kan worden aangegeven of de dataset `Publiek`, `Niet publiek` of `Beperkt` is. Als een dataset `Beperkt` is betenent dit dat de dataset alleen toegankelijk is onder bepaalde voorwaarden die zijn opgenomen in XXX. Deze drie mogelijke waarden zijn afkomstig van het Publicatiebureau van de EU en voldoen daarmee aan DCAT-AP-EU. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
+Toelichting | Met deze eigenschap kan worden aangegeven of de dataset `Publiek`, `Niet publiek` of `Beperkt` is. Als een dataset `Beperkt` is betekent dit dat de dataset alleen toegankelijk is onder bepaalde voorwaarden die zijn beschreven in eigenschappen license en rights. Deze drie mogelijke waarden zijn afkomstig van het Publicatiebureau van de EU en voldoen daarmee aan DCAT-AP-EU. Zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 
 ### Property: conforms to
 
@@ -25,7 +25,7 @@ RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Proper
 Bereik | xsd:string
 Cardinaliteit | 0..*, optineel
 Toelichting | Gebruik deze eigenschap om aan te geven dat een dataset of dataservice voldoet aan een bepaalde standaard, schema of ontologie. Als dat niet het geval is wordt het gegeven niet ingevuld. 
-DONL | Het is zeer gewenst dat DONL hiervoor uiteindelijk een waardelijst met mogelijke standaarden, schema's of ontologieen samenstelt. Tot die tijd kan deze eigenschap worden ingevuld met een string. Zie [Issue #14](../issues/14).
+DONL | Het is zeer gewenst dat DONL hiervoor uiteindelijk een waardelijst met mogelijke standaarden, schema's of ontologieën samenstelt. Tot die tijd kan deze eigenschap worden ingevuld met een string. Zie [Issue #14](../issues/14).
 
 ### Property: contact point
 
@@ -107,7 +107,7 @@ RDF&nbsp;Property: | [dct:publisher](https://www.w3.org/TR/vocab-dcat-2/#Propert
 :--- | :---
 Bereik | Waardelijst donl:Organization, zie https://waardelijsten.dcat-ap-donl.nl/donl_organization.json
 Cardinaliteit | 0..1, Aanbevolen
-DONL | Zie ook eigenschap `resource creator`.
+DONL | Zie ook eigenschap `resource creator` en `contact point`.
 
 ### Property: identifier
 
@@ -117,7 +117,7 @@ RDF&nbsp;Property: | [dct:identifier](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 1..1, Verplicht
-DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie over van de data-eigenaar. Afgezien van deze identifier kan de betreffende dataset, dataservice of catalogus - in de loop van de tijd - ook andere identifiers hebben gekregen. Deze worden overgenomen in een andere eigenschap, namelijk `adms:identifier`. Deze eigenschap kan ook meer dan één keer voorkomen.
+DONL | Data.overheid.nl neemt hier de oorspronkelijke identificatie van de resource (dataset, dataservice of catalogus) over van de data-eigenaar. Afgezien van deze identifier kan de betreffende dataset, dataservice of catalogus - in de loop van de tijd - ook andere identifiers hebben gekregen. Deze worden overgenomen in een andere eigenschap, namelijk `adms:identifier`. Een resource kan ook meerdere voorkomens van adms:identifier hebben.
 
 ### Property: theme/category
 
@@ -128,16 +128,18 @@ RDF&nbsp;Property: | [dcat:theme](https://www.w3.org/TR/vocab-dcat-2/#Property:r
 Bereik | Waardelijst Taxonomie beleidsagenda, zie https://waardelijsten.dcat-ap-donl.nl/overheid_taxonomiebeleidsagenda.json
 Cardinaliteit | 1..*, Verplicht
 DONL 1 | Data.overheid.nl gebruikt `theme/category` om de datasets, dataservices en catalogi naar onderwerp in te delen. Door de eigenschap verplicht te stellen, kunnen eindgebruikers de betreffende resource altijd terugvinden wanneer zij via het thema zoeken of navigeren. De homepage toont standaard alle beschikbare thema's. De thema indeling is hiërarchisch georganiseerd, zodat datasets ook aan meer specifieke subthema's kunnen worden gekoppeld, bijvoorbeeld subthema `Waterschappen` onder het thema `Bestuur`.
-DONL 2 | Er is hier geen relatie met property `dcat:themeTaxonomy` in de catalogus, omdat er maar een vaste waardelijst wordt gebruikt.
-Opmerking | Het is gewenst om de resources ook te kunnen verrijken met andere begrippenkaders. We onderzoeken of hiervoor een nieuwe property moet worden geïntroduceerd, of dat kan worden volstaan met deze property. Wel is het nodig om aan te geven welke begrippenkaders zijn toegestaan. Mogelijk kan dit worden opgelost door ze aan te geven in `dcat:themeTaxonomy` in de catalogus.
+DONL 2 | Er is voor thema geen relatie met eigenschap `dcat:themeTaxonomy` in de bijbehorende catalogus (dus waarin de dataset of dataservice is opgenomen), omdat voor de thema's één vaste waardelijst wordt gebruikt.
+DONL 3 | Het is gewenst om de resources ook te kunnen verrijken met andere begrippenkaders. We onderzoeken of hiervoor een nieuwe eigenschap moet worden geïntroduceerd, of dat kan worden volstaan met deze eigenschap. Wel is het nodig om aan te geven welke begrippenkaders zijn toegestaan. Mogelijk kan dit worden opgelost door ze aan te geven in `dcat:themeTaxonomy` in de catalogus.
 
 ### Property: type/genre
 
-Deze property beschrijft het type van de resource. Het gaat hierbij niet om het formaat, omdat hiervoor een andere property (dct:format) beschikbaar is.
+Deze eigenschap beschrijft het type van de resource. 
 
 RDF&nbsp;Property: | [dct:type](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_type)
 :--- | :---
-Opmerking | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze niet nodig is. 
+Opmerking | De DCAT standaard en DCAT-AP verschaffen geen duidelijkheid over de toepassing van eigenschap type/genre. DCAT-AP werkt aan een controlled vocabulary met mogelijke typen (de status hiervan is onbekend).
+Opmerking | Het gaat hierbij niet om het formaat, omdat hiervoor eigenschap `dct:format` beschikbaar is. 
+DONL | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat er (nog) geen functie voor is. 
 
 ### Property: resource relation
 
@@ -145,7 +147,7 @@ Deze eigenschap maakt het mogelijk om een niet-gespecificeerde relatie te leggen
 
 RDF&nbsp;Property: | [dct:relation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_relation)
 :--- | :---
-Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
 ### Property: qualified relation
 
