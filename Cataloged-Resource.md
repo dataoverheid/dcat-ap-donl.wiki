@@ -137,6 +137,7 @@ Deze eigenschap beschrijft het type van de resource.
 
 RDF&nbsp;Property: | [dct:type](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_type)
 :--- | :---
+Cardinaliteit | 0..1, Optioneel
 Opmerking | De DCAT standaard en DCAT-AP verschaffen geen duidelijkheid over de toepassing van eigenschap type/genre. DCAT-AP werkt aan een controlled vocabulary met mogelijke typen (de status hiervan is onbekend).
 Opmerking | Het gaat hierbij niet om het formaat, omdat hiervoor eigenschap `dct:format` beschikbaar is. 
 DONL | Deze property wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat er (nog) geen functie voor is. 
@@ -147,15 +148,19 @@ Deze eigenschap maakt het mogelijk om een niet-gespecificeerde relatie te leggen
 
 RDF&nbsp;Property: | [dct:relation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_relation)
 :--- | :---
+Cardinaliteit | 0..*, Optioneel
+Opmerking | Deze eigenschap kan worden gebruikt om relaties te leggen tussen resources, waarbij de aard van de relatie niet bekend is.
 DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
 ### Property: qualified relation
 
-Onduidelijk wat hiervan precies de bedoeling is. Het betreft ook een relatie, maar lijkt een soort restpost.
+Deze eigenschap maakt het mogelijk om gespecificeerde relaties te leggen met andere resources
 
 RDF&nbsp;Property: | [dcat:qualifiedRelation](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_relation)
 :--- | :---
-Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
+Cardinaliteit | 0..*, Optioneel
+Opmerking | In tegenstelling tot eigenschap `resource relation` kunnen met deze eigenschap relaties worden gelegd waarbij ook de aard of betekenis van de relatie kan worden vastgelegd. Hierbij gaat het uiteraard om andere relaties dan die als standaard in DCAT zijn opgenomen (zoals dcat:distribution, om de relatie te leggen tussen een dataset en de bijbehorende distributie).
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze vooralsnog niet nodig is.
 
 ### Property: keyword/tag
 
@@ -165,11 +170,12 @@ RDF&nbsp;Property: | [dcat:keyword](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..*, Aanbevolen
-Opmerking | Het gaat hier om vrije tekst, niet te verwarren met dcat:theme. Bij deze laatste eigenschap komen de termen uit een controled vacabulary (of vastgesteld begrippenkader), en hebben een meer formele status. Overigens geldt voor beide vormen dat deze de vindbaarheid van de besbetreffende resource moeten verbeteren.
+Opmerking | Het gaat hier om vrije tekst, niet te verwarren met dcat:theme. Bij deze laatste eigenschap komen de termen uit een controled vacabulary (of vastgesteld begrippenkader of waardelijst), en hebben een meer formele status. Overigens geldt voor beide vormen dat deze de vindbaarheid van de desbetreffende resource kunnen verbeteren.
+DONL | Het is dus mogelijk om meerdere keywords toe te kennen aan een resource. De verschillende waarden moeten in verschillende voorkomens van deze eigenschap worden aangeleverd.
 
 ### Property: landing page
 
-Deze eigenschap verwijst naar de webpagina die toegang geeft tot de dataset, de distributie en/of aanvullende informatie verschaft over de resource. Het gaat hierbij om de webpagina van de data-eigenaar.
+Deze eigenschap verwijst naar de webpagina die toegang geeft tot de resource (dataset, dataservice of catalogus) en aanvullende informatie verschaft over de resource. Het gaat hierbij om de originele webpagina van de data-eigenaar.
 
 RDF&nbsp;Property: | [dcat:landingPage](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_landing_page)
 :--- | :---
@@ -178,11 +184,11 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: qualified attribution
 
-Deze eigenschap verwijst naar een persoon of organisatie die enige verantwoordelijkheid heeft voor de resource buten de maker of de uitgever. 
+Deze eigenschap verwijst naar een persoon of organisatie, anders dan `resource creator`, `publisher` of `` die enige verantwoordelijkheid heeft voor de resource buiten de maker of de uitgever. 
 
 RDF&nbsp;Property: | [prov:qualifiedAttribution](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_attribution)
 :--- | :---
-Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
+DONL | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
 
 ### Property: license
 
