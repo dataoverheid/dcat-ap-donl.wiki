@@ -184,24 +184,27 @@ Cardinaliteit | 0..1, Optioneel
 
 ### Property: qualified attribution
 
-Deze eigenschap verwijst naar een persoon of organisatie, anders dan `resource creator`, `publisher` of `` die enige verantwoordelijkheid heeft voor de resource buiten de maker of de uitgever. 
+Deze eigenschap verwijst naar een persoon of organisatie, anders dan `contact point`, `resource creator` of `publisher` die ook een verantwoordelijkheid heeft voor de resource. 
 
 RDF&nbsp;Property: | [prov:qualifiedAttribution](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_qualified_attribution)
 :--- | :---
-DONL | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
+Bereik | [prov:Attribution](https://www.w3.org/TR/prov-o/#Attribution)
+Cardinaliteit | 0..*, Optioneel
+Opmerking | De klasse prov:Attribution biedt de mogelijkheid om bij de organisatie ook de rol te beschrijven.
+DONL | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er vooralsnog geen behoefte is om deze informatie uit te wisselen.
 
 ### Property: license
 
-Deze eigenschap verwijst naar het juridische document dat aangeeft ??.
+Deze eigenschap verwijst naar het juridische document dat de gebruiksrechten van de resource beschrijft.
 
 > **Vraag**:  De DCAT standaard voorziet in `dct:rights`, `dct:license` en `dct:accessRights` om de rechten en plichten te beschrijven die rusten op de gegevens die ten grondslag liggen aan de resource. Ondertussen zijn er diverse initiatieven die ertoe moeten leiden dat deze rechten machine leesbaar worden. Welke van deze drie eigenschappen willen we opnemen in toepassingsprofiel?
 
 RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_license)
 :--- | :---
 Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json. De lijst is samengesteld uit waarden die zijn overgenomen van creativecommons.org en OWMS.
-Cardinaliteit | 1..1, verplicht
+Cardinaliteit | 1..1, Verplicht
 Opmerking | Deze eigenschap is geen onderdeel van DCAT-AP-EU.
-Opmerking | Omdat de OWMS-waardelijsten op korte termijn worden vervangen door TOOI, zal ook deze lijst moeten worden geupdatet.
+DONL | Omdat de OWMS-waardelijsten op korte termijn worden vervangen door TOOI, zal ook de waardelijst met licenties gaan wijzigen. We streven ernaar op de nieuwe lijst backwards compatible te houden met de oude lijst. Dat betekent dat een aangeleverde oude waarde automatisch wordt omgezet naar de nieuwe waarde.
 
 ### Property: rights
 
@@ -221,7 +224,8 @@ RDF&nbsp;Property: | [odrl:hasPolicy](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | odrl:Policy
 Cardinaliteit | 0..*, aanbevolen
-Opmerking | Data.overheid.nl doet onderzoek naar mogelijkheden om gebruiksrechten te specificeren in een machine leesbare vorm. Hierbij wordt nadrukkelijk gekeken naar de mogelijkheden van ODRL. Zie ook https://www.w3.org/TR/odrl-model/. 
+DONL | Data.overheid.nl doet onderzoek naar mogelijkheden om gebruiksrechten te specificeren in een machine leesbare vorm. Hierbij wordt nadrukkelijk gekeken naar de mogelijkheden van ODRL. Zie ook https://www.w3.org/TR/odrl-model/. 
+DONL | Voorlopig wordt deze eigenschap niet overgenomen, omdat het onderzoek naar de toepassing van ODRL nog niet is afgerond.
 
 ### Property: is referenced by
 
@@ -229,4 +233,7 @@ Deze eigenschap verwijst naar een gerelateerde resource, bijvoorbeeld een public
 
 RDF&nbsp;Property: | [dct:isReferencedBy](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_is_referenced_by)
 :--- | :---
-Opmerking | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
+Bereik | rdfs:Resource
+Cardinaliteit | 0..*, Optioneel
+Opmerking | Deze eigenschap kan worden geïnterpreteerd als de terugverwijzing (inverse relatie) naar de resource (buiten het dataplatform) dat naar de dataset, dataservice of catalogus verwijst. 
+DONL | Deze eigenschap nemen we niet over in het toepassingsprofiel omdat er geen behoefte is om deze informatie uit te wisselen.
