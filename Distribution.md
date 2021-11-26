@@ -1,6 +1,8 @@
 ## Class: Distribution
 
-Een distributie beschrijft een specifieke representatie van een dataset. De aanbieder van een dataset kan de gegevens aanbieden in meerdere verschillende formaten en/of samenstellingen die zijn afgestemd op de behoeften van afnemers. Deze worden elk als afzonderlijke distributies beschreven en gerelateerd aan de dataset. Als een dataset (ook) wordt aangeboden in de vorm van een dataservice, dan worden hierover aanvullende gegevens opgenomen in een voorkomen van de klasse DataService en gerelateerd aan de bijbehorende distributie.
+Een distributie beschrijft hoe een specifieke representatie van een dataset kan worden verkregen. Meestal betreft het hier een downloadable bestand.
+
+De aanbieder van een dataset kan de gegevens aanbieden in meerdere verschillende formaten en/of samenstellingen die zijn afgestemd op de behoeften van afnemers. Deze worden elk als afzonderlijke distributies beschreven en gerelateerd aan de dataset. Als een dataset (ook) wordt aangeboden in de vorm van een dataservice, dan worden hierover aanvullende gegevens opgenomen in een voorkomen van de klasse DataService en gerelateerd aan de bijbehorende distributie.
 
 De eigenschappen worden hieronder beschreven.
 
@@ -32,9 +34,12 @@ RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:d
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, Optioneel
-Opmerking | De datum verwijst naar het eerste moment van publicatie door de data-eigenaar.
+Opmerking | De datum waarop deze dataset voor de eerste keer in de huidige vorm werd aangeboden. Dit veld biedt geen informatie over de wijzigingen van de gegevens sindsdien.
+DONL | 
 
 ### Property: update/modification date
+
+De datum waarop de gegevens in de distributie voor het laatst zijn gewijzigd. Let op: als de gegevens automatisch kort na elkaar worden aangepast hoeft deze waarde niet telkens gewijzigd te worden. Gebruikers kunnen dan vertrouwen op de frequnecy waarde.
 
 Deze eigenschap bevat de datum waarop de data-eigenaar de gegevens van de distributie voor het laatst heeft gewijzigd. Dat geldt zowel voor een wijziging van de inhoud van de distributie als in de metadata van de distributie. 
 
