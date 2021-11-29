@@ -4,6 +4,8 @@ Een catalogus is een collectie van (metadata van) resources, bestaande uit datas
 
 DCAT 2 en het Europese toepassingsprofiel DCAT-AP specificeren en definiëren de klassen en eigenschappen. Al deze eigenschappen komen terug in deze DCAT-AP-DONL specificatie. Om het begrip en leesbaarheid te bevorderen, zijn de teksten vertaald in het Nederlands. 
 
+Vraag: Kent DOPNL op dit moment de resource dcat:Catalog? Je kunt nu op datra.overheid.nl wel catalogi vinden, maar deze zijn gemodelleerd als datasets...
+
 Deze pagina beschrijft de eigenschappen van een catalogus.
 
 ### Property: homepage
@@ -42,7 +44,7 @@ RDF&nbsp;Property: | [dcat:dataset](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | dcat:Dataset
 Cardinaliteit | 0..*, Aanbevolen
-Opmerking | Zie de discussie op https://github.com/SEMICeu/DCAT-AP/issues/180
+DCAT-AP | Zie de discussie op https://github.com/SEMICeu/DCAT-AP/issues/180
 
 ### Property: service
 
