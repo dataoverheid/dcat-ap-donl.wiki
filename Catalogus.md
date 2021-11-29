@@ -24,7 +24,7 @@ RDF&nbsp;Property: | [dcat:themeTaxonomy](https://www.w3.org/TR/vocab-dcat-2/#Pr
 :--- | :---
 Bereik | xsd:anyURI van een waardelijst, zoals gepubliceerd op https://waardelijsten.dcat-ap-donl.nl/
 Cardinaliteit | 0..*, optioneel
-DONL | Op dit moment bevat dcat:theme alleen de waarden uit de taxonomie beleidsagenda en is het dus niet nodig om afzonderlijke vocabulaires te registreren in `dcat:themeTaxonomy`. Ook staat DONL niet toe dat toeleverancier hun eigen thema-lijsten gebruiken, omdat de DONL website de taxonomie beleidsagenda gebruikt de beschikbare datasets en dataservices naar onderwerp in te delen. Dit gegeven hoeft daarom niet te worden uitgewisseld en wordt daarom niet opgenomen in het toepassingsprofiel. 
+DONL | Op dit moment bevat dcat:theme alleen de waarden uit de taxonomie beleidsagenda en is het dus niet nodig om afzonderlijke vocabulaires te registreren in `dcat:themeTaxonomy`. Ook staat DONL niet toe dat toeleverancier hun eigen thema-lijsten gebruiken, omdat de DONL website de taxonomie beleidsagenda gebruikt om de beschikbare datasets en dataservices naar onderwerp in te delen. Dit gegeven hoeft daarom niet te worden uitgewisseld en wordt daarom niet opgenomen in het toepassingsprofiel. 
 
 ### Property: has part
 
@@ -32,7 +32,7 @@ Deze eigenschap verwijst naar de resources die in de catalogus zijn opgenomen.
 
 RDF&nbsp;Property: | [dct:hasPart](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_has_part)
 :--- | :---
-Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In plaats hiervan maken we gebruik van de meer specifieke properties `dcat:dataset`, `dcat:service` en `dcat:catalog`. Overigens zijn deze properties sub-properties van dct:hasPart.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In plaats hiervan maken we gebruik van de meer specifieke properties `dcat:dataset`, `dcat:service` en `dcat:catalog`. Overigens zijn deze properties sub-properties van dct:hasPart.
 
 ### Property: dataset
 
