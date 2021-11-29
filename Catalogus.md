@@ -1,8 +1,8 @@
 ## Class: Catalog
 
-Een catalogus beschrijft de collectie van metadata van resources, namelijk datasets en dataservices en catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus.
+Een catalogus is een collectie van (metadata van) resources, bestaande uit datasets, dataservices en/of catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus. Een catalogus bestaat dus uit de beschrijvingen van resources en niet de resources zelf. De locatie van de resource zelf wordt beschreven in een van de metadata kenmerken van de resource.
 
-> Opmerking: Een catalogus op data.overheid.nl vervult twee functies: (1) Een catalogus als dataset en dus een informatie-object op het portaal, en (2) Een groepering van resources (datasets, dataservices en catalogi) op het dataportaal, bijvoorbeeld de datasets die afkomstig zijn van een bepaalde organisatie, of datasets die betrekking hebben op een bepaald onderwerp.
+DCAT 2 en het Europese toepassingsprofiel DCAT-AP specificeren en definiëren de klassen en eigenschappen. Al deze eigenschappen komen terug in deze DCAT-AP-DONL specificatie. Om het begrip en leesbaarheid te bevorderen, zijn de teksten vertaald in het Nederlands. 
 
 Deze pagina beschrijft de eigenschappen van een catalogus.
 
@@ -10,24 +10,21 @@ Deze pagina beschrijft de eigenschappen van een catalogus.
 
 Deze eigenschap verwijst naar de homepage van de catalogus.
 
-> **Vraag**: Verwijst de URL van de homepage naar de pagina op data.overheid.nl, of naar de originele pagina op de site van de aanbieder/eigenaar van de catalogus?
-
 RDF&nbsp;Property: | [foaf:homepage](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_homepage)
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 1..1
+Opmerking | Een catalogus kan op meerdere dataportals worden gepubliceerd. Deze eigenschap verwijst naar de originele homepage. Dat is in de regel de homepage van de maker van de catalogus.
 
 ### Property: themes
 
-Deze eigenschap verwijst naar de codelijsten met mogelijke waarden voor thema's in `dcat:theme` van een resource. Deze eigenschap kan ertoe leiden dat op data.overheid.nl afzonderlijke catalogi ontstaan de verschillende kennisdomeinen.
-
-> **Vraag**: Gaan we deze eigenschap ook gebruiken voor de uitbreiding met begrippen?
+Deze eigenschap verwijst naar de controlled vocabularies met thema's die (in `dcat:theme`) gekoppeld kunnen worden aan resources die onderdeel zijn van de catalogus.
 
 RDF&nbsp;Property: | [dcat:themeTaxonomy](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_themes)
 :--- | :---
 Bereik | xsd:anyURI van een waardelijst, zoals gepubliceerd op https://waardelijsten.dcat-ap-donl.nl/
 Cardinaliteit | 0..*, optioneel
-Opmerking | Op dit moment bevat dcat:theme alleen de waarden uit de taxonomie beleidsagenda. Dat is een waardelijst.
+DONL | Op dit moment bevat dcat:theme alleen de waarden uit de taxonomie beleidsagenda en is het dus niet nodig om afzonderlijke vocabulaires te registreren in `dcat:themeTaxonomy`. Ook staat DONL niet toe dat toeleverancier hun eigen thema-lijsten gebruiken, omdat de DONL website de taxonomie beleidsagenda gebruikt de beschikbare datasets en dataservices naar onderwerp in te delen. Dit gegeven hoeft daarom niet te worden uitgewisseld en wordt daarom niet opgenomen in het toepassingsprofiel. 
 
 ### Property: has part
 
