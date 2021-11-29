@@ -107,7 +107,7 @@ Opmerking 1 | Deze eigenschap moet niet worden verward met dcat:downloadURL. Dez
 
 ### Property: access service
 
-Deze eigenschap is van toepassing wanneer de distributie een `dataservice` betreft. Het verwijst naar de instantie van Dataservice waarin nadere informatie over de dataservice is opgenomen. 
+Deze eigenschap is van toepassing wanneer de distributie die via een `dataservice` bereikbaar is. De dataservice biedt dan toegang tot het bestand of de bestanden van deze distributie. Deze waarde wordt niet ingevuld als de toegang niet via een Dataservice verloopt. Voor een Dataservice die geen Distributie aanbiedt, dat wil zeggen geen complete bestanden aanbiedt, wordt geen Distribution gedefinieerd. 
 
 RDF&nbsp;Property: | [dcat:accessService](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_service)
 :--- | :---
