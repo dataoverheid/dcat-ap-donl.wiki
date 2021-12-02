@@ -1,10 +1,10 @@
 ## Class: Catalog
 
-Een catalogus is een collectie van (metadata van) resources, bestaande uit datasets, dataservices en/of catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus. Een catalogus bestaat dus uit de beschrijvingen van resources en niet de resources zelf. De locatie van de resource zelf wordt beschreven in een van de metadata kenmerken van de resource.
+Een catalogus is een collectie van (metadata van) resources, bestaande uit datasets, dataservices en/of catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus. Een catalogus bestaat dus uit beschrijvingen van resources. De feitelijke data is niet opgenomen in de catalogus; hiernaar wordt verwezen.
 
 DCAT 2 en het Europese toepassingsprofiel DCAT-AP specificeren en definiëren de klassen en eigenschappen. Al deze eigenschappen komen terug in deze DCAT-AP-DONL specificatie. Om het begrip en leesbaarheid te bevorderen, zijn de teksten vertaald in het Nederlands. 
 
-Vraag: Kent DOPNL op dit moment de resource dcat:Catalog? Je kunt nu op datra.overheid.nl wel catalogi vinden, maar deze zijn gemodelleerd als datasets...
+> Vraag: Kent DONL op dit moment de resource dcat:Catalog? Je kunt nu op datra.overheid.nl wel catalogi vinden, maar deze zijn beschreven als datasets...
 
 Deze pagina beschrijft de eigenschappen van een catalogus.
 
@@ -34,7 +34,7 @@ Deze eigenschap verwijst naar de resources die in de catalogus zijn opgenomen.
 
 RDF&nbsp;Property: | [dct:hasPart](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_has_part)
 :--- | :---
-DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In plaats hiervan maken we gebruik van de meer specifieke properties `dcat:dataset`, `dcat:service` en `dcat:catalog`. Overigens zijn deze properties sub-properties van dct:hasPart.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel. In plaats hiervan maken we gebruik van de meer specifieke eigenschappen `dcat:dataset`, `dcat:service` en `dcat:catalog`. Overigens zijn deze eigenschappen sub-properties van `dct:hasPart`.
 
 ### Property: dataset
 
@@ -45,6 +45,7 @@ RDF&nbsp;Property: | [dcat:dataset](https://www.w3.org/TR/vocab-dcat-2/#Property
 Bereik | dcat:Dataset
 Cardinaliteit | 0..*, Aanbevolen
 DCAT-AP | Zie de discussie op https://github.com/SEMICeu/DCAT-AP/issues/180
+DONL | Het lijkt logisch dat een catalogus tenminste één dataset bevat, omdat een catalogus op zich niet zo interessant is. Desondanks geven we hier de cardinaliteit 0..*, omdat een catalogus ook als resource in een andere catalogus kan voorkomen zonder verdere inhoud. In dat geval verwijst de catalogus door naar de homepage op een ander dataportaal die de inhoud wel toont.
 
 ### Property: service
 
@@ -54,7 +55,7 @@ RDF&nbsp;Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | dcat:DataService
 Cardinaliteit | 0..*, aanbevolen
-Opmerking | Dataservice is een nieuwe resource in DCAT2. Om de metadata van dataservices te kunnen uitwisselen krijgt data.overheid.nl een nieuwe API voorziening.
+DOPNL | Dataservice is een nieuwe resource in DCAT2. Om de metadata van dataservices te kunnen uitwisselen krijgt data.overheid.nl een nieuwe API voorziening.
 
 ### Property: catalog
 
