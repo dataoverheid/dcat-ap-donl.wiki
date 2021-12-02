@@ -104,6 +104,7 @@ RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Proper
 Bereik | xsd:anyURI
 Cardinaliteit | 0..1, Aanbevolen
 Opmerking 1 | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
+Opmerking 2 | If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page URL associated with the dcat:Dataset SHOULD be duplicated as access URL on a distribution.
 
 ### Property: access service
 
