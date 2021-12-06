@@ -55,7 +55,7 @@ RDF&nbsp;Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property
 :--- | :---
 Bereik | dcat:DataService
 Cardinaliteit | 0..*, aanbevolen
-DOPNL | Dataservice is een nieuwe resource in DCAT2. Om de metadata van dataservices te kunnen uitwisselen krijgt data.overheid.nl een nieuwe API voorziening.
+DONL | Dataservice is een nieuwe resource in DCAT2. Om de metadata van dataservices te kunnen uitwisselen krijgt data.overheid.nl een nieuwe API voorziening.
 
 ### Property: catalog
 
