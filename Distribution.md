@@ -14,7 +14,8 @@ RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:di
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
-Opmerking | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
+Opmerking | De titel is belangrijk voor de herkenbaarheid van een distributie, dus kies deze zorgvuldig. Voor iedere taal kan één aparte titel worden opgenomen per taal aangeduid een "language tag" achter de literal. Merk op dat m.b.v.
+DONL | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
 ### Property: description
 
@@ -24,7 +25,9 @@ RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Prope
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
-Opmerking | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
+Opmerking | De beschrijving is met de titel het belangrijkste  distributie, dus kies deze zorgvuldig. Voor iedere taal kan één beschrijving worden opgenomen per taal aangeduid een "language tag" achter de literal. 
+
+DONL | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
 ### Property: release date
 
@@ -250,7 +253,8 @@ Deze eigenschap beschrijft de natuurlijke taal van gegevens in de distributie.
 RDF&nbsp;Property: | dct:language
 :--- | :---
 Bereik | Waardelijst
-Opmerking | Deze property is specifiek voor DCAT-AP-EU en komt niet voor bij Distribution in de W3C specificatie. Zie [Issue #11](../issues/11).
+Opmerking | Deze property is specifiek voor DCAT-AP-EU en komt niet voor bij Distribution in de W3C specificatie. Zie [Issue #11](../issues/11). Toegestane waardes zijn URI's met een tweeletterige code afkomstig uit http://id.loc.gov/vocabulary/iso639-1/ of indien de code daarin niet bestaat, een drie-letterige code uit http://id.loc.gov/vocabulary/iso639-2/
+Opmerking | Als in de Distributie meerdere talen zijn opgenomen, komt deze waarde meerdere keren voor totdat alle talen zijn opgesomd.
 
 
 ### Property: status
