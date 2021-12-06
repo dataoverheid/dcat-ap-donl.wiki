@@ -15,9 +15,7 @@ RDF&nbsp;Property: | [dct:title](https://www.w3.org/TR/vocab-dcat-2/#Property:di
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
 Opmerking | De titel is belangrijk voor de herkenbaarheid van een distributie, dus kies deze zorgvuldig. Voor iedere taal kan één aparte titel worden opgenomen per taal aangeduid een "language tag" achter de literal. Merk op dat er een dct:language, zie hieronder, setting moet zijn voor iedere taal. 
-
-*XXX: uitwerken waar de waarde voor deze meta-data wordt ingesteld en waar de taal van de inhoud van de dataset*
-
+*XXX: uitwerken waar de dct:language waarde voor deze meta-data wordt ingesteld en waar de taal van de inhoud van de dataset*
 DONL | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
 ### Property: description
