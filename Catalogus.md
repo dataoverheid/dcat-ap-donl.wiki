@@ -1,6 +1,6 @@
 ## Class: Catalog
 
-Een catalogus is een collectie van (metadata van) resources, bestaande uit datasets, dataservices en/of catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus. Een catalogus bestaat dus uit beschrijvingen van resources. De feitelijke data is niet opgenomen in de catalogus; hiernaar wordt verwezen.
+Een catalogus is een collectie van (metadata van) DCAT resources, bestaande uit datasets, dataservices en/of catalogi. Een catalogus zelf is dus ook een resource die onderdeel kan zijn van een catalogus. Een catalogus bestaat dus uit beschrijvingen van resources. De feitelijke data is niet opgenomen in de catalogus; hiernaar wordt verwezen.
 
 DCAT 2 en het Europese toepassingsprofiel DCAT-AP specificeren en definiëren de klassen en eigenschappen. Al deze eigenschappen komen terug in deze DCAT-AP-DONL specificatie. Om het begrip en leesbaarheid te bevorderen, zijn de teksten vertaald in het Nederlands. 
 
