@@ -42,9 +42,9 @@ DONL |
 
 ### Property: update/modification date
 
-De datum waarop de gegevens in de distributie voor het laatst zijn gewijzigd. Let op: als de gegevens automatisch kort na elkaar worden aangepast hoeft deze waarde niet telkens gewijzigd te worden. Gebruikers kunnen dan vertrouwen op de frequnecy waarde.
+De datum waarop de gegevens in de distributie of de metadata voor het laatst is gewijzigd. Let op: als de gegevens automatisch kort na elkaar worden aangepast hoeft deze waarde niet telkens gewijzigd te worden. Gebruikers kunnen dan vertrouwen op de frequency waarde.
 
-Deze eigenschap bevat de datum waarop de data-eigenaar de gegevens van de distributie voor het laatst heeft gewijzigd. Dat geldt zowel voor een wijziging van de inhoud van de distributie als in de metadata van de distributie. 
+Deze eigenschap bevat de datum waarop de data-eigenaar de distributie voor het laatst heeft gewijzigd. Dat geldt zowel voor een wijziging van de inhoud van de distributie als in de metadata van de distributie. 
 
 RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_update_date)
 :--- | :---
@@ -61,7 +61,7 @@ RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:
 :--- | :---
 Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json
 Cardinaliteit | 1..1, Verplicht
-Opmerking 1 | Deze eigenschap verwijst naar de `Creative Commons licentie` die van toepassing is op gegevens in deze distributie. Zie ook https://creativecommons.nl/uitleg/.
+Opmerking 1 | De waardelijst bevat een aantal eenvoudige licenties die met name naar de `Creative Commons licenties` verwezen. Zie ook https://creativecommons.nl/uitleg/.
 Opmerking 2 | Als de gegevens in de distribution niet `open` zijn, moet worden gekozen voor de waarde "Geen open licentie".
 
 
