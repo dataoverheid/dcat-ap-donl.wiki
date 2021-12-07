@@ -41,7 +41,25 @@ Deze eigenschap bevat de datum waarop het record is opgenomen in de catalogus.
 RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:record_update_date)
 :--- | :---
 Bereik | xs:date
-Cardinaliteit | 0..1, Optioneel
+Cardinaliteit | 1..1, Verplicht
+DONL | Wanneer gegevens van CatalogRecord worden uitgewisseld (dat is optioneel) moet de wijzigingsdatum worden aangeleverd. Dit is in lijn met DCAT-AP-EU.
 
+### Property: primary topic
 
+Betreft de verwijzing naar de `dcat:Resource` (dataset or service) die het record beschrijft.
 
+RDF&nbsp;Property: | [foaf:primaryTopic](https://www.w3.org/TR/vocab-dcat-2/#Property:record_primary_topic)
+:--- | :---
+Bereik | dcat:Resource (dataset or service)
+Cardinaliteit | 1..1, Verplicht
+DONL | Wanneer gegevens van CatalogRecord worden uitgewisseld (dat is optioneel) moet foaf:primaryTopic worden aangeleverd. Dit is in lijn met DCAT-AP-EU.
+
+### Property: conforms to
+
+Deze eigenschap verwijst naar het toepassingsprofiel waaraan de beschreven DCAT resource voldoet.
+
+RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:record_conforms_to)
+:--- | :---
+Bereik | Waardelijst met toepassingsprofielen
+Cardinaliteit | 0..*, Optioneel
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl, omdat deze informatie geen waarde toevoegt.
