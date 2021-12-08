@@ -1,8 +1,10 @@
 # Class: dcat:CatalogRecord
 
-Een CatalogRecord beschrijft de registratie van een DCAT resource in een catalogus.
+Een Catalog Record geeft informatie over de *registratie* van een DCAT resource in een catalogus. Catalog Record bevat dus administratieve.
 
-## Properties van CatalogRecord
+***
+
+## Properties van Catalog Record
 
 ### Property: title
 
