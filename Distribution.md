@@ -55,14 +55,15 @@ Vraag | De wijzigingsdatum is een belangrijk gegeven om enig inzicht te krijgen 
 
 ### Property: license
 
-Deze eigenschap beschrijft de formele of wettelijke toestemming waaronder de gegevens in de distributie gebruikt mogen worden. 
+Deze eigenschap beschrijft de formele of wettelijke toestemming waaronder de gegevens in de distributie gebruikt mogen worden.
 
 RDF&nbsp;Property: | [dct:license](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_license)
 :--- | :---
 Bereik | Waardelijst donl:License, zie https://waardelijsten.dcat-ap-donl.nl/donl_license.json
 Cardinaliteit | 1..1, Verplicht
-Opmerking 1 | De waardelijst bevat een aantal eenvoudige licenties die met name naar de `Creative Commons licenties` verwezen. Zie ook https://creativecommons.nl/uitleg/.
+Opmerking 1 | Licenties kunnen complex zijn, wat uitwerking en invulling van dit veld kan bemoeilijken. De licenties van toepassing op gegevensuitwisseling binnen de overheid zijn meestal vrij eenvoudig. Om die reden is gekozen voor een waardelijst die een aantal eenvoudige licenties bevat die met name naar de `Creative Commons licenties` verwezen. Zie ook https://creativecommons.nl/uitleg/.
 Opmerking 2 | Als de gegevens in de distribution niet `open` zijn, moet worden gekozen voor de waarde "Geen open licentie".
+Opmerking 3 | Er kunnen ook licentie gegevens op het niveau van de `Dataset` worden vastgelegd. Die mogen niet in tegenspraak zijn met de licenties van de `Distributies`. 
 
 
 ### Property: access rights
