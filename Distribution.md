@@ -68,23 +68,24 @@ Opmerking 3 | Er kunnen ook licentie gegevens op het niveau van de `Dataset` wor
 
 ### Property: access rights
 
-Deze eigenschap beschrijft de toegangsrechten tot de distributie.
+Deze eigenschap beschrijft de toegangsrechten tot de distributie. Net als bij de properties `dct:license` of `dct:rights`kan ook de Dataset van de Distributie `access rights` vastleggen, die niet in tegenspraak mogen zijn met die van de Distributies. 
 
 RDF&nbsp;Property: | [dct:accessRights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_rights)
 :--- | :---
 Bereik | Waardelijst Overheid:Openbaarheidsniveau, zie https://waardelijsten.dcat-ap-donl.nl/overheid_openbaarheidsniveau.json
 Cardinaliteit | 0..1, Aanbevolen
-Opmerking | DCAT-AP-EU verwijst naar een waardelijst van het publicatiebureau, zie https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
+Opmerking | Omdat binnen de Nederlandse en Europses overheid de toegangsrechten slechts in beperkte variatie voorkomen en omdat complexe toegangsrechten beschrijven veel werk is, gebruiken we de eenvoudige waardelijst van DCAT-AP-EU, https://op.europa.eu/en/web/eu-vocabularies/concept-scheme/-/resource?uri=http://publications.europa.eu/resource/authority/access-right
 Vraag | Is het nodig om naast eigenschap dct:accessRights in de dataset ook een eigenschap op te nemen in de distribution? Zie [Issue #6](../issues/6).
 
 ### Property: rights
 
-Deze eigenschap beschrijft de overige gebruiksrechten die niet worden gedekt met dct:license of dct:accessRights, zoals de copyright statements.
+Deze eigenschap beschrijft de overige gebruiksrechten die niet worden gedekt met `dct:license` of `dct:accessRights`, zoals de copyright statements. Net als bij deze properties kan ook de Dataset van de Distributie `rights` vastleggen, die niet in tegenspraak mogen zijn met die van de Distributies. 
 
 RDF&nbsp;Property: | [dct:rights](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_rights)
 :--- | :---
 Bereik | xsd:string
 Cardinaliteit | 0..1, Optioneel
+Opmerking | 
 
 ### Property: has policy
 
@@ -106,7 +107,7 @@ Deze eigenschap bevat het web-adres (URL) van de site die die toegang verschaft 
 RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
 Bereik | xsd:anyURI
-Cardinaliteit | 0..1, Aanbevolen
+Cardinaliteit | 0..1, Aanbevolen <- DIT IS IN HET AP PROFILE EEN VERPLICHTE PROPERTY
 Opmerking 1 | Deze eigenschap moet niet worden verward met dcat:downloadURL. Deze eigenschap verwijst direct naar de locatie om de data te downloaden.
 Opmerking 2 | If the distribution(s) are accessible only through a landing page (i.e. direct download URLs are not known), then the landing page URL associated with the dcat:Dataset SHOULD be duplicated as access URL on a distribution.
 
