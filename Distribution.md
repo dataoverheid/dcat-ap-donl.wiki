@@ -89,7 +89,7 @@ Opmerking |
 
 ### Property: has policy
 
-De eigenschappen access rights, rights en license beschrijven de gebruiks- en toegangsrechten in tekst. Er is echter behoefte om de afspraken over het gebruik van data tussen aanbieder en vrager/eindgebruiker op een meer gestructureerde manier te beschrijven, zodat ze ook machine leesbaar worden. Hiervoor heeft W3C de standarad [Open Digital Rights Language (ODRL)](https://www.w3.org/TR/odrl-model/) ontwikkeld.
+De eigenschappen access rights, rights en license beschrijven de gebruiks- en toegangsrechten. Om de afspraken over het gebruik van data tussen aanbieder en vrager/eindgebruiker uitgebreider te beschrijven heeft W3C de standarad [Open Digital Rights Language (ODRL)](https://www.w3.org/TR/odrl-model/) ontwikkeld. 
 
 De `has policy` eigenschap verwijst naar een instantie van de ODRL klasse, waarin gebruikscondities van de data zijn vastgelegd in een machineleesbare vorm.
 
@@ -113,8 +113,8 @@ Opmerking 2 | If the distribution(s) are accessible only through a landing page 
 
 ### Property: access service
 
-Deze eigenschap is van toepassing wanneer de distributie via een `dataservice` bereikbaar is. De dataservice biedt dan toegang tot het bestand of de bestanden van deze distributie. Access service wordt niet ingevuld als de toegang tot de distributie niet via een Dataservice verloopt. 
-Merk op dat er geen `Distribution` gedefinieerd kan worden bij een een `Dataservice` die geen Distribution, dat wil zeggen complete bestanden, aanbiedt. 
+Deze eigenschap is alleen van toepassing wanneer de distributie via een `dataservice` bereikbaar is. De dataservice biedt dan toegang tot het bestand of de bestanden van deze distributie. Access service wordt niet ingevuld als de toegang tot de distributie niet via een Dataservice verloopt. 
+Merk op dat een `Dataservice` die geen Distribution aanbiedt, dat wil zeggen complete bestanden, ook geen `Distribution` gedefinieerd kan hebben. 
 
 RDF&nbsp;Property: | [dcat:accessService](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_service)
 :--- | :---
@@ -139,7 +139,6 @@ RDF&nbsp;Property: | [dcat:byteSize](https://www.w3.org/TR/vocab-dcat-2/#Propert
 :--- | :---
 Bereik | xsd:decimal
 Cardinaliteit | 0..1, Aanbevolen
-Opmerking | Deze eigenschap is niet van toepassing op distributies die beschikbaar zijn als dataservice.
 
 ### Property: spatial resolution
 
@@ -150,7 +149,7 @@ RDF&nbsp;Property: | [dcat:spatialResolutionInMeters](https://www.w3.org/TR/voca
 Bereik | xsd:decimal
 Cardinaliteit | 0..1, Optioneel
 Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
-Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
 ### Property: temporal resolution
 
@@ -161,16 +160,18 @@ RDF&nbsp;Property: | [dcat:temporalResolution](https://www.w3.org/TR/vocab-dcat-
 Bereik | xsd:duration
 Cardinaliteit | 0..1, Optioneel
 Opmerking 1 | Deze eigenschap komt ook voor in dcat:Dataset.
-Opmerking 2 | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 
 ### Property: conforms to, linked schemas
 
-Deze eigenschap verwijst naar een vastgestelde standaard waaraan de data in de distributie voldoet.
+Deze eigenschap verwijst naar een vastgestelde standaard waaraan de data in de distributie voldoet. Deze property kan meerdere keren voorkomen. 
 
 RDF&nbsp;Property: | [dct:conformsTo](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_conforms_to)
 :--- | :---
-Bereik | Waardelijst
+Bereik | Waardelijst <- LIJKT ME MOEILIJK OM MET (MEERDERE) WAARDELIJSTEN DEKKEND TE ZIJN. 
 Cardinaliteit | 0..1, Aanbevolen
+Opmerking | De gebruikte standaard kan heel divers zijn en verschillen per context. Denk bijvoorbeeld aan een standaard die beschrijft hoe de gegevens in de dataset zijn verzameld. Of aan een standaard hoe de gegevens zijn gecodeerd. Of hoe de gegevens in een model passen. of welke representatie of view deze gegevens van het geheel bevatten, etcetera. 
+Opmerking | Merk op dat het technisch formaat van de gegevens of het media type elders worden vastgelegd.
 
 ### Property: media type
 
@@ -180,8 +181,9 @@ RDF&nbsp;Property: | [dcat:mediaType](https://www.w3.org/TR/vocab-dcat-2/#Proper
 :--- | :---
 Bereik | Waardelijst iana:Mediatypes, zie https://waardelijsten.dcat-ap-donl.nl/iana_mediatypes.json
 Cardinaliteit | 0..1, Aanbevolen
-Zie ook | dct:format. Eigenschap dcat:mediaType heeft de voorkeur boven dct:format.
+Zie ook | dct:format.
 Opmerking | Afstemmen met Willem, omdat zijn opmerking afwijkt van die in DCAT2.
+Opmerking | Het kiezen van een media-type uit de lijst heeft zeer de voorkeur boven het kiezen van een eigen waarde met behulp van dct:format. De waardelijst is zeer lang en behoorlijk volledig.
 Vraag | Zie [Issue #8](../issues/8).
 
 ### Property: format
