@@ -25,14 +25,26 @@ Indien er veel `Datasets` zijn, kunnen die gegroepeerd worden met behulp van een
 
 Er zijn verschillende proeprties die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
 
-Property | Catalog | Dataset | Dataservice | Distribution 
+Als algemene regel gaan we er van uit dat specifiekere instellingen voorrang hebben over die er boven. Dus een property van een `Distribution` beschrijft de gegevens in de distributie, terwijl dezelfde eigenschap in een `Dataset` slecht betekent dat deze eigenschap kan voorkomen bij een `Distributie` of `Dataservice`.
+
+Verder kan een eigenschap op een hoger niveau nooit in tegenspraak zijn met die op een lager. Het mag bijvoorbeeld niet voorkomen dat de licentie van een `Distributie` "Open" is, maar die van de `Dataset` erboven "gesloten. 
+
+Daaruit volgt dat properties meerdere keren kunnen voorkomen om daarmee alle resources en distributies daaronder te beschrijven. Als er verschillende talen voorkomen verspreid over een aantal `Datasets`, dan zal de `Catalog` waarin al deze `Datasets` voorkomen, iedere waarde van dct:language ook bevatten.
+
+
+
+
+Property | Catalog | Dataset | Dataservice | Distribution
 :--- | :--- | :--- | :--- | :--- 
 dct:modified | X | X | X | X
 dct: access rights / Licence /rights / has policy | X | X | X | X
 dct:theme | X | X | X | -
 dcat:keyword | X | X | X | -
+dct:language| X | X | - | -
 
 
+## dct:modified
+Het is belangrijk goed te definiëren wat er wordt vastgelegd met dct:modified. Zowel de gegevens als de DCAT gegevens kunnen gewijzigd worden. Ons 
 
 # Tijdzones
 Het is de bedoeling om gegevensverzamelingen te synchroniseren over landen heen, met name binnen de EU. Omdat landen in verschillende tijdzones liggen, kunnen er synchronisatie problemen optreden zonder tijdzone. Dezelfde problemen kunnen optreden als gegevens verzameld tijdens zomertijd worden vergeleken met die uit wintertijd. Omdat alle tijden, datums en periodes worden vastgelegd m.b.v. de XML schema definities voor deze types, is er ruimte om de tijdzone aan te geven. 
