@@ -3,12 +3,29 @@ Deze pagina bevat algemene uitgangspunten zodat die niet telkens herhaald hoeven
 # Best Practices
 
 ## Catalogrecord: Bijhouden wijzigingen
+
+Zie [Issue #16](../issues/16)
+
 Met het Catalogrecord worden wijzigingen bijgehouden van resources zoals `Catalog`, `Dataset` en `Dataservice`. Dit kan zowel een wijziging in de gegevens van een Dataservice betreffen, asl een wijzigingen in de DCAT gegevens zelf, zoals de wijzigingen van een titel.
 Omdat iedere Catalogrecord een datum van wijziging heeft, kan hierbij een complete administratie van alle wijzigingen op een DCAT element worden bijgehouden.
 
-De laatste wijziging worden bij in `Catalog`, `Dataset` en `Dataservice` ook met dct:modified bijgehouden. (overigens kent `Distribution` dezelfde property.)
+De laatste wijziging wordt bij alle classes, zowel in `Catalog`, `Dataset` en `Dataservice` als in `Distribution` met dct:modified bijgehouden.
 
-# Structuur DCAT
+Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan te maken van iedere wijziging? 
+
+# Opbouw DCAT
+
+Catalog -> | 0..* Catalog | 0..* Dataset | 1..* Distributions 
+ | | | 0..DataService
+
+Dcat wordt gebruikt om een gegevensverzameling te beschrijven die wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden maken we daarvoor een `Dataservice` aan.
+
+Een `Dataservice` kan op zichzelf staan, maar een `Distributuon` maakt altijd deel uit van een `Dataset`. Een `Dataset` beschrijft algemene informatie over de gegevens in één of meer `Distributies` en over de Distributies zelf. Een `Dataset` organiseert op die manier verschillende Distributies die dan over dezelfde gegevens gaan, maar die anders of anders ingedeeld aanbieden.
+
+Een 'Dataset` kan behalve 'Distributies` ook één of meer `Dataservices` groeperen.
+
+Indien er veel `Datasets` zijn, kunnen die gegroepeerd worden met behulp van een `Catalog`. Meerdere `Catalogs` kunnen in een andere `Catalog` verzameld worden.
+
 
 
 
