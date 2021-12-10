@@ -38,7 +38,7 @@ DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data
 
 ### Property: update/modification date
 
-Deze eigenschap bevat de datum waarop het record is opgenomen in de catalogus.
+Deze eigenschap bevat de datum waarop het record in de catalogus is gewijzigd.
 
 RDF&nbsp;Property: | [dct:modified](https://www.w3.org/TR/vocab-dcat-2/#Property:record_update_date)
 :--- | :---
