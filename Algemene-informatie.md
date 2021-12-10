@@ -17,6 +17,8 @@ _Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan
 
 :--- | :--- | :--- | :---
 Catalog | 0..* Catalog | 0..* Dataset | 1..* Distributions 
+a | a | a | 0..DataService
+
 
 Dcat wordt gebruikt om een gegevensverzameling te beschrijven die wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden maken we daarvoor een `Dataservice` aan.
 
