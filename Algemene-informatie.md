@@ -15,11 +15,6 @@ _Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan
 
 # Opbouw DCAT
 
-:--- | :--- | :--- | :---
-Catalog | 0..* Catalog | 0..* Dataset | 1..* Distributions 
-a | a | a | 0..DataService
-
-
 Dcat wordt gebruikt om een gegevensverzameling te beschrijven die wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden maken we daarvoor een `Dataservice` aan.
 
 Een `Dataservice` kan op zichzelf staan, maar een `Distributuon` maakt altijd deel uit van een `Dataset`. Een `Dataset` beschrijft algemene informatie over de gegevens in één of meer `Distributies` en over de Distributies zelf. Een `Dataset` organiseert op die manier verschillende Distributies die dan over dezelfde gegevens gaan, maar die anders of anders ingedeeld aanbieden.
@@ -28,9 +23,15 @@ Een 'Dataset` kan behalve 'Distributies` ook één of meer `Dataservices` groepe
 
 Indien er veel `Datasets` zijn, kunnen die gegroepeerd worden met behulp van een `Catalog`. Meerdere `Catalogs` kunnen in een andere `Catalog` verzameld worden.
 
+Er zijn verschillende proeprties die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
 
+## dct:modified
 
+## dct: access rights / Licence /rights / has policy
 
+## dct:theme
+
+## dcat:keyword
 
 
 # Tijdzones
