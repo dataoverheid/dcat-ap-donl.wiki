@@ -102,7 +102,7 @@ Vraag | Zie [Issue #7](../issues/7).
 
 ### Property: access URL
 
-Deze eigenschap bevat het web-adres (URL) van de site die die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call.
+Deze eigenschap bevat het web-adres (URL) van de site die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call. Als op deze URL de gegevens beschreven door deze distributie direct te downloaden zijn, dan is de waarde van deze URL gelijk aan die in dcat:downloadURL
 
 RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
@@ -133,7 +133,7 @@ Cardinaliteit | 0..1, Aanbevolen
 
 ### Property: byte size
 
-De omvang van de distributie (het feitelijke bestand) in bites
+De omvang van de distributie (het feitelijke bestand) in bytes
 
 RDF&nbsp;Property: | [dcat:byteSize](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_size)
 :--- | :---
