@@ -11,10 +11,11 @@ Omdat iedere Catalogrecord een datum van wijziging heeft, kan hierbij een comple
 
 De laatste wijziging wordt bij alle classes, zowel in `Catalog`, `Dataset` en `Dataservice` als in `Distribution` met dct:modified bijgehouden.
 
-Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan te maken van iedere wijziging? 
+_Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan te maken van iedere wijziging?_
 
 # Opbouw DCAT
 
+:--- | :--- | :--- | :---
 Catalog -> | 0..* Catalog | 0..* Dataset | 1..* Distributions 
  | | | 0..DataService
 
