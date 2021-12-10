@@ -25,13 +25,13 @@ Indien er veel `Datasets` zijn, kunnen die gegroepeerd worden met behulp van een
 
 Er zijn verschillende proeprties die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
 
-## dct:modified
+Property | Catalog | Dataset | Dataservice | Distribution 
+:--- | :--- | :--- | :--- | :--- 
+dct:modified | X | X | X | X
+dct: access rights / Licence /rights / has policy | X | X | X | X
+dct:theme | X | X | X | -
+dcat:keyword | X | X | X | -
 
-## dct: access rights / Licence /rights / has policy
-
-## dct:theme
-
-## dcat:keyword
 
 
 # Tijdzones
