@@ -280,3 +280,4 @@ Bereik | Waardelijst donl:DistributionType, zie https://waardelijsten.dcat-ap-do
 Cardinaliteit | 1..1, Verplicht, default waarde is `Downloadbaar bestand`.
 Opmerking | De waarde `Webservice` kan vervallen, omdat DCAT 2 hiervoor de nieuwe klasse DataService heeft geïntroduceerd.
 Vraag | Is dit een eigenschap die partijen willen uitwisselen? M.a.w. moet deze worden opgenomen in het toepassingsprofiel? Zie [Issue #12](../issues/12)
+DONL | Deze eigenschap is speciaal voor data.overheid.nl toegevoegd.
