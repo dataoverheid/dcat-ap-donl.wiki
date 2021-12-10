@@ -221,11 +221,17 @@ Vraag | Zie [Issue #9](../issues/9).
 
 Deze eigenschap geeft aan hoe lang de distributie beschikbaar zal blijven.
 
+http://data.europa.eu/r5r/availability/1.0: 
+- temporary: Data can disappear at any time, no planning.
+- experimental: Data is available on a trial basis, the expected availability is roughly a year.
+- available: Data is available for a few years, medium term planning.
+- stable: Data will remain available in the long term.
+
 RDF&nbsp;Property: | dcatap:availability
 :--- | :---
-Bereik | Waardelijst bestaande uit de volgende waarden: temporary, experimental, available, stable.
+Bereik | Waardelijst bestaande uit de volgende waarden: temporary, experimental, available, stable. 
 Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU en komt niet voor in DCAT2.
-Opmerking 2 | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl.
+DONL | Deze eigenschap wordt niet opgenomen in het toepassingsprofiel van data.overheid.nl.
 
 ### Property: checksum
 
