@@ -37,8 +37,9 @@ RDF&nbsp;Property: | [dct:issued](https://www.w3.org/TR/vocab-dcat-2/#Property:d
 :--- | :---
 Bereik | xsd:dateTime
 Cardinaliteit | 0..1, Optioneel
-Opmerking | De datum waarop deze dataset voor de eerste keer in de huidige vorm werd aangeboden. Dit veld biedt geen informatie over de wijzigingen van de gegevens sindsdien.
-DONL | 
+Opmerking | De datum en tijd waarop deze dataset voor de eerste keer in de huidige vorm werd aangeboden. Dit veld biedt geen informatie over de wijzigingen van de gegevens sindsdien.
+Opmerking | Als tijd niet bekend is, kan hier de tijd 0:00 worden ingevuld.
+DONL | Als er geen tijdzone wordt opgegeven, gaat DONL uit van de Nederlandse tijd.
 
 ### Property: update/modification date
 
