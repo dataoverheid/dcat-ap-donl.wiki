@@ -26,7 +26,7 @@ RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Prope
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
-Opmerking | De beschrijving is met de titel het belangrijkste  distributie, dus kies deze zorgvuldig. Voor iedere taal kan één beschrijving worden opgenomen per taal aangeduid een "language tag" achter de literal. 
+Opmerking | De beschrijving is met de titel het belangrijkste waarmee een gebruiker een distributie kan beoordelen, dus kies deze zorgvuldig. Voor iedere taal kan één beschrijving worden opgenomen per taal aangeduid een "language tag" achter de literal. 
 Opmerking | Voor overige informatie over de Distributie is de eigenschap `Documentation` beschikbaar, waarin naar aanvullende webpagina's verwezen wordt.
 DONL | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
