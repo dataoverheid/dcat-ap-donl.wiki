@@ -36,14 +36,37 @@ Daaruit volgt dat properties meerdere keren kunnen voorkomen om daarmee alle res
 
 Property | Catalog | Dataset | Dataservice | Distribution
 :--- | :--- | :--- | :--- | :--- 
-dct:modified | X | X | X | X
-dct: access rights / Licence /rights / has policy | X | X | X | X
-dct:theme | X | X | X | -
-dcat:keyword | X | X | X | -
-dct:language| X | X | - | -
+release date | - | - | - | W
+update/modification date | W | W | W | W
+frequency | - | WE | - | -
+dct: access rights / Licence /rights / has policy | W | W | W | W
+dct:theme | W | W | W | -
+dcat:keyword | W | W | W | -
+dct:language| W | W | - | -
 
 
-## dct:modified
+## Wijzigingen aangeven
+Er zijn drie eigenschappen die aangeven wanneer een verandering heeft plast gevonden: release date, update/modification date en frequency. 
+dct:modified
+
+### release date
+Type: dct:issued, een subproperty van xsd:Datetime stamp.
+
+`Release date` is een optionele eigenschap die alleen voor `Distributies` bestaat. Hiermee wordt aangegeven wanneer deze voor het eerst werd aangeboden. Deze waarde wordt eenmalig ingesteld en daarna niet meer gewijzigd zolang de Distributie blijft bestaan, behalve om een fout te verbeteren.
+
+### frequency
+
+De eigenschap frequency bestaat alleen voor een `Dataset` en geeft aan hoe vaak de `Dataset` worden gepubliceerd. Deze waarde moet gelezen worden in aanvulling op de `update/modification date`. Als er veelvuldige en regelmatige wijzigingen zijn aan de `Dataset` hoeft de `update/modification date` niet telkens gewijzigd te worden, maar volstaat het de frequency eigenschap goed in te vullen.
+
+**VRAAG**
+We zouden frequency verwachten op het niveau van de `Distributie` omdat dezelfde Dataset meerdere Distributies kan hebben met verschillende frequenties. 
+
+Ook zou het 
+
+
+
+### update/modification date
+
 Het is belangrijk goed te definiëren wat er wordt vastgelegd met dct:modified. Zowel de gegevens als de DCAT gegevens kunnen gewijzigd worden. Ons 
 
 # Tijdzones
