@@ -203,11 +203,11 @@ Vraag | Zie [Issue #8](../issues/8).
 
 ### Property: compression format
 
-Deze eigenschap specificeert het compressie-formaat van de distributie die is toegepast om de omvang van het bestand te verminderen.
+De Distributie kan zijn gecomprimeerd om de omvang van het bestand te verminderen. In dat geval specificeert edze eigenschap het compressie-formaat dat is toegepast.
 
 RDF&nbsp;Property: | [dcat:compressFormat](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_compression_format)
 :--- | :---
-Opmerking | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
+DONL | Deze eigenschap wordt niet overgenomen in het toepassingsprofiel van data.overheid.nl.
 Vraag | Zie [Issue #9](../issues/9).
 
 ### Property: packaging format
