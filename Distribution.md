@@ -20,13 +20,14 @@ DONL | De titel wordt slechts in een taal opgenomen. Deze taal wordt aangegeven 
 
 ### Property: description
 
-Deze eigenschap bevat een nadere beschrijving van de distributie.
+Deze eigenschap bevat een beschrijving van de distributie in aanvulling op de titel waarmee gebruikers een goed beeld krijgen welke gegevens in de Distributie aanwezig zijn.
 
 RDF&nbsp;Property: | [dct:description](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_description)
 :--- | :---
 Bereik | rdfs:Literal
 Cardinaliteit | 1..1, Verplicht
 Opmerking | De beschrijving is met de titel het belangrijkste  distributie, dus kies deze zorgvuldig. Voor iedere taal kan één beschrijving worden opgenomen per taal aangeduid een "language tag" achter de literal. 
+Opmerking | Voor overige informatie over de Distributie is de eigenschap `Documentation` beschikbaar, waarin naar aanvullende webpagina's verwezen wordt.
 DONL | De beschrijving wordt slechts in een taal opgenomen. Deze taal wordt aangegeven in eigenschap dct:language van de dataset.
 
 ### Property: release date
@@ -250,17 +251,18 @@ Vraag | Zie [Issue #10](../issues/10).
 
 ### Property: documentation
 
-Deze eigenschap verwijst naar de informatiepagina over de distributie.
+Deze eigenschap verwijst naar een informatiepagina waar aanvullende informatie over deze distributie te vinden is. 
 
 RDF&nbsp;Property: | foaf:page
 :--- | :---
 Bereik | xsd:anyURI
 Cardinaliteit | 0..n, Optioneel
-Opmerking 1 | Deze property is specifiek voor DCAT-AP-EU.
+Opmerking | Deze property is specifiek voor DCAT-AP-EU.
+Opmerking | Merk dat er ook een Description eigenschap is, waarin de inhoud van de Distributie wordt beschreven in dit profiel. Op de Documentation pagina of pagina's wordt met name informatie vastgelegd, die niet op de Description pagina thuis hoort. Denk aan hoe de gegevens geïnterpreteerd moeten worden, een beschrijving van het formaat van de gegevens of hoe de gegevens verkregen kunnen worden. 
 
 ### Property: language
 
-Deze eigenschap beschrijft de natuurlijke taal van gegevens in de distributie.
+Deze eigenschap beschrijft de natuurlijke taal van gegevens in de distributie. Als er meerdere talen voorkomen in de `Distributie` wordt deze eigenschap herhaald zodat alle talen genoemd worden.
 
 RDF&nbsp;Property: | dct:language
 :--- | :---
