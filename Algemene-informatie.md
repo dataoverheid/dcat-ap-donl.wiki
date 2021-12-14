@@ -56,7 +56,7 @@ Type: dct:issued, een subproperty van xsd:Datetime stamp.
 De eigenschap frequency bestaat alleen voor een `Dataset` en geeft aan hoe vaak de `Dataset` worden gepubliceerd. Deze waarde moet gelezen worden in aanvulling op de `update/modification date`. Als er veelvuldige en regelmatige wijzigingen zijn aan de `Dataset` hoeft de `update/modification date` niet telkens gewijzigd te worden, maar volstaat het de frequency eigenschap goed in te vullen.
 
 **VRAAG**
-We zouden frequency verwachten op het niveau van de `Distributie` omdat dezelfde Dataset meerdere Distributies kan hebben met verschillende frequenties. 
+Waarom is frequency gedefinieerd op het niveau van `Dataset` en niet op het niveau van `Distribution`. Het is eenvoudig om een scenario te zien waarbij verschillende verwachten op het niveau van de `Distributie` omdat dezelfde Dataset meerdere Distributies kan hebben met verschillende frequenties. 
 
 Ook zou het 
 
