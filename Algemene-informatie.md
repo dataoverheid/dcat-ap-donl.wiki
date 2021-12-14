@@ -6,10 +6,10 @@ Deze pagina bevat algemene uitgangspunten zodat die niet telkens herhaald hoeven
 
 Zie [Issue #16](../issues/16)
 
-Met het Catalogrecord worden wijzigingen bijgehouden van resources zoals `Catalog`, `Dataset` en `Dataservice`. Dit kan zowel een wijziging in de gegevens van een Dataservice betreffen, asl een wijzigingen in de DCAT gegevens zelf, zoals de wijzigingen van een titel.
+Met het Catalogrecord worden wijzigingen bijgehouden van resources zoals `Catalog`, `Dataset` en `Dataservice`. Dit kan zowel een wijziging in de gegevens van een Dataservice betreffen, als een wijzigingen in de DCAT gegevens zelf, zoals de wijzigingen van een titel.
 Omdat iedere Catalogrecord een datum van wijziging heeft, kan hierbij een complete administratie van alle wijzigingen op een DCAT element worden bijgehouden.
 
-De laatste wijziging wordt bij alle classes, zowel in `Catalog`, `Dataset` en `Dataservice` als in `Distribution` met dct:modified bijgehouden.
+Merk op dat de laatste wijziging bijgehouden wordt bij alle classes, zowel in `Catalog`, `Dataset` en `Dataservice` als in `Distribution` met dct:modified. (Zie onder)
 
 _Openstaande vraag: In welke gevallen is het nuttig om om een Catalog record aan te maken van iedere wijziging?_
 
