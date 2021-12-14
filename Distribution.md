@@ -105,7 +105,9 @@ Vraag | Zie [Issue #7](../issues/7).
 
 ### Property: access URL
 
-Deze eigenschap bevat het web-adres (URL) van de site die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call. Als op deze URL de gegevens beschreven door deze distributie direct te downloaden zijn, dan is de waarde van deze URL gelijk aan die in dcat:downloadURL
+Deze eigenschap bevat het web-adres (URL) van de site die toegang verschaft tot de data, aan de hand van bijvoorbeeld een webformulier, een zoekopdracht of een API-call. Als op deze URL de gegevens beschreven door deze distributie direct te downloaden zijn, dan is de waarde van deze URL gelijk aan die in dcat:downloadURL.
+
+Deze eigenschap zorgt ook voor backwards compatibiliteit met [DCAT Version 1](https://www.w3.org/TR/vocab-dcat-1/). In DCAT versie 1 was er geen Data Service gedefinieerd, maar werden die in een `Distribution` aangegeven met deze eigenschap `access URL`.
 
 RDF&nbsp;Property: | [dcat:accessURL](https://www.w3.org/TR/vocab-dcat-2/#Property:distribution_access_url)
 :--- | :---
