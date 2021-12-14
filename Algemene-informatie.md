@@ -67,12 +67,17 @@ Ook zou het
 Het is belangrijk goed te definiëren wat er wordt vastgelegd met dct:modified. Zowel de gegevens als de DCAT gegevens kunnen gewijzigd worden. Ons 
 
 # Tijdzones
-Het is de bedoeling om gegevensverzamelingen te synchroniseren over landen heen, met name binnen de EU. Omdat landen in verschillende tijdzones liggen, kunnen er synchronisatie problemen optreden zonder tijdzone. Dezelfde problemen kunnen optreden als gegevens verzameld tijdens zomertijd worden vergeleken met die uit wintertijd. Omdat alle tijden, datums en periodes worden vastgelegd m.b.v. de XML schema definities voor deze types, is er ruimte om de tijdzone aan te geven. 
 
-Voor de meest toepassingen is een verschil van één of twee uur niet significant, waardoor het probleem niet vaak speelt, Dit wordt versterkt doordat de tijdzones in de EU liggen dicht tegen elkaar aan liggen. Is systemen waar de overgang van winter- naar zomertijd en v.v. speelt, zijn meestal al oplossingen geïmplementeerd. 
+Met DCAT worden gegevensverzamelingen gesynchroniseerd ook over landen heen, met name binnen de EU. Omdat landen in verschillende tijdzones liggen, kunnen er synchronisatie problemen optreden als datum en tijd gegevens zonder tijdzone worden uitgewisseld. Dezelfde problemen kunnen optreden als gegevens verzameld tijdens zomertijd worden vergeleken met die uit wintertijd. In alle tijden, datums en periodes types in DCAT is ruimte om de tijdzone aan te geven. 
+
+Echter voor de meest toepassingen is een verschil van één of twee uur niet significant, waardoor het probleem niet vaak speelt, Dit wordt versterkt doordat de tijdzones in de EU liggen dicht tegen elkaar aan liggen. Is systemen waar de overgang van winter- naar zomertijd en v.v. speelt, zijn meestal al oplossingen geïmplementeerd. 
 
 ## Impliciete tijdzone
-Als er geen tijdzone wordt meegegeven, wordt er een impliciete tijdzone meegegeven voor het verwerkende systeem. Dat zal vaak de systeemtijd, die door verschillende systemen anders kan zijn, bevoordeeld de zomer- en wintertijd cyclus volgend of juist niet.
-Het verdient daarom aanbeveling om datum en tijd informatie zoveel mogelijk inclusief de tijdzone uit te wisselen. Indien het systeem hiervoor geen mogelijkheid biedt bijvoorbeeld omdat de gebruikersinterface deze mogelijkheid niet biedt, dan moeten zowel verwerkende en zendende systemen duidelijk maken welke tijdzones worden gehanteerd.
+
+Als er geen tijdzone wordt meegegeven met gegevens, betekent dit dat er wordt uitgegaan van een "impliciete" tijdzone, namelijk die van het verwerkende systeem. Dat zal vaak de tijd zijn die het verwerkende systeem hanteert. Helaas kan deze systeemtijd in verschillende systemen anders kan zijn zonder dat externe partijen weten welke tijd wordt gehanteerd.
+
+## Aanbevolen
+
+Het verdient daarom aanbeveling om datum en tijd informatie zoveel mogelijk inclusief de tijdzone uit te wisselen. Indien het systeem hiervoor geen mogelijkheid biedt, bijvoorbeeld omdat de gebruikersinterface deze mogelijkheid niet biedt, dan moeten deze "impliciete" tijdzone bij voorkeur wel in DCAT worden opgenomen.
 
 # Gebruik van talen
