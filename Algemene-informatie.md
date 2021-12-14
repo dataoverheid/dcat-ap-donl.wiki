@@ -14,15 +14,13 @@ Merk op dat de laatste wijziging bijgehouden wordt bij alle classes, zowel in `C
 
 # Opbouw DCAT
 
-Dcat wordt gebruikt om een gegevensverzameling te beschrijven die wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden maken we daarvoor een `Dataservice` aan.
+DCAT wordt gebruikt om een gegevensverzameling te beschrijven die wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden maken we daarvoor een `Dataservice` aan.
 
-Een `Dataservice` kan op zichzelf staan, maar een `Distributuon` maakt altijd deel uit van een `Dataset`. Een `Dataset` beschrijft algemene informatie over de gegevens in één of meer `Distributies` en over de Distributies zelf. Een `Dataset` organiseert op die manier verschillende Distributies die dan over dezelfde gegevens gaan, maar die anders of anders ingedeeld aanbieden.
-
-Een 'Dataset` kan behalve 'Distributies` ook één of meer `Dataservices` groeperen.
+Een `Dataservice` kan op zichzelf staan, maar een `Distribution` maakt altijd deel uit van een `Dataset`. Een `Dataset` beschrijft algemene informatie over de gegevens in één of meer `Distributies` en over de Distributies zelf. Een 'Dataset` kan behalve 'Distributies` ook één of meer `Dataservices` groeperen.  Een `Dataset` organiseert op die manier verschillende Distributies en Dataservices die dan over dezelfde gegevens gaan, maar die anders of anders ingedeeld aanbieden.
 
 Indien er veel `Datasets` zijn, kunnen die gegroepeerd worden met behulp van een `Catalog`. Meerdere `Catalogs` kunnen in een andere `Catalog` verzameld worden.
 
-Er zijn verschillende proeprties die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
+Er zijn verschillende properties die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
 
 Als algemene regel gaan we er van uit dat specifiekere instellingen voorrang hebben over die er boven. Dus een property van een `Distribution` beschrijft de gegevens in de distributie, terwijl dezelfde eigenschap in een `Dataset` slecht betekent dat deze eigenschap kan voorkomen bij een `Distributie` of `Dataservice`.
 
