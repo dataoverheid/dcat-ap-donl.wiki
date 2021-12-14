@@ -33,8 +33,9 @@ Deze eigenschap beschrijft de contact-informatie van de beschreven resource.
 
 RDF&nbsp;Property: | [dcat:contactPoint](https://www.w3.org/TR/vocab-dcat-2/#Property:resource_contact_point)
 :--- | :---
-Bereik | Waardelijst donl:ContactPoint (nog op te stellen)
+Bereik | Waardelijst donl:ContactPoint (nog op te stellen) <- **Geadviseerd wordt hiervoor card te gebruiken? Welke waardenlijst is compleet genoeg om alle leveranciers te dekken?**
 Cardinaliteit | 1..1, verplicht
+Opmerking | 
 DONL| Aan de hand van deze informatie kunnen eindgebruikers op data.overheid.nl contact opnemen met de eigenaar van de dataset of dataservice. Dat betekent dat de waardelijst, afgezien van de naam van de desbetreffende organisatie, ook een telefoonnummer of emailadres moet bevatten. Eigenschap contact point is alleen relevant (en hoeft dus alleen te worden ingevuld) als deze afwijkt van eigenschap `resource creator`. 
 
 ### Property: resource creator
