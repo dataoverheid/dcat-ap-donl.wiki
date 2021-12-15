@@ -14,7 +14,7 @@ Merk op dat de laatste wijziging bijgehouden wordt bij alle classes, zowel in `C
 
 # Opbouw DCAT
 
-![Diagram opbouw DCAT](https://github.com/dataoverheid/dcat-ap-donl/blob/82a833bfb671f2a58515a97f96901d56af6774ef/bronnen/DCAT%20structuur.drawio.png)
+![Vereenvoudigd diagram samenhang DCAT klassen](https://github.com/dataoverheid/dcat-ap-donl/blob/82a833bfb671f2a58515a97f96901d56af6774ef/bronnen/DCAT%20structuur.drawio.png)
 
 DCAT wordt gebruikt om een gegevensverzameling te beschrijven die door een partij wordt aangeboden. Indien de gegevens als een bestand worden aangeboden, wordt de informatie daarover in een `Distribution` vastgelegd. Indien de informatie met behulp van queries bevraagd kan worden definiëren we in DCAT een `Dataservice` aan.
 
