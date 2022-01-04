@@ -51,6 +51,8 @@ DONL | Het lijkt logisch dat een catalogus tenminste één dataset bevat, omdat 
 
 Deze eigenschap verwijst naar de (metadata van de) dataservice die voorkomt in de catalogus.
 
+Zie: https://github.com/w3c/dxwg/issues/1431
+
 RDF&nbsp;Property: | [dcat:service](https://www.w3.org/TR/vocab-dcat-2/#Property:catalog_service)
 :--- | :---
 Bereik | dcat:DataService
