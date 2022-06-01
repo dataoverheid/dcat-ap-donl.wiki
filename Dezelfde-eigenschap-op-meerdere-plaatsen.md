@@ -25,11 +25,16 @@ Verder kan een eigenschap op een hoger niveau nooit in tegenspraak zijn met die 
 # Overzicht van properties die "overerven"
 
 Property | Catalog | Dataset | Dataservice | Distribution
-:--- | :--- | :--- | :--- | :--- 
-release date | - | - | - | W
+:--- | :--- | :--- | :--- | :--- |
+release date | - | - | - | W |
 update/modification date | W | W | W | W
 frequency | - | WE | - | -
-dct: access rights / Licence /rights / has policy | W | W | W | W
-dct:theme | W | W | W | -
-dcat:keyword | W | W | W | -
-dct:language| W | W | - | -
+dct: access rights / Licence /rights / has policy | W | W | W | W |
+dct:theme | W | W | W | - |
+dcat:keyword | W | W | W | - |
+dct:language| 0..n | 0..n | -(EU) | 0..n |
+
+# Language
+
+dct:language in Data set of Date Service overschrijft waardes ij 
+W3C:
