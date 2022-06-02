@@ -14,7 +14,7 @@ dct:language| 0..n | 0..n | -(EU) | 0..n |
 
 
 ***
-# ⬇️Concept teksten. Nog niet correct. Nader te bewerken. ⬇️
+# ⬇️ Hieronder staan slechts concept teksten die nog bewerkt en gecorrigeerd moeten worden. ⬇️
 ***
 
 # Specifiek boven algemeen
@@ -36,11 +36,3 @@ Daaruit volgt dat properties meerdere keren kunnen voorkomen om daarmee alle res
 
 Verder kan een eigenschap op een hoger niveau nooit in tegenspraak zijn met die op een lager. Het mag bijvoorbeeld niet voorkomen dat de licentie van een `Distributie` "Open" is, maar die van de `Dataset` erboven "gesloten. Als we dit toestaan kunnen we eigenschappen niet meer afleiden op een hoger niveau, maar moeten we altijd de Distributie of Data Set zelf bekijken voordat we kunnen zien of die bruikbaar is, Dat is ongewenst. 
 
-
-
-
-
-# Language
-
-dct:language in Data set of Date Service overschrijft waardes ij 
-W3C:
