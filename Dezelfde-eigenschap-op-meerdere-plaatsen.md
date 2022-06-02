@@ -1,5 +1,22 @@
 Er zijn verschillende eigenschappen die op verschillende niveaus voorkomen. Hieronder wordt gedefinieerd hoe hiermee om te gaan.
 
+# Overzicht van properties die "overerven"
+
+Property | Catalog | Dataset | Dataservice | Distribution
+:--- | :--- | :--- | :--- | :--- |
+release date | - | - | - | W |
+update/modification date | W | W | W | W
+frequency | - | WE | - | -
+dct: access rights / Licence /rights / has policy | W | W | W | W |
+dct:theme | W | W | W | - |
+dcat:keyword | W | W | W | - |
+dct:language| 0..n | 0..n | -(EU) | 0..n |
+
+
+***
+# ⬇️Concept teksten. Nog niet correct. Nader te bewerken. ⬇️
+***
+
 # Specifiek boven algemeen
 
 Als algemene regel gaan we er van uit dat specifiekere instellingen voorrang hebben over die er boven. Dus een property van een `Distribution` beschrijft de gegevens in de distributie, terwijl dezelfde eigenschap in een `Dataset` slechts betekent dat deze eigenschap kan voorkomen bij een `Distributie` of `Dataservice` uit de Dataset.
@@ -22,17 +39,6 @@ Verder kan een eigenschap op een hoger niveau nooit in tegenspraak zijn met die 
 
 
 
-# Overzicht van properties die "overerven"
-
-Property | Catalog | Dataset | Dataservice | Distribution
-:--- | :--- | :--- | :--- | :--- |
-release date | - | - | - | W |
-update/modification date | W | W | W | W
-frequency | - | WE | - | -
-dct: access rights / Licence /rights / has policy | W | W | W | W |
-dct:theme | W | W | W | - |
-dcat:keyword | W | W | W | - |
-dct:language| 0..n | 0..n | -(EU) | 0..n |
 
 # Language
 
