@@ -1,4 +1,4 @@
-# DEPRICATED
+# DEPRECATED
 
 Deze wiki beschrijft het toepassingsprofiel van DCAT2 voor data.overheid.nl. Deze bestaat uit een inventarisatie van klassen en eigenschappen van het informatiemodel, aangevuld met beschrijvingen van enkele uitbreidingen. Hiervan staat nog niet vast of ze worden opgenomen in het toepassingsprofiel.
 
