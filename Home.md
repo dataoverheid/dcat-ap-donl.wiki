@@ -12,9 +12,3 @@ Inhoudsopgave
 * [Catalogus](wiki/Catalogus)
 * [Resource](wiki/Cataloged-Resource)
 * [Dataset](wiki/Dataset)
-
-Uitbreidingen
-* [Begrippen](wiki/Begrippen)
-* [Dataschema's](wiki/Dataschemas)
-* [Kwaliteit van gegevens](wiki/Kwaliteit-van-gegevens)
-* [Gebruiksrechten](wiki/Gebruiksrechten)
